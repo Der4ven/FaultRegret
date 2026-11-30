@@ -3,7 +3,6 @@ name: faultregret
 description: Decide which fault-tolerance or reliability mechanism a system actually needs by pricing what its failures cost the business, not by uptime or data-loss numbers. Use when a developer or founder is choosing between options such as fsync or no fsync, retries and timeouts, backup frequency, replicas or multi-AZ, queue delivery guarantees, caching, failover, or "how reliable does this need to be?", when someone asks whether a reliability investment is worth it, or when a postmortem asks which mechanism to change.
 license: MIT
 metadata:
-  author: Eardvyl Colita
   version: "0.1.0"
   homepage: https://github.com/Der4ven/FaultRegret
 ---

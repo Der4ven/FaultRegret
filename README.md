@@ -111,5 +111,5 @@ trivial choices, and a check of the cheaper metric you would otherwise use.
 
 ## License and citation
 
-MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Eardvyl Colita. If you use FaultRegret in published work, please
+MIT, see [LICENSE](LICENSE). If you use FaultRegret in published work, please
 cite it (see [CITATION.cff](CITATION.cff)).
