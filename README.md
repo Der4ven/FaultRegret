@@ -35,10 +35,13 @@ blips (3 s, 30/day)   failed checkouts as a filter: precision nan, recall 0.00, 
 In that example a builder who rejects any policy that fails more than five checkouts a day would accept all of
 them under short blips, though three of them cost more than $20 a day.
 
+> This branch holds the Python library. For FaultRegret as an Agent Skill (Claude, Codex/ChatGPT, Gemini CLI), a
+> paste-in prompt and the Obsidian knowledge base, see the `main` branch.
+
 ## Install
 
 ```bash
-pip install git+https://github.com/Der4ven/FaultRegret
+pip install "git+https://github.com/Der4ven/FaultRegret@framework-core"
 ```
 
 Python 3.9 or later; the core needs only `numpy`.
@@ -112,4 +115,4 @@ If you use FaultRegret in a paper, please cite it (see [`CITATION.cff`](CITATION
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Eardvyl Colita.
+MIT, see [LICENSE](LICENSE).

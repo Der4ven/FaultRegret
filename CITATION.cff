@@ -5,7 +5,6 @@ type: software
 authors:
   - family-names: Colita
     given-names: Eardvyl
-    affiliation: "University of the Philippines Cebu"
 repository-code: "https://github.com/Der4ven/FaultRegret"
 license: MIT
 version: 0.1.0
