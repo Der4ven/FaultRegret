@@ -1,0 +1,271 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "file",
+   "file": "Home.md",
+   "x": 0,
+   "y": 0,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n1",
+   "type": "file",
+   "file": "Core value.md",
+   "x": -500,
+   "y": -300,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n2",
+   "type": "file",
+   "file": "Procedure.md",
+   "x": 0,
+   "y": -300,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n3",
+   "type": "file",
+   "file": "Applicability check.md",
+   "x": 500,
+   "y": -300,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n4",
+   "type": "file",
+   "file": "Concepts/Fault-induced regret.md",
+   "x": -700,
+   "y": 250,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n5",
+   "type": "file",
+   "file": "Concepts/Fault model.md",
+   "x": -350,
+   "y": 250,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n6",
+   "type": "file",
+   "file": "Concepts/Materiality threshold.md",
+   "x": 0,
+   "y": 250,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n7",
+   "type": "file",
+   "file": "Concepts/Overhead and kappa.md",
+   "x": 350,
+   "y": 250,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n8",
+   "type": "file",
+   "file": "Concepts/Triviality verdict.md",
+   "x": 700,
+   "y": 250,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n9",
+   "type": "file",
+   "file": "Functionalities/Verdict.md",
+   "x": -350,
+   "y": 550,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n10",
+   "type": "file",
+   "file": "Functionalities/Regret table.md",
+   "x": -700,
+   "y": 550,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n11",
+   "type": "file",
+   "file": "Concepts/Usual-metric check.md",
+   "x": 0,
+   "y": 550,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n12",
+   "type": "file",
+   "file": "Functionalities/Sensitivity analysis.md",
+   "x": 350,
+   "y": 550,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n13",
+   "type": "file",
+   "file": "Functionalities/Decision record.md",
+   "x": 700,
+   "y": 550,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n14",
+   "type": "file",
+   "file": "Functionalities/Agent Skill.md",
+   "x": -350,
+   "y": 850,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n15",
+   "type": "file",
+   "file": "Functionalities/Calculator.md",
+   "x": 0,
+   "y": 850,
+   "width": 320,
+   "height": 180
+  },
+  {
+   "id": "n16",
+   "type": "file",
+   "file": "Functionalities/Python library.md",
+   "x": 350,
+   "y": 850,
+   "width": 320,
+   "height": 180
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "n0",
+   "fromSide": "bottom",
+   "toNode": "n1",
+   "toSide": "top"
+  },
+  {
+   "id": "e2",
+   "fromNode": "n0",
+   "fromSide": "bottom",
+   "toNode": "n2",
+   "toSide": "top"
+  },
+  {
+   "id": "e3",
+   "fromNode": "n0",
+   "fromSide": "bottom",
+   "toNode": "n3",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n4",
+   "toSide": "top"
+  },
+  {
+   "id": "e5",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n5",
+   "toSide": "top"
+  },
+  {
+   "id": "e6",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n6",
+   "toSide": "top"
+  },
+  {
+   "id": "e7",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n7",
+   "toSide": "top"
+  },
+  {
+   "id": "e8",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n8",
+   "toSide": "top"
+  },
+  {
+   "id": "e9",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n9",
+   "toSide": "top"
+  },
+  {
+   "id": "e10",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n10",
+   "toSide": "top"
+  },
+  {
+   "id": "e11",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n11",
+   "toSide": "top"
+  },
+  {
+   "id": "e12",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n12",
+   "toSide": "top"
+  },
+  {
+   "id": "e13",
+   "fromNode": "n2",
+   "fromSide": "bottom",
+   "toNode": "n13",
+   "toSide": "top"
+  },
+  {
+   "id": "e14",
+   "fromNode": "n15",
+   "fromSide": "bottom",
+   "toNode": "n14",
+   "toSide": "top"
+  },
+  {
+   "id": "e15",
+   "fromNode": "n15",
+   "fromSide": "bottom",
+   "toNode": "n15",
+   "toSide": "top"
+  },
+  {
+   "id": "e16",
+   "fromNode": "n15",
+   "fromSide": "bottom",
+   "toNode": "n16",
+   "toSide": "top"
+  }
+ ]
+}
