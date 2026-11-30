@@ -1,0 +1,64 @@
+{
+ "rename_nosync:before_crash": {
+  "mount": {
+   "state": "NEW"
+  },
+  "backing": {
+   "state": ""
+  }
+ },
+ "rename_nosync:after_crash": {
+  "mount": {
+   "state": ""
+  },
+  "backing": {
+   "state": ""
+  }
+ },
+ "rename_nosync+checkpoint:after_crash": {
+  "mount": {
+   "state": "NEW"
+  },
+  "backing": {
+   "state": "NEW"
+  }
+ },
+ "write,checkpoint,rename:after_crash": {
+  "mount": {
+   "state": "NEW"
+  },
+  "backing": {
+   "state": "NEW"
+  }
+ },
+ "overwrite_nosync:before_crash": {
+  "mount": {
+   "state": "NEW"
+  },
+  "backing": {
+   "state": "OLD"
+  }
+ },
+ "overwrite_nosync:after_crash": {
+  "mount": {
+   "state": "OLD"
+  },
+  "backing": {
+   "state": "OLD"
+  }
+ },
+ "fsync_tmp,rename:after_crash": {
+  "mount": {
+   "state": "NEW"
+  },
+  "backing": {
+   "state": "NEW"
+  }
+ },
+ "unlink_after_durable_create:after_crash": {
+  "journal_exists": false
+ },
+ "create_fsync_file_no_dir_fsync:after_crash": {
+  "file_exists": true
+ }
+}

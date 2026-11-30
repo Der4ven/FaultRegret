@@ -1,0 +1,458 @@
+[
+{
+"platform": "ext4",
+"design": "ow_none",
+"rate": 1.0,
+"updates": 120,
+"bytes": 1114112,
+"bytes_per_update": 9284.266666666666
+},
+{
+"platform": "ext4",
+"design": "ow_fsync",
+"rate": 1.0,
+"updates": 120,
+"bytes": 3530752,
+"bytes_per_update": 29422.933333333334
+},
+{
+"platform": "ext4",
+"design": "ow_fdatasync",
+"rate": 1.0,
+"updates": 120,
+"bytes": 3530752,
+"bytes_per_update": 29422.933333333334
+},
+{
+"platform": "ext4",
+"design": "ow_dsync",
+"rate": 1.0,
+"updates": 120,
+"bytes": 3530752,
+"bytes_per_update": 29422.933333333334
+},
+{
+"platform": "ext4",
+"design": "rn_none",
+"rate": 1.0,
+"updates": 120,
+"bytes": 1318912,
+"bytes_per_update": 10990.933333333332
+},
+{
+"platform": "ext4",
+"design": "rn_file",
+"rate": 1.0,
+"updates": 120,
+"bytes": 4501504,
+"bytes_per_update": 37512.53333333333
+},
+{
+"platform": "ext4",
+"design": "rn_full",
+"rate": 1.0,
+"updates": 120,
+"bytes": 7999488,
+"bytes_per_update": 66662.4
+},
+{
+"platform": "ext4",
+"design": "log_none",
+"rate": 1.0,
+"updates": 120,
+"bytes": 352256,
+"bytes_per_update": 2935.4666666666667
+},
+{
+"platform": "ext4",
+"design": "log_fsync1",
+"rate": 1.0,
+"updates": 120,
+"bytes": 2043904,
+"bytes_per_update": 17032.533333333333
+},
+{
+"platform": "ext4",
+"design": "log_fdatasync1",
+"rate": 1.0,
+"updates": 120,
+"bytes": 2043904,
+"bytes_per_update": 17032.533333333333
+},
+{
+"platform": "ext4",
+"design": "log_dsync",
+"rate": 1.0,
+"updates": 120,
+"bytes": 2043904,
+"bytes_per_update": 17032.533333333333
+},
+{
+"platform": "ext4",
+"design": "log_g10",
+"rate": 1.0,
+"updates": 120,
+"bytes": 417792,
+"bytes_per_update": 3481.6
+},
+{
+"platform": "ext4",
+"design": "log_g100",
+"rate": 1.0,
+"updates": 120,
+"bytes": 339968,
+"bytes_per_update": 2833.0666666666666
+},
+{
+"platform": "ext4",
+"design": "sq_del_off",
+"rate": 1.0,
+"updates": 120,
+"bytes": 757760,
+"bytes_per_update": 6314.666666666667
+},
+{
+"platform": "ext4",
+"design": "sq_del_normal",
+"rate": 1.0,
+"updates": 120,
+"bytes": 7946240,
+"bytes_per_update": 66218.66666666667
+},
+{
+"platform": "ext4",
+"design": "sq_del_full",
+"rate": 1.0,
+"updates": 120,
+"bytes": 8486912,
+"bytes_per_update": 70724.26666666666
+},
+{
+"platform": "ext4",
+"design": "sq_wal_off",
+"rate": 1.0,
+"updates": 120,
+"bytes": 831488,
+"bytes_per_update": 6929.066666666667
+},
+{
+"platform": "ext4",
+"design": "sq_wal_normal",
+"rate": 1.0,
+"updates": 120,
+"bytes": 1007616,
+"bytes_per_update": 8396.8
+},
+{
+"platform": "ext4",
+"design": "sq_wal_full",
+"rate": 1.0,
+"updates": 120,
+"bytes": 4096000,
+"bytes_per_update": 34133.333333333336
+},
+{
+"platform": "ext4",
+"design": "ow_none",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 5537792,
+"bytes_per_update": 4614.826666666667
+},
+{
+"platform": "ext4",
+"design": "ow_fsync",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 34574336,
+"bytes_per_update": 28811.946666666667
+},
+{
+"platform": "ext4",
+"design": "ow_fdatasync",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 34574336,
+"bytes_per_update": 28811.946666666667
+},
+{
+"platform": "ext4",
+"design": "ow_dsync",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 34574336,
+"bytes_per_update": 28811.946666666667
+},
+{
+"platform": "ext4",
+"design": "rn_none",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 5742592,
+"bytes_per_update": 4785.493333333333
+},
+{
+"platform": "ext4",
+"design": "rn_file",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 44417024,
+"bytes_per_update": 37014.18666666667
+},
+{
+"platform": "ext4",
+"design": "rn_full",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 78950400,
+"bytes_per_update": 65792.0
+},
+{
+"platform": "ext4",
+"design": "log_none",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 487424,
+"bytes_per_update": 406.18666666666667
+},
+{
+"platform": "ext4",
+"design": "log_fsync1",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 20127744,
+"bytes_per_update": 16773.12
+},
+{
+"platform": "ext4",
+"design": "log_fdatasync1",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 20127744,
+"bytes_per_update": 16773.12
+},
+{
+"platform": "ext4",
+"design": "log_dsync",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 20127744,
+"bytes_per_update": 16773.12
+},
+{
+"platform": "ext4",
+"design": "log_g10",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 2408448,
+"bytes_per_update": 2007.04
+},
+{
+"platform": "ext4",
+"design": "log_g100",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 663552,
+"bytes_per_update": 552.96
+},
+{
+"platform": "ext4",
+"design": "sq_del_off",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 757760,
+"bytes_per_update": 631.4666666666667
+},
+{
+"platform": "ext4",
+"design": "sq_del_normal",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 78888960,
+"bytes_per_update": 65740.8
+},
+{
+"platform": "ext4",
+"design": "sq_del_full",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 85458944,
+"bytes_per_update": 71215.78666666667
+},
+{
+"platform": "ext4",
+"design": "sq_wal_off",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 4292608,
+"bytes_per_update": 3577.173333333333
+},
+{
+"platform": "ext4",
+"design": "sq_wal_normal",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 5537792,
+"bytes_per_update": 4614.826666666667
+},
+{
+"platform": "ext4",
+"design": "sq_wal_full",
+"rate": 10.0,
+"updates": 1200,
+"bytes": 37134336,
+"bytes_per_update": 30945.28
+},
+{
+"platform": "ext4",
+"design": "ow_none",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 49774592,
+"bytes_per_update": 4147.882666666666
+},
+{
+"platform": "ext4",
+"design": "ow_fsync",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 344989696,
+"bytes_per_update": 28749.141333333333
+},
+{
+"platform": "ext4",
+"design": "ow_fdatasync",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 344989696,
+"bytes_per_update": 28749.141333333333
+},
+{
+"platform": "ext4",
+"design": "ow_dsync",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 344989696,
+"bytes_per_update": 28749.141333333333
+},
+{
+"platform": "ext4",
+"design": "rn_none",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 49979392,
+"bytes_per_update": 4164.949333333333
+},
+{
+"platform": "ext4",
+"design": "rn_file",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 443580416,
+"bytes_per_update": 36965.03466666667
+},
+{
+"platform": "ext4",
+"design": "rn_full",
+"rate": 100.0,
+"updates": 11997,
+"bytes": 788439040,
+"bytes_per_update": 65719.68325414688
+},
+{
+"platform": "ext4",
+"design": "log_none",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 1437696,
+"bytes_per_update": 119.808
+},
+{
+"platform": "ext4",
+"design": "log_fsync1",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 201170944,
+"bytes_per_update": 16764.245333333332
+},
+{
+"platform": "ext4",
+"design": "log_fdatasync1",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 201195520,
+"bytes_per_update": 16766.293333333335
+},
+{
+"platform": "ext4",
+"design": "log_dsync",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 201199616,
+"bytes_per_update": 16766.634666666665
+},
+{
+"platform": "ext4",
+"design": "log_g10",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 23949312,
+"bytes_per_update": 1995.776
+},
+{
+"platform": "ext4",
+"design": "log_g100",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 4538368,
+"bytes_per_update": 378.19733333333335
+},
+{
+"platform": "ext4",
+"design": "sq_del_off",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 757760,
+"bytes_per_update": 63.14666666666667
+},
+{
+"platform": "ext4",
+"design": "sq_del_normal",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 788086784,
+"bytes_per_update": 65673.89866666666
+},
+{
+"platform": "ext4",
+"design": "sq_del_full",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 969437184,
+"bytes_per_update": 80786.432
+},
+{
+"platform": "ext4",
+"design": "sq_wal_off",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 12931072,
+"bytes_per_update": 1077.5893333333333
+},
+{
+"platform": "ext4",
+"design": "sq_wal_normal",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 50438144,
+"bytes_per_update": 4203.178666666667
+},
+{
+"platform": "ext4",
+"design": "sq_wal_full",
+"rate": 100.0,
+"updates": 12000,
+"bytes": 255062016,
+"bytes_per_update": 21255.168
+}
+]
