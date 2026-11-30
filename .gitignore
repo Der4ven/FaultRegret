@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+examples/storage_durability/data/m5/
+examples/storage_durability/data/*.npz

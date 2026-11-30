@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faultregret"
+version = "0.1.0"
+description = "Decision support for choosing fault-tolerance mechanisms by what their faults cost"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Eardvyl Colita"}]
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: System :: Operating System",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+examples = ["scipy", "pandas"]
+test = ["pytest", "scipy"]
+
+[project.urls]
+Homepage = "https://github.com/Der4ven/FaultRegret"
+
+[tool.setuptools.packages.find]
+include = ["faultregret*"]
