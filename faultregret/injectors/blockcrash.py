@@ -1,9 +1,9 @@
 """Power loss on real Linux file systems, by block-level snapshot (needs root, loop devices; Linux only).
 
-Each trial formats nothing: it copies a pre-formatted ext4 image, attaches it to a loop device and mounts it with
+Each trial copies a pre-formatted image, attaches it to a loop device and mounts it with
 the kernel's defaults (data=ordered, auto_da_alloc, 5 s journal commit, 30 s dirty-page expiry). The design's
 workload persists one update every 1/rate seconds in a child process. At a uniformly drawn crash time the child is
-stopped, and the loop device's backing image is copied: the copy holds exactly the blocks the device has accepted,
+stopped, and the loop device's backing image is cloned atomically (reflink): the clone holds exactly the blocks the device has accepted,
 so pages still dirty in the page cache, and an uncommitted journal transaction, are lost, as at a power cut. The
 copy is attached to a second loop device and mounted (the journal is replayed, as after a reboot), and the design's
 recovery procedure reads it. This is the prefix-of-the-block-stream crash model of CrashMonkey, taken at one instant
@@ -44,6 +44,14 @@ def _copy(src, dst):
     _sh('cp', '--sparse=always', src, dst)
 
 
+def _snapshot(src, dst):
+    """Atomic point-in-time copy of a live loop device's backing file. A reflink clone takes the file's I/O lock and
+    flushes its dirty pages first, so it holds exactly the writes the loop device had completed and none it had
+    not; a plain copy would read blocks at different times and could combine a newer journal commit with older
+    data, a state no power cut produces. The work directory must be on a file system with reflink (XFS, Btrfs)."""
+    _sh('cp', '--reflink=always', src, dst)
+
+
 def template(path, platform='ext4'):
     if not os.path.exists(path):
         mk, mb, _ = PLATFORMS[platform]
@@ -78,7 +86,7 @@ def crash_once(work, tmpl, design, rate, crash_at, k, platform='ext4'):
     if platform == 'btrfs':                            # fresh file system per trial: btrfs tracks devices by fsid
         _sh('truncate', '-s', '%dM' % PLATFORMS[platform][1], img); _sh(*(PLATFORMS[platform][0] + [img]))
     else:
-        _copy(tmpl, img)
+        _sh('cp', '--reflink=always', tmpl, img)
     opts = PLATFORMS[platform][2]
     loop = _sh('losetup', '-f', '--show', img)
     _sh(*(['mount'] + (['-o', opts] if opts else []) + [loop, mnt]))
@@ -96,7 +104,7 @@ def crash_once(work, tmpl, design, rate, crash_at, k, platform='ext4'):
     time.sleep(max(0.0, crash_at - (time.monotonic() - t_start)))
     os.kill(pid, signal.SIGSTOP)
     shm.seek(0); acked, t_ack = struct.unpack('qd', shm.read(16))
-    _copy(img, snap)                                   # the power cut: what the device holds now
+    _snapshot(img, snap)                               # the power cut: what the device holds now
     os.kill(pid, signal.SIGKILL); os.waitpid(pid, 0)
     if platform == 'btrfs':                            # the copy has the live device's fsid: retire the live one first
         subprocess.run(['umount', mnt]); subprocess.run(['losetup', '-d', loop])
@@ -130,7 +138,7 @@ def crash_once(work, tmpl, design, rate, crash_at, k, platform='ext4'):
                 rolled_back_to_start=(status == 'ok' and n == 0))
 
 
-def campaign(out, designs, rates, trials=16, window=(40.0, 100.0), parallel=16, seed=2028, work='/tmp/e4work', log=print,
+def campaign(out, designs, rates, trials=16, window=(40.0, 100.0), parallel=16, seed=2028, work='/mnt/rl/e4work', log=print,
              platform='ext4'):
     os.makedirs(work, exist_ok=True)
     tmpl = template(os.path.join(work, 'template-%s.img' % platform), platform)
