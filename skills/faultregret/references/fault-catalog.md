@@ -13,9 +13,11 @@ Outcome classes after a power loss: nothing lost / last few seconds lost / last 
 state unusable (empty or corrupt file) / state valid but old.
 
 What real platforms do (block-level power-loss snapshots on Linux 6.18, kernel defaults unless named, a record
-rewritten about once a second): truncate-and-overwrite without `fsync` left an **empty file** even on default ext4,
-and on ext4 with `noauto_da_alloc` and on XFS; rename without `fsync` was safe on default ext4 (its `auto_da_alloc`
-heuristic) but left an **empty file** on ext4 with `noauto_da_alloc` and on XFS. Designs that leave durability to
+rewritten about once a second): truncate-and-overwrite without `fsync` left an **empty file** in every crash on
+default ext4 and on ext4 with `noauto_da_alloc`, and in most crashes with `data=writeback` and on XFS; rename without
+`fsync` left an **empty file** in every crash on XFS and with `noauto_da_alloc`, and in about one crash in six on
+default ext4 (its `auto_da_alloc` heuristic narrows the window). Btrfs produced no empty file. The risk depends on
+the update rate: on default ext4, a record rewritten every ten seconds came through every crash tested. Designs that leave durability to
 writeback otherwise lost the last seconds. SQLite's rollback journal with `synchronous=FULL` lost the transaction
 committed just before the power loss, as SQLite documents (EXTRA syncs the directory in DELETE mode). Rename with
 `fsync` of the file but not the directory can lose the last update. A tool that models POSIX semantics (such as

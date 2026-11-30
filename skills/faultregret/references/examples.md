@@ -37,8 +37,9 @@ What matters is the outcome class, not the number of updates lost:
   on a wrong record until someone notices.
 
 Measured on real Linux file systems with block-level power-loss snapshots (kernel defaults unless named):
-truncate-and-overwrite without `fsync` left an empty file even on default ext4; rename without `fsync` was safe on
-default ext4 but left an empty file on ext4 with `noauto_da_alloc` and on XFS; designs that leave durability to
+truncate-and-overwrite without `fsync` left an empty file even on default ext4 (at one update per second); rename
+without `fsync` left one on XFS and on ext4 with `noauto_da_alloc` in every crash, and on default ext4 in about one
+crash in six; Btrfs produced none; designs that leave durability to
 writeback otherwise lost the last seconds; SQLite's rollback journal with `synchronous=FULL` lost the transaction
 committed just before the power loss, as its documentation warns (EXTRA syncs the directory).
 
@@ -46,8 +47,8 @@ So the decision usually comes down to: never overwrite in place without `fsync`,
 if the code may run on a platform without the ext4 heuristic (testing on default ext4 alone will not reveal it); among the remaining designs, the choice is often trivial for a low-rate record
 (the overhead differences are worth less than the threshold), and only a priced overhead (flash wear on an
 embedded device, latency on a hot path) makes it a real trade-off. A replenishment study on 3,073 real Walmart
-seasons priced an unusable record at about $108 per item-season (four to eight times a normal season) and a few
-lost seconds at cents.
+seasons priced an empty record at up to $108 per item-season (up to eight times a normal season) and a few lost
+seconds at fractions of a cent; among the 17 designs that avoid the two unsafe idioms the choice was trivial.
 
 ## 3. Backup frequency for a startup database
 
