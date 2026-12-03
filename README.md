@@ -1,40 +1,154 @@
 # FaultRegret
 
-**Choose a fault-tolerance mechanism by what its faults cost your system, and know when the choice does not matter.**
+**Choose a fault-tolerance mechanism by what its faults would cost you, and know when the choice does not matter.**
 
-Every product makes reliability decisions: `fsync` every write or not, retries or a fallback, hourly backups or
-point-in-time recovery, one replica or three. They are usually made with proxy metrics such as uptime, data lost,
-"recovers to a consistent state" or an RPO, or by copying what a bigger company does. Those metrics are cheap to
-state but they are not what the business loses, and they mislead in both directions:
+FaultRegret is a decision-support framework for the reliability choices every software product has to make:
 
-- **Over-engineering.** A safeguard can remove failures that cost nothing, such as data the next reconciliation
-  re-derives or a retry nobody would notice.
-- **A hidden costly failure.** A store that always recovers a perfectly valid state can still be expensive if that
-  state is old.
+- `fsync` on every write, or not;
+- retries, a fallback, or both;
+- hourly backups or point-in-time recovery;
+- one replica or three;
+- at-least-once or exactly-once delivery.
 
-FaultRegret prices each fault by its **regret**: the cost the system incurs with the fault minus the cost of the
-same period without it. A mechanism is worth its overhead only if the regret it removes is worth more than what it
-costs to run.
+You can use it as an AI agent skill, as a prompt for any assistant, as a small calculator, or by hand. An Obsidian
+knowledge base explains every part.
 
-## The core value
+---
 
-| You get | So that you |
+## The problem it solves
+
+Reliability decisions are usually settled with **proxy metrics** or **habit**:
+
+- "We need 99.9% uptime."
+- "Never lose a write."
+- "It recovers to a consistent state."
+- "RPO of five minutes."
+- "That's what the big companies do."
+
+Proxies are cheap to state and easy to measure, but none of them is what your business actually loses when
+something fails. They mislead in both directions:
+
+- **You over-engineer.** A safeguard can remove failures that cost almost nothing, such as data that the next sync
+  re-derives anyway, or a blip a retry already hides from the user. You pay its overhead on every request, forever,
+  for a benefit nobody would notice.
+- **You miss the failure that hurts.** A database that "always recovers a consistent state" can recover an *old*
+  one. A policy that "fails rarely" can fail exactly on the requests that carry the most money. The proxy says
+  you're fine while the business bleeds.
+
+Then there's the third waste: teams debate for days between options that, priced honestly, differ by less than
+anyone would care about.
+
+## The idea
+
+FaultRegret asks one question of every option: **what does a fault cost us under this option, compared with the
+same period in which no fault happened?**
+
+That difference is the option's **regret**:
+
+```
+regret = cost of the period with the fault − cost of the same period without it
+```
+
+The fault-free period is a **twin**: same workload, same inputs, same days, with only the fault removed. Comparing
+against the twin isolates what the fault itself did, and strips out everything that would have happened anyway
+(a slow month, a demand spike, a customer who would have left regardless).
+
+An option is worth its overhead only when the regret it removes is worth more than what it costs to run. That's
+the whole idea. The rest of the framework makes it practical and honest.
+
+## How it works
+
+1. **Frame the decision.** List the real options, including what you do today.
+2. **Fix a unit and a threshold first.** Choose one cost unit (dollars per month, hours of rework, lost orders) and
+   a **materiality threshold**: the smallest difference worth acting on. Fixing it *before* computing stops you
+   from moving the goalposts later.
+3. **Describe what faults do.** For each option, sort what a fault can do into a few **outcome classes** (nothing
+   lost, last seconds lost, record unusable, restored but old, etc.), each with a probability and a cost. Include
+   what recovery does: a restart, a replay, a reconciliation or a human. Recovery often decides most of the cost.
+4. **Price the overhead.** What each option costs to run: latency, compute, storage, money, operator time. If it
+   isn't money, put a price on it (**κ**, "what is one unit of overhead worth to us?").
+5. **Compute regret per option**, with ranges wherever you are unsure. Any input can be a range.
+6. **Get a verdict:**
+   - the **safe set**: options whose worst-case regret is below the threshold;
+   - the **choice**: the option that minimizes regret plus priced overhead;
+   - the **triviality verdict**: if every safe option is within the threshold of the best, the choice doesn't
+     matter, so pick the cheapest and move on;
+   - **break-even prices**: how much overhead would have to cost before the choice changes;
+   - if nothing is safe, the fix is in the application (its recovery, its reconciliation), not in a stronger
+     mechanism.
+7. **Check your usual metric.** Would "never lose data" or "99.9%" have picked the same options? FaultRegret reports
+   what your proxy would **wrongly reject** (safe options it throws away) and **wrongly accept** (costly ones it
+   lets through). If it agrees, you can keep trusting it for this kind of decision.
+8. **Find the fragile assumption.** Sensitivity shows which single input would flip the choice, so you know exactly
+   what to measure next.
+9. **Write it down.** A short decision record: options, assumptions, ranges, verdict, and what would make you
+   revisit it.
+
+## A quick example
+
+A checkout service handles about 4,000 checkouts a day. Its payment provider has about 30 short blips a day and two
+one-minute incidents. A failed checkout loses its margin. The usual rule is "a policy is fine if it fails fewer
+than 150 checkouts a month."
+
+| Option | Regret per month, worst case | Usual rule, on everyday blips |
+|---|---|---|
+| No retry | $1,024 | accepts |
+| 3 immediate retries | $1,024 | accepts |
+| 3 retries with backoff | $962 | accepts |
+| Hedged second request | $1,014 | accepts |
+| Backoff, then accept and authorize later | **$116** | accepts |
+
+With a $300 threshold, only the last option is safe. On everyday blips the usual rule accepts every option, yet three
+of them cost $600–700 a month in lost margins: counting failures misses that each failure costs money. Backoff alone
+is enough *if* incidents are rare, and the sensitivity analysis tells you that's the number to pin down. (This is
+the sample study shipped with the calculator.)
+
+## What you get
+
+| Output | What it does for you |
 |---|---|
-| Regret per option, in your business's unit, with ranges | compare a file-system flag, a database setting and an application fix on one scale |
-| The safe set and the cheapest safe option | stop paying for protection against failures that cost nothing |
-| A **triviality verdict** | know when every safe option is good enough, and stop deliberating |
-| Break-even prices with ranges | know how expensive overhead must be before the choice changes |
-| A check of your usual metric | learn whether "99.9%", "never lose a write" or "RPO 5 min" can be trusted for this kind of decision |
-| Sensitivity | know which single number would flip the decision and how to pin it down |
-| A decision record | leave a defensible, revisitable decision behind |
+| **Regret table** per option, in your own unit, with ranges | Compares a file-system flag, a database setting and an application fix on one scale |
+| **Safe set** and the cheapest safe option | Stops you paying for protection against failures that cost nothing |
+| **Triviality verdict** | Tells you when every safe option is good enough, so you can stop deliberating |
+| **Frontier and break-even prices** | Shows how expensive overhead must be before the choice changes, which tells you how firm the decision is |
+| **Usual-metric check** | Tells you whether "99.9%", "never lose a write" or "RPO 5 min" can be trusted for this decision |
+| **Sensitivity** | Names the one number that would flip the decision, and what to measure next |
+| **Decision record** | Leaves a defensible, revisitable decision behind for your team |
+
+## Who it helps
+
+- **Founders and small teams** deciding how much reliability to buy before they have an SRE: replicas, backups,
+  multi-AZ, paid tiers.
+- **Backend and systems developers** choosing durability settings, retry and timeout policies, delivery guarantees,
+  cache freshness, failover.
+- **Embedded and edge developers**, for whom every `fsync` wears flash or costs battery, and over-protection has a
+  real price.
+- **Engineering leads and reviewers** who need a design review to end with a decision and a reason, not a debate.
+- **Teams after an incident** asking which mechanism to change, and whether the change is worth it.
+
+It fits any decision where a fault has a cost you can estimate, even roughly, and the options differ in what they
+cost to run. For a quick check of whether a decision fits, see
+[Applicability check](vault/FaultRegret/Applicability%20check.md).
+
+## Three ways to use it
+
+- **Design support:** before you build, choose the mechanism.
+- **Evaluation audit:** after you've chosen, check whether the metric you rely on is steering you right.
+- **Incident analysis:** after something broke, price what the fault cost and decide what to change.
 
 ## Use it
 
 ### As an Agent Skill (Claude, Codex, ChatGPT, Gemini CLI and other compatible agents)
 
-[`skills/faultregret`](skills/faultregret) is a skill in the open [Agent Skills](https://agentskills.io) format:
-a `SKILL.md` with the procedure, plus references (cost modelling, a catalogue of common decisions and faults,
-pitfalls, worked examples), a calculator script and templates. Copy the folder where your agent looks for skills:
+[`skills/faultregret`](skills/faultregret) is a skill in the open [Agent Skills](https://agentskills.io) format. It
+includes:
+
+- a `SKILL.md` with the procedure;
+- references: cost modelling, a catalogue of common decisions and their faults, pitfalls, and worked examples;
+- a calculator script;
+- templates.
+
+Copy the folder to wherever your agent looks for skills:
 
 | Agent | Where to put `skills/faultregret` |
 |---|---|
@@ -48,32 +162,44 @@ git clone https://github.com/Der4ven/FaultRegret
 mkdir -p ~/.claude/skills && cp -r FaultRegret/skills/faultregret ~/.claude/skills/   # or your agent's folder
 ```
 
-Then ask your agent about a real decision, for example *"Our edge agent writes its state file on every event.
-Should we fsync each write?"* or *"Is point-in-time recovery worth it for our Postgres?"*
+Then ask your agent about a real decision, for example:
+
+- *"Our edge agent writes its state file on every event. Should we fsync each write?"*
+- *"Is point-in-time recovery worth it for our Postgres?"*
+- *"Should we retry the payment API, and how?"*
+
+The agent asks for what it needs, estimates what you don't know as ranges, runs the calculator and gives you the
+verdict and a decision record.
 
 ### With any assistant
 
-[`prompt/faultregret-prompt.md`](prompt/faultregret-prompt.md) holds the same procedure as one block of instructions
-for assistants without Agent Skills: a custom GPT, a Gemini Gem, a Claude Project, or any system prompt.
+[`prompt/faultregret-prompt.md`](prompt/faultregret-prompt.md) holds the same procedure as one block of
+instructions. Use it with assistants that don't support Agent Skills: a custom GPT, a Gemini Gem, a Claude Project,
+or any system prompt.
 
-### By hand, or with the calculator
+### With the calculator
 
 ```bash
 python skills/faultregret/scripts/faultregret_calc.py skills/faultregret/assets/study-template.json
 ```
 
-The calculator needs only Python. You describe the options, how often faults happen, what each fault does under
-each option (a few outcome classes with probabilities and costs; any number can be a range), and what each option
-costs to run. It prints the regret table, the frontier and break-even prices, the verdict, the check of your usual
-metric and the sensitivity of the choice, ready for the
-[decision record](skills/faultregret/assets/decision-record-template.md).
+The calculator needs only Python. You describe five things, and any number can be a range:
 
-### For a full study
+- the options;
+- how often faults happen;
+- what each fault does under each option;
+- what each option costs to run;
+- your usual metric.
 
-For simulation-grade studies (real traces, measured fault outcomes, paired runs, bootstrap intervals) use the
-FaultRegret Python library on the [`framework-core`](https://github.com/Der4ven/FaultRegret/tree/framework-core)
-branch. It also includes crash injectors for persistence code (LazyFS, and block-level power-loss snapshots on
-ext4, XFS and Btrfs).
+It prints everything a [decision record](skills/faultregret/assets/decision-record-template.md) needs: the regret
+table, the frontier and break-even prices, the verdict, the usual-metric check and the sensitivity of the choice.
+
+### For simulation-grade studies
+
+When a decision deserves real traces, measured fault outcomes, paired simulation runs and bootstrap intervals, use
+the FaultRegret Python library on the
+[`framework-core`](https://github.com/Der4ven/FaultRegret/tree/framework-core) branch. It includes crash injectors
+for testing persistence code.
 
 ```bash
 pip install "git+https://github.com/Der4ven/FaultRegret@framework-core"
@@ -81,35 +207,27 @@ pip install "git+https://github.com/Der4ven/FaultRegret@framework-core"
 
 ## The knowledge base
 
-[`vault/FaultRegret`](vault/FaultRegret) is an Obsidian vault of the framework: the core value, the concepts
-(regret, the fault-free twin, materiality, the frontier, break-even prices, the triviality verdict, the robust
-choice, the usual-metric check), the procedure, what each output gives you, the three modes of use (design
-support, evaluation audit, incident analysis), playbooks for common decisions, worked examples and templates.
+[`vault/FaultRegret`](vault/FaultRegret) is an Obsidian vault covering the whole framework:
+
+- the core value and the procedure;
+- every concept: regret, the fault-free twin, outcome classes, materiality, the frontier, break-even prices, the
+  triviality verdict, the robust choice, the usual-metric check;
+- what each output gives you;
+- the three modes of use;
+- playbooks for common decisions: persisting state, retries and timeouts, backups, replication and failover,
+  message delivery, caching;
+- worked examples and templates.
+
 Open the folder as a vault in Obsidian and start from `Home`, or open `FaultRegret Map.canvas`.
 
-## The method in one page
+## What FaultRegret is not
 
-1. Frame the decision and its options (include the current setup).
-2. Fix one cost unit and a materiality threshold before computing.
-3. Price outcomes in business terms, including what recovery does.
-4. For each option, what each kind of fault does (outcome classes), and how often faults happen.
-5. Overhead of each option in one unit, and its price if not already money.
-6. Regret = faults per period × Σ (probability × cost), with ranges.
-7. Verdict: safe set, choice, triviality, break-even; if nothing is safe, fix the application, not the mechanism.
-8. Check your usual metric: what it would wrongly reject or wrongly accept.
-9. Sensitivity: which assumption flips the choice.
-10. Write the decision record.
-
-## Where it comes from
-
-FaultRegret was developed as a decision-support framework for choosing operating-system fault-tolerance mechanisms.
-Its first study crashed 19 persistence designs (`fsync`, `fdatasync`, `O_DSYNC`, atomic rename, logging, SQLite
-journal modes) under LazyFS's modelled semantics and on real Linux file systems, and priced the outcomes in a
-replenishment application on 3,073 real Walmart (M5) seasons. The quantity is in the performability tradition
-(Meyer, 1980); what FaultRegret adds is the procedure: paired runs, a stated threshold, a verdict that recognizes
-trivial choices, and a check of the cheaper metric you would otherwise use.
+- **Not a reliability metric.** It doesn't replace monitoring or SLOs. It decides which mechanism is worth having.
+- **Not a fault injector.** It consumes fault outcomes, from estimates, incident history, or crash tests you run.
+- **Not false precision.** Rough estimates with honest ranges are enough. The verdict tells you when the ranges are
+  too wide to decide, and sensitivity tells you which one to narrow.
 
 ## License and citation
 
-MIT, see [LICENSE](LICENSE). If you use FaultRegret in published work, please
-cite it (see [CITATION.cff](CITATION.cff)).
+MIT, see [LICENSE](LICENSE). If you use FaultRegret in published work, please cite it (see
+[CITATION.cff](CITATION.cff)).

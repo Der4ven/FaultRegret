@@ -12,16 +12,14 @@ Faults: process crash, kernel crash, power loss.
 Outcome classes after a power loss: nothing lost / last few seconds lost / last committed transaction lost /
 state unusable (empty or corrupt file) / state valid but old.
 
-What real platforms do (block-level power-loss snapshots on Linux 6.18, kernel defaults unless named, a record
-rewritten about once a second): truncate-and-overwrite without `fsync` left an **empty file** in every crash on
-default ext4 and on ext4 with `noauto_da_alloc`, and in most crashes with `data=writeback` and on XFS; rename without
-`fsync` left an **empty file** in every crash on XFS and with `noauto_da_alloc`, and in about one crash in six on
-default ext4 (its `auto_da_alloc` heuristic narrows the window). Btrfs produced no empty file. The risk depends on
-the update rate: on default ext4, a record rewritten every ten seconds came through every crash tested. Designs that leave durability to
-writeback otherwise lost the last seconds. SQLite's rollback journal with `synchronous=FULL` lost the transaction
-committed just before the power loss, as SQLite documents (EXTRA syncs the directory in DELETE mode). Rename with
-`fsync` of the file but not the directory can lose the last update. A tool that models POSIX semantics (such as
-LazyFS) is a model, not a platform: it can both overstate and hide these losses.
+What platforms do on power loss: overwrite in place without `fsync` can leave an **empty file**; rename without
+`fsync` can too on file systems that do not force data out before the rename (XFS, ext4 with `noauto_da_alloc`),
+while default ext4's `auto_da_alloc` heuristic narrows the window without closing it. The risk grows with the update
+rate, so a slowly updated record can pass every test and still fail in production. Designs that leave durability to
+writeback otherwise lose the last seconds. SQLite's rollback journal with `synchronous=FULL` can lose the
+transaction committed just before the power loss, as SQLite documents (EXTRA syncs the directory in DELETE mode).
+Rename with `fsync` of the file but not the directory can lose the last update. A tool that models POSIX semantics
+is a model, not a platform: it can both overstate and hide these losses.
 
 ## Calling a flaky dependency (retries, timeouts, hedging, fallbacks)
 

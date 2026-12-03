@@ -36,19 +36,19 @@ What matters is the outcome class, not the number of updates lost:
 - An **empty or unusable** record, or one that silently reverts to an old state, is expensive: the application acts
   on a wrong record until someone notices.
 
-Measured on real Linux file systems with block-level power-loss snapshots (kernel defaults unless named):
-truncate-and-overwrite without `fsync` left an empty file even on default ext4 (at one update per second); rename
-without `fsync` left one on XFS and on ext4 with `noauto_da_alloc` in every crash, and on default ext4 in about one
-crash in six; Btrfs produced none; designs that leave durability to
-writeback otherwise lost the last seconds; SQLite's rollback journal with `synchronous=FULL` lost the transaction
-committed just before the power loss, as its documentation warns (EXTRA syncs the directory).
+On power loss, overwriting in place without `fsync` can leave an empty file; a temp file + rename without `fsync`
+can too on file systems that do not force data out before the rename (XFS, ext4 with `noauto_da_alloc`), and
+default ext4's `auto_da_alloc` heuristic narrows that window without closing it.
+Designs that leave durability to writeback otherwise lose the last seconds. SQLite's rollback journal with
+`synchronous=FULL` can lose the transaction committed just before the power loss, as its documentation warns
+(EXTRA syncs the directory).
 
 So the decision usually comes down to: never overwrite in place without `fsync`, and never rename without `fsync`
-if the code may run on a platform without the ext4 heuristic (testing on default ext4 alone will not reveal it); among the remaining designs, the choice is often trivial for a low-rate record
-(the overhead differences are worth less than the threshold), and only a priced overhead (flash wear on an
-embedded device, latency on a hot path) makes it a real trade-off. A replenishment study on 3,073 real Walmart
-seasons priced an empty record at up to $108 per item-season (up to eight times a normal season) and a few lost
-seconds at fractions of a cent; among the 17 designs that avoid the two unsafe idioms the choice was trivial.
+if the code may run on a platform without the ext4 heuristic (testing on default ext4 alone may not reveal it).
+Among the remaining designs, the choice is often trivial for a low-rate record (the overhead differences are worth
+less than the threshold), and only a priced overhead (flash wear on an embedded device, latency on a hot path) makes
+it a real trade-off. Priced, an empty record usually costs many times a normal period, while a few lost seconds
+cost almost nothing.
 
 ## 3. Backup frequency for a startup database
 

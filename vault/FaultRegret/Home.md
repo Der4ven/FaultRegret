@@ -31,7 +31,6 @@ Start with [[Core value]], then follow the [[Procedure]].
 
 ## Examples
 - [[Example - Retry policy]] · [[Example - Backup frequency]] · [[Example - Persisting a small record]]
-- [[Replenishment study]] (the research behind the framework)
 
 ## Templates
 - [[Template - Decision record]] · [[Template - Study spec]]
