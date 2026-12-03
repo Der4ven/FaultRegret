@@ -35,6 +35,13 @@ something fails. They mislead in both directions:
   one. A policy that "fails rarely" can fail exactly on the requests that carry the most money. The proxy says
   you're fine while the business bleeds.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/metric-check-dark.svg">
+    <img src="assets/metric-check-light.svg" alt="Where a usual metric agrees with regret, and where it causes over-engineering or hides a costly failure" width="880">
+  </picture>
+</p>
+
 Then there's the third waste: teams debate for days between options that, priced honestly, differ by less than
 anyone would care about.
 
@@ -49,6 +56,13 @@ That difference is the option's **regret**:
 regret = cost of the period with the fault − cost of the same period without it
 ```
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/regret-dark.svg">
+    <img src="assets/regret-light.svg" alt="A run with a fault against its fault-free twin; the gap at the end of the period is the regret" width="880">
+  </picture>
+</p>
+
 The fault-free period is a **twin**: same workload, same inputs, same days, with only the fault removed. Comparing
 against the twin isolates what the fault itself did, and strips out everything that would have happened anyway
 (a slow month, a demand spike, a customer who would have left regardless).
@@ -57,6 +71,20 @@ An option is worth its overhead only when the regret it removes is worth more th
 the whole idea. The rest of the framework makes it practical and honest.
 
 ## How it works
+
+```mermaid
+flowchart TD
+    A["Frame the decision and its options"] --> B["Fix a cost unit and a materiality threshold"]
+    B --> C["What each fault does under each option,<br/>and what each option costs to run"]
+    C --> E["Regret per option, with ranges"]
+    E --> F{"Any option below<br/>the threshold?"}
+    F -- "no" --> G["Fix the application:<br/>recovery, reconciliation"]
+    F -- "yes" --> H{"Do the safe options<br/>differ materially?"}
+    H -- "no" --> I["Trivial: pick the<br/>cheapest safe option"]
+    H -- "yes" --> J["Choose the lowest<br/>regret + κ × overhead"]
+    I --> K["Check your usual metric, find the fragile assumption,<br/>write the decision record"]
+    J --> K
+```
 
 1. **Frame the decision.** List the real options, including what you do today.
 2. **Fix a unit and a threshold first.** Choose one cost unit (dollars per month, hours of rework, lost orders) and
@@ -90,18 +118,30 @@ A checkout service handles about 4,000 checkouts a day. Its payment provider has
 one-minute incidents. A failed checkout loses its margin. The usual rule is "a policy is fine if it fails fewer
 than 150 checkouts a month."
 
-| Option | Regret per month, worst case | Usual rule, on everyday blips |
-|---|---|---|
-| No retry | $1,024 | accepts |
-| 3 immediate retries | $1,024 | accepts |
-| 3 retries with backoff | $962 | accepts |
-| Hedged second request | $1,014 | accepts |
-| Backoff, then accept and authorize later | **$116** | accepts |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/example-dark.svg">
+    <img src="assets/example-light.svg" alt="Worst-case regret per month for five retry policies against a 300 dollar threshold; only backoff then authorize later is safe" width="880">
+  </picture>
+</p>
 
-With a $300 threshold, only the last option is safe. On everyday blips the usual rule accepts every option, yet three
+With a $300 threshold, only the last option is safe. On everyday blips the usual rule accepts every retry policy, yet three
 of them cost $600–700 a month in lost margins: counting failures misses that each failure costs money. Backoff alone
 is enough *if* incidents are rare, and the sensitivity analysis tells you that's the number to pin down. (This is
 the sample study shipped with the calculator.)
+
+How firm is that choice? Deferring authorization costs a little to run, so the break-even price tells you how
+expensive that overhead would have to get before plain backoff wins again:
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/break-even-dark.svg">
+    <img src="assets/break-even-light.svg" alt="Total cost of two options as the price of overhead rises; the choice holds until the break-even price of about 42" width="880">
+  </picture>
+</p>
+
+The choice holds unless a unit of its overhead is priced above about 42. If yours is nowhere near that, stop
+deliberating.
 
 ## What you get
 
