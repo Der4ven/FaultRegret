@@ -1,0 +1,100 @@
+{
+ "choice": {
+  "0.01": {
+   "default": "rn_none",
+   "textbook": "rn_full",
+   "sqlite": "sq_del_full",
+   "dataloss": "log_fdatasync1",
+   "consistency": "log_none",
+   "faultregret": "log_g100"
+  },
+  "0.115": {
+   "default": "rn_none",
+   "textbook": "rn_full",
+   "sqlite": "sq_del_full",
+   "dataloss": "log_fdatasync1",
+   "consistency": "log_none",
+   "faultregret": "log_g100"
+  },
+  "1.0": {
+   "default": "rn_none",
+   "textbook": "rn_full",
+   "sqlite": "sq_del_full",
+   "dataloss": "log_fdatasync1",
+   "consistency": "log_none",
+   "faultregret": "log_g100"
+  }
+ },
+ "worst_dev": {
+  "ow_none": 108.3292411391389,
+  "ow_fsync": 0.0,
+  "ow_fdatasync": 0.0,
+  "ow_dsync": 0.0,
+  "rn_none": 108.3292411391389,
+  "rn_file": 0.0,
+  "rn_full": 0.0,
+  "log_none": 0.0017659808558827732,
+  "log_fsync1": 0.0,
+  "log_fdatasync1": 0.0,
+  "log_dsync": 0.0,
+  "log_g10": 0.0,
+  "log_g100": 0.0,
+  "sq_del_off": 0.0,
+  "sq_del_normal": 0.0,
+  "sq_del_full": 0.0,
+  "sq_wal_off": 0.0038217598368712074,
+  "sq_wal_normal": 0.0017839642841782255,
+  "sq_wal_full": 0.0
+ },
+ "overhead_paper": {
+  "ow_none": 0.14380757651805817,
+  "ow_fsync": 3.1236740792814306,
+  "ow_fdatasync": 2.8364772540734227,
+  "ow_dsync": 3.3342548687115823,
+  "rn_none": 0.10803367438826557,
+  "rn_file": 3.054153562507459,
+  "rn_full": 5.250367653111987,
+  "log_none": 0.009963489992756308,
+  "log_fsync1": 1.8754570243444584,
+  "log_fdatasync1": 1.7983770739973628,
+  "log_dsync": 2.030720401477216,
+  "log_g10": 0.012299164471514731,
+  "log_g100": 0.01015388289575652,
+  "sq_del_off": 0.08976392359384804,
+  "sq_del_normal": 5.212771600783046,
+  "sq_del_full": 6.132302093933951,
+  "sq_wal_off": 0.033812311353691935,
+  "sq_wal_normal": 0.03287643383783504,
+  "sq_wal_full": 2.722585620648031
+ },
+ "zero_loss": [
+  "ow_fsync",
+  "ow_fdatasync",
+  "ow_dsync",
+  "rn_full",
+  "log_fsync1",
+  "log_fdatasync1",
+  "log_dsync",
+  "sq_wal_full"
+ ],
+ "always_valid": [
+  "ow_fsync",
+  "ow_fdatasync",
+  "ow_dsync",
+  "rn_file",
+  "rn_full",
+  "log_none",
+  "log_fsync1",
+  "log_fdatasync1",
+  "log_dsync",
+  "log_g10",
+  "log_g100",
+  "sq_del_off",
+  "sq_del_normal",
+  "sq_del_full",
+  "sq_wal_off",
+  "sq_wal_normal",
+  "sq_wal_full"
+ ],
+ "materiality": 0.7030000000000001
+}

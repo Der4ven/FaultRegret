@@ -1,0 +1,1431 @@
+{
+ "family": "real",
+ "restart": "recount",
+ "inner": 0,
+ "twin": 14.058088142203399,
+ "materiality": 0.7030000000000001,
+ "updates_per_item_season": 2681.601366742597,
+ "overhead": {
+  "ow_none": 0.14380757651805817,
+  "ow_fsync": 3.1236740792814306,
+  "ow_fdatasync": 2.8364772540734227,
+  "ow_dsync": 3.3342548687115823,
+  "rn_none": 0.10803367438826557,
+  "rn_file": 3.054153562507459,
+  "rn_full": 5.250367653111987,
+  "log_none": 0.009963489992756308,
+  "log_fsync1": 1.8754570243444584,
+  "log_fdatasync1": 1.7983770739973628,
+  "log_dsync": 2.030720401477216,
+  "log_g10": 0.012299164471514731,
+  "log_g100": 0.01015388289575652,
+  "sq_del_off": 0.08976392359384804,
+  "sq_del_normal": 5.212771600783046,
+  "sq_del_full": 6.132302093933951,
+  "sq_wal_off": 0.033812311353691935,
+  "sq_wal_normal": 0.03287643383783504,
+  "sq_wal_full": 2.722585620648031
+ },
+ "cells": {
+  "ext4|ow_none": {
+   "dR": 18.828962762716095,
+   "ci": [
+    17.735307215276492,
+    20.122043655759754
+   ],
+   "material": true,
+   "cvar5": 137.03626051231805,
+   "lost": 68.33333333333333,
+   "inconsistency": 1.0,
+   "rollback": 0.0
+  },
+  "ext4|ow_fsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|ow_fdatasync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|ow_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|rn_none": {
+   "dR": 3.667205745391057,
+   "ci": [
+    3.2728248959198996,
+    4.2213661997544545
+   ],
+   "material": true,
+   "cvar5": 44.46775765083505,
+   "lost": 12.416666666666666,
+   "inconsistency": 0.16666666666666666,
+   "rollback": 0.0
+  },
+  "ext4|rn_file": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|rn_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|log_none": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 10.666666666666666,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|log_fsync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|log_fdatasync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|log_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|log_g10": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 3.8333333333333335,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|log_g100": {
+   "dR": -8.574184292141128e-06,
+   "ci": [
+    -2.3290000311679243e-05,
+    -1.7854899395733785e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 21.833333333333332,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|sq_del_off": {
+   "dR": -2.2696759126654095e-06,
+   "ci": [
+    -9.518599429656076e-06,
+    1.7290978802733943e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 11.583333333333334,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|sq_del_normal": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|sq_del_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|sq_wal_off": {
+   "dR": 0.0002816669976854458,
+   "ci": [
+    -1.0986718347193198e-05,
+    0.001484557858780854
+   ],
+   "material": false,
+   "cvar5": 0.005853633684721507,
+   "lost": 19.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|sq_wal_normal": {
+   "dR": 0.00027208727024529566,
+   "ci": [
+    -2.2063427447708368e-05,
+    0.001446442634006211
+   ],
+   "material": false,
+   "cvar5": 0.005853633684721507,
+   "lost": 21.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4|sq_wal_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|ow_none": {
+   "dR": 18.828962762716095,
+   "ci": [
+    17.735307215276492,
+    20.122043655759754
+   ],
+   "material": true,
+   "cvar5": 137.03626051231805,
+   "lost": 73.08333333333333,
+   "inconsistency": 1.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|ow_fsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|ow_fdatasync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|ow_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|rn_none": {
+   "dR": 18.828962762716095,
+   "ci": [
+    17.735307215276492,
+    20.122043655759754
+   ],
+   "material": true,
+   "cvar5": 137.03626051231805,
+   "lost": 63.333333333333336,
+   "inconsistency": 1.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|rn_file": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|rn_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|log_none": {
+   "dR": -1.0442039769395907e-05,
+   "ci": [
+    -2.5159574610568302e-05,
+    -2.5733105841494677e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 19.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|log_fsync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|log_fdatasync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|log_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|log_g10": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 3.6666666666666665,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|log_g100": {
+   "dR": -1.5288638499764183e-05,
+   "ci": [
+    -7.240044504792005e-05,
+    -1.067993696653871e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 15.833333333333334,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|sq_del_off": {
+   "dR": -3.3509912954834225e-06,
+   "ci": [
+    -1.5708908682585397e-05,
+    1.0717731239461687e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 12.416666666666666,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|sq_del_normal": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|sq_del_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|sq_wal_off": {
+   "dR": -2.4158448641452112e-05,
+   "ci": [
+    -7.751282492632254e-05,
+    -7.94464105393041e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 20.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|sq_wal_normal": {
+   "dR": -3.65370293543033e-06,
+   "ci": [
+    -1.5173339777910049e-05,
+    1.0377605894967837e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 16.166666666666668,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-noautoalloc|sq_wal_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|ow_none": {
+   "dR": 17.550779933846282,
+   "ci": [
+    16.477282634966468,
+    18.793890245689504
+   ],
+   "material": true,
+   "cvar5": 129.82921964112228,
+   "lost": 61.916666666666664,
+   "inconsistency": 0.9166666666666666,
+   "rollback": 0.0
+  },
+  "ext4-writeback|ow_fsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|ow_fdatasync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|ow_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|rn_none": {
+   "dR": 3.140985181048934,
+   "ci": [
+    2.8144065145294532,
+    3.5345427103034637
+   ],
+   "material": true,
+   "cvar5": 37.837975534116396,
+   "lost": 13.0,
+   "inconsistency": 0.16666666666666666,
+   "rollback": 0.0
+  },
+  "ext4-writeback|rn_file": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|rn_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|log_none": {
+   "dR": -3.407112023320238e-06,
+   "ci": [
+    -1.3258845304623159e-05,
+    1.3434955274896343e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 15.916666666666666,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|log_fsync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|log_fdatasync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|log_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|log_g10": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 4.666666666666667,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|log_g100": {
+   "dR": -3.230246820888073e-06,
+   "ci": [
+    -1.3448370665667634e-05,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 15.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|sq_del_off": {
+   "dR": -1.3149249381402575e-05,
+   "ci": [
+    -2.934362102186815e-05,
+    -4.3383698414943615e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 18.583333333333332,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|sq_del_normal": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|sq_del_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|sq_wal_off": {
+   "dR": -1.4198914327172778e-05,
+   "ci": [
+    -3.1281009801854296e-05,
+    -5.494279744457327e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 18.416666666666668,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|sq_wal_normal": {
+   "dR": -1.6808999229685982e-05,
+   "ci": [
+    -7.346502231387207e-05,
+    -2.305935481915132e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 20.75,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "ext4-writeback|sq_wal_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|ow_none": {
+   "dR": 12.930646058544868,
+   "ci": [
+    12.099580301058044,
+    13.838243971651487
+   ],
+   "material": true,
+   "cvar5": 98.03517810483174,
+   "lost": 44.583333333333336,
+   "inconsistency": 0.6666666666666666,
+   "rollback": 0.0
+  },
+  "xfs|ow_fsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|ow_fdatasync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|ow_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|rn_none": {
+   "dR": 18.828962762716095,
+   "ci": [
+    17.735307215276492,
+    20.122043655759754
+   ],
+   "material": true,
+   "cvar5": 137.03626051231805,
+   "lost": 71.25,
+   "inconsistency": 1.0,
+   "rollback": 0.0
+  },
+  "xfs|rn_file": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|rn_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|log_none": {
+   "dR": 0.00026987210883383273,
+   "ci": [
+    -2.4904878795271044e-05,
+    0.0014376484252694559
+   ],
+   "material": false,
+   "cvar5": 0.005853633684721507,
+   "lost": 25.0,
+   "inconsistency": 0.0,
+   "rollback": 0.08333333333333333
+  },
+  "xfs|log_fsync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|log_fdatasync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|log_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|log_g10": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 3.8333333333333335,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|log_g100": {
+   "dR": 0.0006849636137114608,
+   "ci": [
+    0.00019888426727121636,
+    0.0018988466716950095
+   ],
+   "material": false,
+   "cvar5": 0.015184792101453072,
+   "lost": 33.083333333333336,
+   "inconsistency": 0.0,
+   "rollback": 0.16666666666666666
+  },
+  "xfs|sq_del_off": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 9.666666666666666,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|sq_del_normal": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|sq_del_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "xfs|sq_wal_off": {
+   "dR": 0.0004074384326635209,
+   "ci": [
+    4.0055316236637945e-05,
+    0.00111481611640706
+   ],
+   "material": false,
+   "cvar5": 0.010215574094449367,
+   "lost": 37.333333333333336,
+   "inconsistency": 0.0,
+   "rollback": 0.08333333333333333
+  },
+  "xfs|sq_wal_normal": {
+   "dR": 0.0004548404861820437,
+   "ci": [
+    4.252829828935506e-05,
+    0.0016778994799463583
+   ],
+   "material": false,
+   "cvar5": 0.010453081272192733,
+   "lost": 28.75,
+   "inconsistency": 0.0,
+   "rollback": 0.16666666666666666
+  },
+  "xfs|sq_wal_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|ow_none": {
+   "dR": -3.7935323281769928e-06,
+   "ci": [
+    -1.958312120897473e-05,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 13.25,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|ow_fsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|ow_fdatasync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|ow_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|rn_none": {
+   "dR": 6.972571804180512e-07,
+   "ci": [
+    -1.2924766941431662e-06,
+    5.373982109958537e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 16.25,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|rn_file": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.8333333333333334,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|rn_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|log_none": {
+   "dR": 0.0014607371391672775,
+   "ci": [
+    0.0006421877828549166,
+    0.0029272296104451982
+   ],
+   "material": false,
+   "cvar5": 0.03172964379098662,
+   "lost": 43.5,
+   "inconsistency": 0.0,
+   "rollback": 0.3333333333333333
+  },
+  "btrfs|log_fsync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|log_fdatasync1": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|log_dsync": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|log_g10": {
+   "dR": 1.3434955274896343e-06,
+   "ci": [
+    0.0,
+    6.717477637448171e-06
+   ],
+   "material": false,
+   "cvar5": 2.6984063764546707e-05,
+   "lost": 3.9166666666666665,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|log_g100": {
+   "dR": 0.00023783333122890255,
+   "ci": [
+    -6.244435155068497e-05,
+    0.0013944230950728546
+   ],
+   "material": false,
+   "cvar5": 0.005853633684721507,
+   "lost": 30.5,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|sq_del_off": {
+   "dR": 0.0006145433620765717,
+   "ci": [
+    0.00010609498963401043,
+    0.0017635044620529041
+   ],
+   "material": false,
+   "cvar5": 0.012848034486811988,
+   "lost": 28.0,
+   "inconsistency": 0.0,
+   "rollback": 0.08333333333333333
+  },
+  "btrfs|sq_del_normal": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|sq_del_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 1.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|sq_wal_off": {
+   "dR": 0.00020430432993292998,
+   "ci": [
+    -0.00021047414891243836,
+    0.0012672852928171676
+   ],
+   "material": false,
+   "cvar5": 0.008149602006998755,
+   "lost": 39.5,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  },
+  "btrfs|sq_wal_normal": {
+   "dR": 0.0004383735249499367,
+   "ci": [
+    3.879364209638833e-05,
+    0.0015880759813389413
+   ],
+   "material": false,
+   "cvar5": 0.010168027931603433,
+   "lost": 29.75,
+   "inconsistency": 0.0,
+   "rollback": 0.08333333333333333
+  },
+  "btrfs|sq_wal_full": {
+   "dR": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "material": false,
+   "cvar5": 0.0,
+   "lost": 0.0,
+   "inconsistency": 0.0,
+   "rollback": 0.0
+  }
+ },
+ "classical": {
+  "ext4": {
+   "data_loss": {
+    "measure": "data loss (updates)",
+    "precision": 0.18181818181818182,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [
+     "log_g10",
+     "log_g100",
+     "log_none",
+     "rn_file",
+     "sq_del_full",
+     "sq_del_normal",
+     "sq_del_off",
+     "sq_wal_normal",
+     "sq_wal_off"
+    ],
+    "tau_b": 0.4142857142857143,
+    "tied_share": 0.7953216374269005,
+    "tau_b_ci": [
+     0.4142857142857143,
+     0.4142857142857143
+    ],
+    "tau_b_unrounded": 0.3861740990571593,
+    "tied_share_cents": 0.7953216374269005
+   },
+   "consistency": {
+    "measure": "inconsistency",
+    "precision": 1.0,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [],
+    "tau_b": 1.0,
+    "tied_share": 0.7953216374269005,
+    "tau_b_ci": [
+     1.0,
+     1.0
+    ],
+    "tau_b_unrounded": 0.5516772843673704,
+    "tied_share_cents": 0.7953216374269005
+   }
+  },
+  "ext4-noautoalloc": {
+   "data_loss": {
+    "measure": "data loss (updates)",
+    "precision": 0.18181818181818182,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [
+     "log_g10",
+     "log_g100",
+     "log_none",
+     "rn_file",
+     "sq_del_full",
+     "sq_del_normal",
+     "sq_del_off",
+     "sq_wal_normal",
+     "sq_wal_off"
+    ],
+    "tau_b": 0.49280538030458115,
+    "tied_share": 0.8011695906432749,
+    "tau_b_ci": [
+     0.49280538030458115,
+     0.49280538030458115
+    ],
+    "tau_b_unrounded": -0.16550318531021113,
+    "tied_share_cents": 0.8011695906432749
+   },
+   "consistency": {
+    "measure": "inconsistency",
+    "precision": 1.0,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [],
+    "tau_b": 1.0,
+    "tied_share": 0.8011695906432749,
+    "tau_b_ci": [
+     1.0,
+     1.0
+    ],
+    "tau_b_unrounded": 0.5437390678561211,
+    "tied_share_cents": 0.8011695906432749
+   }
+  },
+  "ext4-writeback": {
+   "data_loss": {
+    "measure": "data loss (updates)",
+    "precision": 0.18181818181818182,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [
+     "log_g10",
+     "log_g100",
+     "log_none",
+     "rn_file",
+     "sq_del_full",
+     "sq_del_normal",
+     "sq_del_off",
+     "sq_wal_normal",
+     "sq_wal_off"
+    ],
+    "tau_b": 0.35714285714285715,
+    "tied_share": 0.7953216374269005,
+    "tau_b_ci": [
+     0.35714285714285715,
+     0.35714285714285715
+    ],
+    "tau_b_unrounded": -0.2511059282297378,
+    "tied_share_cents": 0.7953216374269005
+   },
+   "consistency": {
+    "measure": "inconsistency",
+    "precision": 1.0,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [],
+    "tau_b": 1.0,
+    "tied_share": 0.7953216374269005,
+    "tau_b_ci": [
+     1.0,
+     1.0
+    ],
+    "tau_b_unrounded": 0.5492942180025514,
+    "tied_share_cents": 0.7953216374269005
+   }
+  },
+  "xfs": {
+   "data_loss": {
+    "measure": "data loss (updates)",
+    "precision": 0.18181818181818182,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [
+     "log_g10",
+     "log_g100",
+     "log_none",
+     "rn_file",
+     "sq_del_full",
+     "sq_del_normal",
+     "sq_del_off",
+     "sq_wal_normal",
+     "sq_wal_off"
+    ],
+    "tau_b": 0.5,
+    "tied_share": 0.7953216374269005,
+    "tau_b_ci": [
+     0.5,
+     0.5
+    ],
+    "tau_b_unrounded": 0.8748025509254017,
+    "tied_share_cents": 0.7953216374269005
+   },
+   "consistency": {
+    "measure": "inconsistency",
+    "precision": 1.0,
+    "recall": 1.0,
+    "misses": [],
+    "false_alarms": [],
+    "tau_b": 1.0,
+    "tied_share": 0.7953216374269005,
+    "tau_b_ci": [
+     1.0,
+     1.0
+    ],
+    "tau_b_unrounded": 0.5516772843673704,
+    "tied_share_cents": 0.7953216374269005
+   }
+  },
+  "btrfs": {
+   "data_loss": {
+    "measure": "data loss (updates)",
+    "precision": 0.0,
+    "recall": NaN,
+    "misses": [],
+    "false_alarms": [
+     "log_g10",
+     "log_g100",
+     "log_none",
+     "ow_none",
+     "rn_file",
+     "rn_none",
+     "sq_del_full",
+     "sq_del_normal",
+     "sq_del_off",
+     "sq_wal_normal",
+     "sq_wal_off"
+    ],
+    "tau_b": NaN,
+    "tied_share": 1.0,
+    "tau_b_ci": null,
+    "tau_b_unrounded": 0.6077450578710475,
+    "tied_share_cents": 1.0
+   },
+   "consistency": {
+    "measure": "inconsistency",
+    "precision": NaN,
+    "recall": NaN,
+    "misses": [],
+    "false_alarms": [],
+    "tau_b": NaN,
+    "tied_share": 1.0,
+    "tau_b_ci": null,
+    "tau_b_unrounded": NaN,
+    "tied_share_cents": 1.0
+   }
+  }
+ },
+ "frontier": [
+  {
+   "mechanism": "log_none",
+   "regret": 0.0014607371391672775,
+   "overhead": 0.009963489992756308
+  },
+  {
+   "mechanism": "log_g100",
+   "regret": 0.0006849636137114608,
+   "overhead": 0.01015388289575652
+  },
+  {
+   "mechanism": "log_g10",
+   "regret": 1.3434955274896343e-06,
+   "overhead": 0.012299164471514731
+  },
+  {
+   "mechanism": "log_fdatasync1",
+   "regret": 0.0,
+   "overhead": 1.7983770739973628
+  }
+ ],
+ "break_even": [
+  {
+   "cheaper": "log_none",
+   "protective": "log_g100",
+   "price": 4.074592661969929,
+   "ci": [
+    1.1899561054761896,
+    10.848472156304622
+   ]
+  },
+  {
+   "cheaper": "log_g100",
+   "protective": "log_g10",
+   "price": 0.31866218677721037,
+   "ci": [
+    0.11408062374620212,
+    0.8001692996096001
+   ]
+  },
+  {
+   "cheaper": "log_g10",
+   "protective": "log_fdatasync1",
+   "price": 7.522043245282023e-07,
+   "ci": [
+    0.0,
+    3.761021622641011e-06
+   ]
+  }
+ ],
+ "verdict": "Log, never synced is the cheapest mechanism whose regret is immaterial in the worst case over 5 fault model(s) (0.001461, threshold 0.703). The safest mechanism, Log + fdatasync each, reduces regret by less than the threshold and costs 1.788 more s of persist time per item-season; it is worth it only if one unit costs less than 0.0008168. To choose among the 17 safe mechanisms, state the price of one unit of overhead and where it comes from; without one, the cheapest safe mechanism is the default."
+}

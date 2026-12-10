@@ -1,0 +1,409 @@
+{
+ "lazyfs": {
+  "overhead": {
+   "ow_none": 0.14380757651805817,
+   "ow_fsync": 3.1236740792814306,
+   "ow_fdatasync": 2.8364772540734227,
+   "ow_dsync": 3.3342548687115823,
+   "rn_none": 0.10803367438826557,
+   "rn_file": 3.054153562507459,
+   "rn_full": 5.250367653111987,
+   "log_none": 0.009963489992756308,
+   "log_fsync1": 1.8754570243444584,
+   "log_fdatasync1": 1.7983770739973628,
+   "log_dsync": 2.030720401477216,
+   "log_g10": 0.012299164471514731,
+   "log_g100": 0.01015388289575652,
+   "sq_del_off": 0.08976392359384804,
+   "sq_del_normal": 5.212771600783046,
+   "sq_del_full": 6.132302093933951,
+   "sq_wal_off": 0.033812311353691935,
+   "sq_wal_normal": 0.03287643383783504,
+   "sq_wal_full": 2.722585620648031
+  },
+  "frontier": [
+   {
+    "mechanism": "log_none",
+    "regret": 108.14505236804638,
+    "overhead": 0.009963489992756308
+   },
+   {
+    "mechanism": "log_g100",
+    "regret": 0.16281816800937526,
+    "overhead": 0.01015388289575652
+   },
+   {
+    "mechanism": "log_g10",
+    "regret": 0.008162082150962828,
+    "overhead": 0.012299164471514731
+   },
+   {
+    "mechanism": "log_fdatasync1",
+    "regret": 1.3434955274896343e-06,
+    "overhead": 1.7983770739973628
+   },
+   {
+    "mechanism": "log_dsync",
+    "regret": 0.0,
+    "overhead": 2.030720401477216
+   }
+  ],
+  "break_even": [
+   {
+    "cheaper": "log_none",
+    "protective": "log_g100",
+    "price": 567154.7231984624,
+    "ci": [
+     542830.5503716446,
+     597070.7558290708
+    ]
+   },
+   {
+    "cheaper": "log_g100",
+    "protective": "log_g10",
+    "price": 72.09127585209976,
+    "ci": [
+     57.63267061013515,
+     96.11819211121255
+    ]
+   },
+   {
+    "cheaper": "log_g10",
+    "protective": "log_fdatasync1",
+    "price": 0.004569083247662907,
+    "ci": [
+     0.0029721727517751867,
+     0.018809003652865246
+    ]
+   },
+   {
+    "cheaper": "log_fdatasync1",
+    "protective": "log_dsync",
+    "price": 5.782371897923905e-06,
+    "ci": [
+     0.0,
+     2.8911859489619526e-05
+    ]
+   }
+  ],
+  "verdict": "Log, periodic fsync every 100 is the cheapest mechanism whose regret is immaterial in the worst case over 4 fault model(s) (0.1628, threshold 0.703). 1 mechanism(s) at the same or lower overhead have material regret: Log, never synced. The safest mechanism, Log, O_DSYNC, reduces regret by less than the threshold and costs 2.021 more s of persist time per item-season; it is worth it only if one unit costs less than 0.08058. To choose among the 13 safe mechanisms, state the price of one unit of overhead and where it comes from; without one, the cheapest safe mechanism is the default.",
+  "verdict_k": {
+   "0.01": {
+    "choice": "log_g10",
+    "text": "Log, periodic fsync every 100 is the cheapest mechanism whose regret is immaterial in the worst case over 4 fault model(s) (0.1628, threshold 0.703). 1 mechanism(s) at the same or lower overhead have material regret: Log, never synced. The safest mechanism, Log, O_DSYNC, reduces regret by less than the threshold and costs 2.021 more s of persist time per item-season; it is worth it only if one unit costs less than 0.08058. At 0.01 per unit of overhead the rule picks Log, periodic fsync every 10. At this price the overhead differences among the 13 safe mechanisms cost less than the threshold, so the choice among them is trivial."
+   },
+   "0.1": {
+    "choice": "log_g10",
+    "text": "Log, periodic fsync every 100 is the cheapest mechanism whose regret is immaterial in the worst case over 4 fault model(s) (0.1628, threshold 0.703). 1 mechanism(s) at the same or lower overhead have material regret: Log, never synced. The safest mechanism, Log, O_DSYNC, reduces regret by less than the threshold and costs 2.021 more s of persist time per item-season; it is worth it only if one unit costs less than 0.08058. At 0.1 per unit of overhead the rule picks Log, periodic fsync every 10. At this price the overhead differences among the 13 safe mechanisms cost less than the threshold, so the choice among them is trivial."
+   },
+   "1.0": {
+    "choice": "log_g10",
+    "text": "Log, periodic fsync every 100 is the cheapest mechanism whose regret is immaterial in the worst case over 4 fault model(s) (0.1628, threshold 0.703). 1 mechanism(s) at the same or lower overhead have material regret: Log, never synced. The safest mechanism, Log, O_DSYNC, reduces regret by less than the threshold and costs 2.021 more s of persist time per item-season; it is worth it only if one unit costs less than 0.08058. At 1 per unit of overhead the rule picks Log, periodic fsync every 10."
+   }
+  },
+  "safe": [
+   "ow_fsync",
+   "ow_fdatasync",
+   "ow_dsync",
+   "rn_file",
+   "rn_full",
+   "log_fsync1",
+   "log_fdatasync1",
+   "log_dsync",
+   "log_g10",
+   "log_g100",
+   "sq_del_normal",
+   "sq_del_full",
+   "sq_wal_full"
+  ],
+  "unsafe": {
+   "ow_none": {
+    "worst": 108.14505236804638,
+    "model": "posix"
+   },
+   "rn_none": {
+    "worst": 108.14505236804638,
+    "model": "wb50"
+   },
+   "log_none": {
+    "worst": 108.14505236804638,
+    "model": "posix"
+   },
+   "sq_del_off": {
+    "worst": 108.14505236804638,
+    "model": "posix"
+   },
+   "sq_wal_off": {
+    "worst": 108.14505236804638,
+    "model": "posix"
+   },
+   "sq_wal_normal": {
+    "worst": 108.14505236804638,
+    "model": "posix"
+   }
+  },
+  "safe_span_s": 6.122148211038195,
+  "trivial_below_kappa": 0.11482897436760767
+ },
+ "real": {
+  "overhead": {
+   "ow_none": 0.14380757651805817,
+   "ow_fsync": 3.1236740792814306,
+   "ow_fdatasync": 2.8364772540734227,
+   "ow_dsync": 3.3342548687115823,
+   "rn_none": 0.10803367438826557,
+   "rn_file": 3.054153562507459,
+   "rn_full": 5.250367653111987,
+   "log_none": 0.009963489992756308,
+   "log_fsync1": 1.8754570243444584,
+   "log_fdatasync1": 1.7983770739973628,
+   "log_dsync": 2.030720401477216,
+   "log_g10": 0.012299164471514731,
+   "log_g100": 0.01015388289575652,
+   "sq_del_off": 0.08976392359384804,
+   "sq_del_normal": 5.212771600783046,
+   "sq_del_full": 6.132302093933951,
+   "sq_wal_off": 0.033812311353691935,
+   "sq_wal_normal": 0.03287643383783504,
+   "sq_wal_full": 2.722585620648031
+  },
+  "frontier": [
+   {
+    "mechanism": "log_none",
+    "regret": 0.0014607371391672775,
+    "overhead": 0.009963489992756308
+   },
+   {
+    "mechanism": "log_g100",
+    "regret": 0.0006849636137114608,
+    "overhead": 0.01015388289575652
+   },
+   {
+    "mechanism": "log_g10",
+    "regret": 1.3434955274896343e-06,
+    "overhead": 0.012299164471514731
+   },
+   {
+    "mechanism": "log_fdatasync1",
+    "regret": 0.0,
+    "overhead": 1.7983770739973628
+   }
+  ],
+  "break_even": [
+   {
+    "cheaper": "log_none",
+    "protective": "log_g100",
+    "price": 4.074592661969929,
+    "ci": [
+     1.0355240313752592,
+     12.15633721046564
+    ]
+   },
+   {
+    "cheaper": "log_g100",
+    "protective": "log_g10",
+    "price": 0.31866218677721037,
+    "ci": [
+     0.03754737167597693,
+     1.0123443638056577
+    ]
+   },
+   {
+    "cheaper": "log_g10",
+    "protective": "log_fdatasync1",
+    "price": 7.522043245282023e-07,
+    "ci": [
+     0.0,
+     3.7314784998796715e-06
+    ]
+   }
+  ],
+  "verdict": "Log, never synced is the cheapest mechanism whose regret is immaterial in the worst case over 5 fault model(s) (0.001461, threshold 0.703). The safest mechanism, Log + fdatasync each, reduces regret by less than the threshold and costs 1.788 more s of persist time per item-season; it is worth it only if one unit costs less than 0.0008168. To choose among the 17 safe mechanisms, state the price of one unit of overhead and where it comes from; without one, the cheapest safe mechanism is the default.",
+  "verdict_k": {
+   "0.01": {
+    "choice": "log_g10",
+    "text": "Log, never synced is the cheapest mechanism whose regret is immaterial in the worst case over 5 fault model(s) (0.001461, threshold 0.703). The safest mechanism, Log + fdatasync each, reduces regret by less than the threshold and costs 1.788 more s of persist time per item-season; it is worth it only if one unit costs less than 0.0008168. At 0.01 per unit of overhead the rule picks Log, periodic fsync every 10. At this price the overhead differences among the 17 safe mechanisms cost less than the threshold, so the choice among them is trivial."
+   },
+   "0.1": {
+    "choice": "log_g10",
+    "text": "Log, never synced is the cheapest mechanism whose regret is immaterial in the worst case over 5 fault model(s) (0.001461, threshold 0.703). The safest mechanism, Log + fdatasync each, reduces regret by less than the threshold and costs 1.788 more s of persist time per item-season; it is worth it only if one unit costs less than 0.0008168. At 0.1 per unit of overhead the rule picks Log, periodic fsync every 10. At this price the overhead differences among the 17 safe mechanisms cost less than the threshold, so the choice among them is trivial."
+   },
+   "1.0": {
+    "choice": "log_g100",
+    "text": "Log, never synced is the cheapest mechanism whose regret is immaterial in the worst case over 5 fault model(s) (0.001461, threshold 0.703). The safest mechanism, Log + fdatasync each, reduces regret by less than the threshold and costs 1.788 more s of persist time per item-season; it is worth it only if one unit costs less than 0.0008168. At 1 per unit of overhead the rule picks Log, periodic fsync every 100."
+   }
+  },
+  "safe": [
+   "ow_fsync",
+   "ow_fdatasync",
+   "ow_dsync",
+   "rn_file",
+   "rn_full",
+   "log_none",
+   "log_fsync1",
+   "log_fdatasync1",
+   "log_dsync",
+   "log_g10",
+   "log_g100",
+   "sq_del_off",
+   "sq_del_normal",
+   "sq_del_full",
+   "sq_wal_off",
+   "sq_wal_normal",
+   "sq_wal_full"
+  ],
+  "unsafe": {
+   "ow_none": {
+    "worst": 108.14505236804638,
+    "model": "ext4-noautoalloc"
+   },
+   "rn_none": {
+    "worst": 108.14505236804638,
+    "model": "xfs"
+   }
+  },
+  "safe_span_s": 6.122338603941195,
+  "trivial_below_kappa": 0.11482540340833987,
+  "single": {
+   "ext4": {
+    "safe": [
+     "ow_fsync",
+     "ow_fdatasync",
+     "ow_dsync",
+     "rn_file",
+     "rn_full",
+     "log_none",
+     "log_fsync1",
+     "log_fdatasync1",
+     "log_dsync",
+     "log_g10",
+     "log_g100",
+     "sq_del_off",
+     "sq_del_normal",
+     "sq_del_full",
+     "sq_wal_off",
+     "sq_wal_normal",
+     "sq_wal_full"
+    ],
+    "cheapest_safe": "log_none",
+    "worst_elsewhere": 0.0014607371391672775,
+    "where": "btrfs",
+    "unsafe_here": [
+     "ow_none",
+     "rn_none"
+    ]
+   },
+   "ext4-noautoalloc": {
+    "safe": [
+     "ow_fsync",
+     "ow_fdatasync",
+     "ow_dsync",
+     "rn_file",
+     "rn_full",
+     "log_none",
+     "log_fsync1",
+     "log_fdatasync1",
+     "log_dsync",
+     "log_g10",
+     "log_g100",
+     "sq_del_off",
+     "sq_del_normal",
+     "sq_del_full",
+     "sq_wal_off",
+     "sq_wal_normal",
+     "sq_wal_full"
+    ],
+    "cheapest_safe": "log_none",
+    "worst_elsewhere": 0.0014607371391672775,
+    "where": "btrfs",
+    "unsafe_here": [
+     "ow_none",
+     "rn_none"
+    ]
+   },
+   "ext4-writeback": {
+    "safe": [
+     "ow_fsync",
+     "ow_fdatasync",
+     "ow_dsync",
+     "rn_file",
+     "rn_full",
+     "log_none",
+     "log_fsync1",
+     "log_fdatasync1",
+     "log_dsync",
+     "log_g10",
+     "log_g100",
+     "sq_del_off",
+     "sq_del_normal",
+     "sq_del_full",
+     "sq_wal_off",
+     "sq_wal_normal",
+     "sq_wal_full"
+    ],
+    "cheapest_safe": "log_none",
+    "worst_elsewhere": 0.0014607371391672775,
+    "where": "btrfs",
+    "unsafe_here": [
+     "ow_none",
+     "rn_none"
+    ]
+   },
+   "xfs": {
+    "safe": [
+     "ow_fsync",
+     "ow_fdatasync",
+     "ow_dsync",
+     "rn_file",
+     "rn_full",
+     "log_none",
+     "log_fsync1",
+     "log_fdatasync1",
+     "log_dsync",
+     "log_g10",
+     "log_g100",
+     "sq_del_off",
+     "sq_del_normal",
+     "sq_del_full",
+     "sq_wal_off",
+     "sq_wal_normal",
+     "sq_wal_full"
+    ],
+    "cheapest_safe": "log_none",
+    "worst_elsewhere": 0.0014607371391672775,
+    "where": "btrfs",
+    "unsafe_here": [
+     "ow_none",
+     "rn_none"
+    ]
+   },
+   "btrfs": {
+    "safe": [
+     "ow_none",
+     "ow_fsync",
+     "ow_fdatasync",
+     "ow_dsync",
+     "rn_none",
+     "rn_file",
+     "rn_full",
+     "log_none",
+     "log_fsync1",
+     "log_fdatasync1",
+     "log_dsync",
+     "log_g10",
+     "log_g100",
+     "sq_del_off",
+     "sq_del_normal",
+     "sq_del_full",
+     "sq_wal_off",
+     "sq_wal_normal",
+     "sq_wal_full"
+    ],
+    "cheapest_safe": "log_none",
+    "worst_elsewhere": 0.0014607371391672775,
+    "where": "btrfs",
+    "unsafe_here": []
+   }
+  }
+ }
+}

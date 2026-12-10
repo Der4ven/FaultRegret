@@ -1,0 +1,41 @@
+design                           LazyFS posix     LazyFS wb2    LazyFS wb10    LazyFS wb50           ext4ext4-noautoallo ext4-writeback            xfs          btrfs
+Overwrite, no sync                      100%I            1.5            5.8           25.7          100%E          100%E           92%E           67%E           13.2
+Overwrite + fsync                         0.4            0.5            0.5            0.6            0.0            0.0            0.0            0.0            0.0
+Overwrite + fdatasync                     0.5            0.5            0.4            0.5            0.0            0.0            0.0            0.0            0.0
+Overwrite, O_DSYNC                        0.3            0.3            0.3            0.3            0.0            0.0            0.0            0.1            0.0
+Rename, no sync                         100%E           58%E           93%E          100%E           17%E          100%E           17%E          100%E           16.2
+Rename + fsync file                       0.8            0.8            0.8            0.8            1.0            1.0            1.0            1.0            0.9
+Rename + fsync file and dir               0.7            0.6            0.7            0.7            0.0            0.0            0.0            0.0            0.0
+Log, never synced                       100%I            1.5            5.7           24.1           10.7           19.0           15.9            8%I           33%I
+Log + fsync each                          0.5            0.5            0.5            0.6            0.0            0.0            0.0            0.0            0.0
+Log + fdatasync each                      0.5            0.4            0.5            0.5            0.0            0.0            0.0            0.0            0.0
+Log, O_DSYNC                              0.0            0.0            0.0            0.0            0.0            0.0            0.0            0.1            0.0
+Log, periodic fsync every 10              4.5            1.4            5.2            5.1            3.8            3.7            4.7            3.8            3.9
+Log, periodic fsync every 100            47.0            1.5            5.9           24.9           21.8           15.8           15.0           17%I           30.5
+SQLite rollback, sync OFF               100%I            1.5            5.7           23.4           11.6           12.4           18.6            9.7            8%I
+SQLite rollback, sync NORMAL              0.0            0.0            0.0            0.0            1.0            1.0            1.0            1.0            1.0
+SQLite rollback, sync FULL                0.0            0.0            0.0            0.0            1.1            1.0            1.0            1.0            1.0
+SQLite WAL, sync OFF                    100%I            1.5            5.5           24.4           19.0           20.0           18.4            8%I           39.5
+SQLite WAL, sync NORMAL                 100%I            1.5            5.5           24.1           21.0           16.2           20.8           17%I            8%I
+SQLite WAL, sync FULL                     0.0            0.0            0.0            0.0            0.0            0.0            0.0            0.0            0.0
+
+rates on ext4 (mean lost seconds incl. in flight / share of crashes losing an acknowledged update)
+Overwrite, no sync                 6.7 / 0.67   100%E / 0.00   100%E / 0.00   100%E / 0.00
+Overwrite + fsync                  0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Overwrite + fdatasync              0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Overwrite, O_DSYNC                 0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Rename, no sync                    6.7 / 0.67    17%E / 0.90     3.3 / 1.00     2.5 / 1.00
+Rename + fsync file                6.7 / 0.67     1.0 / 1.00     0.1 / 0.92     0.0 / 0.50
+Rename + fsync file and dir        0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Log, never synced                 16.7 / 1.00    10.7 / 1.00    18.3 / 1.00    20.6 / 1.00
+Log + fsync each                   0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Log + fdatasync each               0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Log, O_DSYNC                       0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00
+Log, periodic fsync every 10      10.8 / 0.75     3.8 / 0.83     0.4 / 1.00     0.0 / 0.92
+Log, periodic fsync every 100     16.7 / 1.00    21.8 / 1.00     3.7 / 0.92     0.6 / 1.00
+SQLite rollback, sync OFF         16.7 / 0.83    11.6 / 0.92    18.3 / 1.00    15.1 / 1.00
+SQLite rollback, sync NORMAL       5.0 / 0.50     1.0 / 1.00     0.1 / 0.92     0.0 / 0.00
+SQLite rollback, sync FULL         5.0 / 0.50     1.1 / 1.00     0.1 / 1.00     0.0 / 0.00
+SQLite WAL, sync OFF              15.0 / 0.75    19.0 / 1.00    22.4 / 1.00    19.8 / 1.00
+SQLite WAL, sync NORMAL           14.2 / 0.67    21.0 / 1.00    19.8 / 1.00     5.2 / 1.00
+SQLite WAL, sync FULL              0.0 / 0.00     0.0 / 0.00     0.0 / 0.00     0.0 / 0.00

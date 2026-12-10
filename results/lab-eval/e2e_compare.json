@@ -1,0 +1,182 @@
+{
+ "btrfs|log_fdatasync1": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 2.9508368174235025
+ },
+ "btrfs|log_g100": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.1773449977238973
+ },
+ "btrfs|log_none": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.18005017439524332
+ },
+ "btrfs|rn_full": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 4.676818490028381
+ },
+ "btrfs|rn_none": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.25982868671417236
+ },
+ "btrfs|sq_del_full": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 9.805736939112345
+ },
+ "ext4|log_fdatasync1": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 1.7884868383407593
+ },
+ "ext4|log_g100": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.2524770100911458
+ },
+ "ext4|log_none": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.12566777070363364
+ },
+ "ext4|rn_full": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 3.6127206484476724
+ },
+ "ext4|rn_none": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.26816240946451825
+ },
+ "ext4|sq_del_full": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 5.664254387219747
+ },
+ "xfs|log_fdatasync1": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 1.434808333714803
+ },
+ "xfs|log_g100": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.2452625036239624
+ },
+ "xfs|log_none": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 0.2018484671910604
+ },
+ "xfs|rn_full": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 3.1458075443903604
+ },
+ "xfs|rn_none": {
+  "e2e": 90.37396944395466,
+  "priced": 98.04446661712838,
+  "lo": 40.866873444392304,
+  "hi": 185.80591527236336,
+  "agree": true,
+  "crashes": 26,
+  "restarts": 26,
+  "seconds": 0.24557252724965414
+ },
+ "xfs|sq_del_full": {
+  "e2e": 0.0,
+  "priced": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "agree": true,
+  "crashes": 27,
+  "restarts": 0,
+  "seconds": 4.842927813529968
+ }
+}

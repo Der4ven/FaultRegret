@@ -1,0 +1,3817 @@
+{
+ "episodes": [
+  954,
+  1549,
+  1569,
+  535,
+  814,
+  2946,
+  180,
+  360,
+  579,
+  1040,
+  2113,
+  881,
+  1675,
+  2687,
+  124,
+  1918,
+  2034,
+  1894,
+  1633,
+  2065,
+  2400,
+  810,
+  1683,
+  379,
+  2024,
+  986,
+  81,
+  2931,
+  1119,
+  2169,
+  1703,
+  1980,
+  1584,
+  3033,
+  481,
+  2773,
+  1085,
+  412,
+  267,
+  1614,
+  2596,
+  1577,
+  457,
+  2764,
+  243,
+  1416,
+  987,
+  2890,
+  364,
+  2076,
+  2719,
+  2155,
+  874,
+  2434,
+  602,
+  2539,
+  272,
+  2252,
+  154,
+  2039
+ ],
+ "epseed": 8,
+ "seedbase": 5000,
+ "lam": 0.1,
+ "runs": {
+  "posix|log_fsync1": [
+   {
+    "regret": -0.062461479691307886,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -0.02898354787169266,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 0.3790692815783885,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.7183686633476718,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3553708142045418,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.4202242528371718,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6533098945924678,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.8404092465753426,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.23030026445174112,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.04715967111326247,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.015050958567694117,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.022648440660883562,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 10.520265239154721,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.007734520647624699,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": -0.020904109589041653,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 0.21639379397169334,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": -0.022355783623782877,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": -0.014695589230491635,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.47993513838803903,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.34968863963509333,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.894725921523408,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.01747583552174392,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 1.358111848699231,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.06829372668527656,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5156911326140516,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.22916096231888083,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.010159397663971781,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 2.578058157844671,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.006271232970156859,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -0.007614321758325104,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6803220764496576,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.04376275461332568,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 0.34314216404320375,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.04706560401810389,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.3159546616061082,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1028991945166693,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.3867463440895902,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1055825999224052,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -0.06110271398841327,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.35926797723280246,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -0.033864657633913,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.777093166795467,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 0.33761131941945877,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.015364520846981478,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1.8296294520547942,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": -0.032213233679122766,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.366448498611188,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1093167761874536,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 0.25574828767122426,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 4.086747431506851,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.8889551191062068,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.022743670724516107,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.011706301419701415,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 1.008193245869803,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.02048602779597397,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.39589181592430833,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.05443429967034774,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 3.9058957161206056,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6919458681094337,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1630506849315072,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "posix|ow_none": [
+   {
+    "regret": -117.15934742132507,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 105.58396418425497,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 112.0049900764378,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 233.15027789438068,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 154.57816932027487,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 46.70441686033357,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 314.16967795604813,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 437.2663047945206,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 70.02064990034962,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 172.2838537000111,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 48.6413663648355,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 101.68742224786443,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 318.95607306674077,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 132.19978222427133,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 356.9038373287672,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 23.10206510578824,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 50.73989031770117,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 667.8145605790565,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 467.90678403246443,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 263.6409022841989,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 109.07641587635071,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 41.88008881416427,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 482.7764488834979,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 268.2842727898816,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 211.7799454428554,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 41.450699247800515,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 158.02449718343854,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 369.8752204591207,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 104.77187388998976,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 159.1737815785082,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 497.97053488334393,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 628.9078564383141,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 62.236958141088024,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 732.535431800951,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 133.28648034786522,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 146.72615232337623,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 194.3077801799986,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 348.63575959337095,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 480.96105802258063,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 227.49009841122862,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 778.0596961531853,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 1023.1472439556815,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 282.9813357017139,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 97.2104138782825,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 459.2208130136986,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 118.60195098170111,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 47.121819195320484,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 42.82377933572288,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 83.56470976027401,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 364.9306780821916,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 543.4717004018711,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 333.0952920615891,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 222.27892916552491,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 301.7997843004006,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 128.16885411095555,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 91.54219378166195,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1155.3961873240796,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 129.439354301831,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 513.3805432182145,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 109.14072054794526,
+    "crashes": 6,
+    "restarts": 0
+   }
+  ],
+  "posix|rn_none": [
+   {
+    "regret": -117.15934742132507,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 105.58396418425497,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 112.0049900764378,
+    "crashes": 13,
+    "restarts": 13
+   },
+   {
+    "regret": 233.15027789438068,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 154.57816932027487,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 46.70441686033357,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 314.16967795604813,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 437.2663047945206,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 70.02064990034962,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 172.2838537000111,
+    "crashes": 15,
+    "restarts": 15
+   },
+   {
+    "regret": 48.6413663648355,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 101.68742224786443,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 318.95607306674077,
+    "crashes": 7,
+    "restarts": 7
+   },
+   {
+    "regret": 132.19978222427133,
+    "crashes": 7,
+    "restarts": 7
+   },
+   {
+    "regret": 356.9038373287672,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 23.10206510578824,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 50.73989031770117,
+    "crashes": 13,
+    "restarts": 13
+   },
+   {
+    "regret": 667.8145605790565,
+    "crashes": 7,
+    "restarts": 7
+   },
+   {
+    "regret": 467.90678403246443,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 263.6409022841989,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 109.07641587635071,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 41.88008881416427,
+    "crashes": 7,
+    "restarts": 7
+   },
+   {
+    "regret": 482.7764488834979,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 268.2842727898816,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 211.7799454428554,
+    "crashes": 12,
+    "restarts": 12
+   },
+   {
+    "regret": 41.450699247800515,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 158.02449718343854,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 369.8752204591207,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 104.77187388998976,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 159.1737815785082,
+    "crashes": 7,
+    "restarts": 7
+   },
+   {
+    "regret": 497.97053488334393,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 628.9078564383141,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 62.236958141088024,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 732.535431800951,
+    "crashes": 15,
+    "restarts": 15
+   },
+   {
+    "regret": 133.28648034786522,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 146.72615232337623,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 194.3077801799986,
+    "crashes": 13,
+    "restarts": 13
+   },
+   {
+    "regret": 348.63575959337095,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 480.96105802258063,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 227.49009841122862,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 778.0596961531853,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 1023.1472439556815,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 282.9813357017139,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 97.2104138782825,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 459.2208130136986,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 118.60195098170111,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 47.121819195320484,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 42.82377933572288,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 83.56470976027401,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 364.9306780821916,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 543.4717004018711,
+    "crashes": 14,
+    "restarts": 14
+   },
+   {
+    "regret": 333.0952920615891,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 222.27892916552491,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 301.7997843004006,
+    "crashes": 13,
+    "restarts": 13
+   },
+   {
+    "regret": 128.16885411095555,
+    "crashes": 12,
+    "restarts": 12
+   },
+   {
+    "regret": 91.54219378166195,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 1155.3961873240796,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 129.439354301831,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 513.3805432182145,
+    "crashes": 12,
+    "restarts": 12
+   },
+   {
+    "regret": 109.14072054794526,
+    "crashes": 6,
+    "restarts": 6
+   }
+  ],
+  "posix|log_g10": [
+   {
+    "regret": 0.5998887557219064,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.12109195859697719,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3562782932688098,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3673774891949826,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -4.159799437124918,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.674306811783686,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 20.099987868375983,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.987324486301368,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.2864842288169784,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 9.334162633859393,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.45554168844798637,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0612358748665756,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 67.03358661613652,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0437720408488644,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 15.14369863013701,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 2.017301159266949,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 3.510491742777985,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 14.84561764337753,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.5259080240032477,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.093335097011634,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": -0.22765064826631765,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.17751769766823933,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 4.3619970009235445,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 5.562309628924608,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 18.611277794353658,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.2654285120070394,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.27543206573920465,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 5.650800971968869,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 2.810135384340036,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 3.061798947284635,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 12.486591886948233,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.8195178852731289,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 8.828890054470957,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3219633098792594,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 9.540517027062913,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 7.757712992311267,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.43854672603394906,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 3.423343080977867,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 4.369663269372017,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.7135805152344359,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 52.888051388549485,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -7.950419498855069,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 1.9719135048650642,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 0.20562816838565023,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1528602739726015,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 3.1253793655225675,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 6.065318583530975,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 8.583998981098281,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 2.742680650684921,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 14.472808219178093,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 43.188725226926486,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 2.9442980163815915,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 3.072899519932105,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.322673509385483,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5446444821178087,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 2.4465405133698024,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 33.412074847236454,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 38.66694368274831,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 0.10403975625054507,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 11.620839041095884,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "posix|log_g100": [
+   {
+    "regret": 89.26253339667181,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.7388335597698883,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 21.577186475104185,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0214050962361547,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 41.928472670569356,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 15.813361331527862,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1.9677164646491612,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -5.215239726027401,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 15.673879284332685,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.846102050112155,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": 3.912491090631197,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 10.7963590660922,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 55.61277164180866,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 30.61164121642505,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 34.79483904109591,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 19.143851307608543,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 3.8672257571768247,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 155.30198748090496,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 299.0214680602475,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 83.97028403419263,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 35.271767344019494,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 3.0584984491806333,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -2.381998338014462,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 5.546270272605718,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 43.95529160151398,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 4.430985819451491,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.05380668706959124,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 135.62806962859983,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 29.968506747935425,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5093124132286997,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 0.20728515335632114,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 86.3908560040489,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 44.78188866484985,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 67.41642770785099,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 81.54377291390831,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 38.991126060465106,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 6.146676794393014,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 7.538188883655698,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 34.821478096492335,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 80.77767016430916,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 218.34883790297027,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -15.689112213319248,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 9.040481787742005,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 38.57334176444157,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 94.56796506849314,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 10.520406344248826,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 22.59140458321347,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 20.33810391962431,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 1.7716207191780704,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 160.54202397260272,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 89.00478050881004,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 68.48878575682753,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1811658132479614,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 22.206551820433287,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 87.6211754450742,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.722360773247889,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 246.56375739780455,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 57.74447799052467,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 13.536296490955275,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 29.156748630137,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "posix|sq_wal_normal": [
+   {
+    "regret": -177.11446814410488,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 105.58396418425497,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 112.0049900764378,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 233.15027789438068,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 154.57816932027487,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 46.70441686033357,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 295.2968847119652,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 437.2663047945206,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 70.02064990034962,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 172.2838537000111,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 48.6413663648355,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 101.68742224786443,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 318.95607306674077,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 132.19978222427133,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 356.9038373287672,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 23.10206510578824,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 50.73989031770117,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 362.81926363473394,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 467.90678403246443,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 263.6409022841989,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 109.07641587635071,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 41.88008881416427,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 482.7764488834979,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 268.2842727898816,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 211.7799454428554,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 41.450699247800515,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 158.02449718343854,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 369.8752204591207,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 104.77187388998976,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 159.1737815785082,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 497.97053488334393,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 628.9078564383141,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 62.236958141088024,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 732.535431800951,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 133.28648034786522,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 146.72615232337623,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 194.3077801799986,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 348.63575959337095,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 480.96105802258063,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 227.49009841122862,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 778.0596961531853,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 1023.1472439556815,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 282.9813357017139,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 97.2104138782825,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 459.2208130136986,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 118.60195098170111,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 47.121819195320484,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 42.82377933572288,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 83.56470976027401,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 364.9306780821916,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 543.4717004018711,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 333.0952920615891,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 1.133169977427182,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 301.7997843004006,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 128.16885411095555,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 91.54219378166195,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 393.1055063568005,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 129.439354301831,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 496.5331456099272,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 109.14072054794526,
+    "crashes": 6,
+    "restarts": 0
+   }
+  ],
+  "wb10|log_fsync1": [
+   {
+    "regret": -0.062461479691307886,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -0.02898354787169266,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 0.3790692815783885,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.7183686633476718,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3553708142045418,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.4202242528371718,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6533098945924678,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.8404092465753426,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.23030026445174112,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.04715967111326247,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.015050958567694117,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.022648440660883562,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 10.520265239154721,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.007734520647624699,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": -0.020904109589041653,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 0.21639379397169334,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": -0.022355783623782877,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": -0.014695589230491635,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.47993513838803903,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.34968863963509333,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.894725921523408,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.01747583552174392,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 1.358111848699231,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.06829372668527656,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5156911326140516,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.22916096231888083,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.010159397663971781,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 2.578058157844671,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.006271232970156859,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -0.007614321758325104,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6803220764496576,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.04376275461332568,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 0.34314216404320375,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.04706560401810389,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.3159546616061082,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1028991945166693,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.3867463440895902,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1055825999224052,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -0.06110271398841327,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -0.35926797723280246,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -0.033864657633913,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.777093166795467,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 0.33761131941945877,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.015364520846981478,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1.8296294520547942,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": -0.032213233679122766,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.366448498611188,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1093167761874536,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 0.25574828767122426,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 4.086747431506851,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.8889551191062068,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.022743670724516107,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.011706301419701415,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 1.008193245869803,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": -0.02048602779597397,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.39589181592430833,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.05443429967034774,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 3.9058957161206056,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6919458681094337,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 1.1630506849315072,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "wb10|ow_none": [
+   {
+    "regret": 0.6831707286438018,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.212571350552496,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5172082519608026,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.7789945551696924,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -3.173513525540855,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.106133926604923,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 20.76264190001456,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 5.670885273972605,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 5.942010724229649,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 4.322963413692918,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.35068667709304835,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 13.824310254907562,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 67.87012599498206,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 4.880475432760097,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0674143835616414,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 2.8592964995970918,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6486366748579551,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 13.15292033389165,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 1.575008513174649,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 11.520321408800879,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5792143184070806,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.22626608096573442,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 12.241632200116328,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 12.241115501481215,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 14.100438734197372,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.5034748020229074,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.053995563789428935,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0807411753410374,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0228877013762574,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 3.5004679297251213,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": -0.14038104290504538,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6402759623607608,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 13.172101425635823,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5420796174634761,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 8.968163512837407,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 8.062494366715871,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.343762987668956,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.157513634358363,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 3.337937309841829,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 5.176320340682381,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 38.11630992041218,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -18.277277825677203,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6741344599315582,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.4179142958049895,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -1.9195171232876707,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 6.68283531715037,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -0.43208726671257747,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.798235248998088,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 2.321659246575347,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 69.76213869863021,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 74.51957011174474,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 12.573886842239396,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.18378893228932736,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 10.796988385721427,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3169938338514866,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0342598752087024,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 24.64948509342022,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 22.769245229920045,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 7.484658244391248,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 10.883708904109596,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "wb10|rn_none": [
+   {
+    "regret": -117.15934742132507,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 105.58396418425497,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 112.0049900764378,
+    "crashes": 13,
+    "restarts": 13
+   },
+   {
+    "regret": 233.15027789438068,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 154.57816932027487,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 46.70441686033357,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 263.58137112540857,
+    "crashes": 6,
+    "restarts": 5
+   },
+   {
+    "regret": 303.2642970890411,
+    "crashes": 11,
+    "restarts": 10
+   },
+   {
+    "regret": 63.718163950402676,
+    "crashes": 13,
+    "restarts": 11
+   },
+   {
+    "regret": 176.2860337446546,
+    "crashes": 15,
+    "restarts": 14
+   },
+   {
+    "regret": 48.6413663648355,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 101.77755379743324,
+    "crashes": 11,
+    "restarts": 10
+   },
+   {
+    "regret": 311.71453391128887,
+    "crashes": 8,
+    "restarts": 7
+   },
+   {
+    "regret": 118.85465955913556,
+    "crashes": 7,
+    "restarts": 6
+   },
+   {
+    "regret": 341.8724982876713,
+    "crashes": 8,
+    "restarts": 7
+   },
+   {
+    "regret": 23.10206510578824,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 50.75713620792523,
+    "crashes": 13,
+    "restarts": 12
+   },
+   {
+    "regret": 638.3081803357796,
+    "crashes": 7,
+    "restarts": 6
+   },
+   {
+    "regret": 467.94779324822434,
+    "crashes": 10,
+    "restarts": 9
+   },
+   {
+    "regret": 263.6409022841989,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 68.93333424574124,
+    "crashes": 11,
+    "restarts": 9
+   },
+   {
+    "regret": 36.704259746319636,
+    "crashes": 7,
+    "restarts": 6
+   },
+   {
+    "regret": 482.7764488834979,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 264.0650717629363,
+    "crashes": 11,
+    "restarts": 10
+   },
+   {
+    "regret": 211.7799454428554,
+    "crashes": 12,
+    "restarts": 11
+   },
+   {
+    "regret": 41.450594727251016,
+    "crashes": 10,
+    "restarts": 9
+   },
+   {
+    "regret": 137.23783548073857,
+    "crashes": 8,
+    "restarts": 7
+   },
+   {
+    "regret": 307.15147491958106,
+    "crashes": 11,
+    "restarts": 10
+   },
+   {
+    "regret": 104.77187388998976,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 132.77961949359954,
+    "crashes": 6,
+    "restarts": 5
+   },
+   {
+    "regret": 179.24686926894634,
+    "crashes": 13,
+    "restarts": 10
+   },
+   {
+    "regret": 573.4646560693739,
+    "crashes": 8,
+    "restarts": 7
+   },
+   {
+    "regret": 124.97621531983967,
+    "crashes": 9,
+    "restarts": 7
+   },
+   {
+    "regret": 648.3735835834729,
+    "crashes": 15,
+    "restarts": 14
+   },
+   {
+    "regret": 133.28648034786522,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 110.32546027411439,
+    "crashes": 11,
+    "restarts": 9
+   },
+   {
+    "regret": 191.54085363624918,
+    "crashes": 13,
+    "restarts": 12
+   },
+   {
+    "regret": 218.01026535671372,
+    "crashes": 8,
+    "restarts": 6
+   },
+   {
+    "regret": 480.96105802258063,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 227.49009841122862,
+    "crashes": 9,
+    "restarts": 9
+   },
+   {
+    "regret": 702.6957025614927,
+    "crashes": 10,
+    "restarts": 8
+   },
+   {
+    "regret": 1023.1472439556815,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 282.9813357017139,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 97.2104138782825,
+    "crashes": 8,
+    "restarts": 8
+   },
+   {
+    "regret": 459.2208130136986,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 93.48266830120029,
+    "crashes": 6,
+    "restarts": 5
+   },
+   {
+    "regret": 37.82436398828447,
+    "crashes": 10,
+    "restarts": 9
+   },
+   {
+    "regret": 33.50505686321974,
+    "crashes": 10,
+    "restarts": 7
+   },
+   {
+    "regret": 83.56470976027401,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 359.232683219178,
+    "crashes": 11,
+    "restarts": 10
+   },
+   {
+    "regret": 538.6437361142514,
+    "crashes": 14,
+    "restarts": 12
+   },
+   {
+    "regret": 372.66721534147126,
+    "crashes": 8,
+    "restarts": 7
+   },
+   {
+    "regret": 222.27892916552491,
+    "crashes": 6,
+    "restarts": 6
+   },
+   {
+    "regret": 265.5701816143139,
+    "crashes": 13,
+    "restarts": 12
+   },
+   {
+    "regret": 104.29984946831713,
+    "crashes": 12,
+    "restarts": 11
+   },
+   {
+    "regret": 85.90137408283505,
+    "crashes": 13,
+    "restarts": 12
+   },
+   {
+    "regret": 1155.3961873240796,
+    "crashes": 11,
+    "restarts": 11
+   },
+   {
+    "regret": 129.439354301831,
+    "crashes": 10,
+    "restarts": 10
+   },
+   {
+    "regret": 513.3805432182145,
+    "crashes": 12,
+    "restarts": 12
+   },
+   {
+    "regret": 109.14072054794526,
+    "crashes": 6,
+    "restarts": 6
+   }
+  ],
+  "wb10|log_g10": [
+   {
+    "regret": 0.802888564718728,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -0.014737397222895243,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": -0.29581283086179155,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0606258918220277,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -4.574183545882727,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.072217076784457,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 13.79348322527149,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.364121575342457,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 2.557101923099542,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 14.36746730602458,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.4379822367856765,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.18349859066062502,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 85.50488566323705,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0553738218202984,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 0.43571917808219407,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 2.670903760348898,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 0.4314662053697722,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 13.184631868546916,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 0.8515811562121742,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 5.726306498001453,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": -0.31727701987370516,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.19269408114764786,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 9.06339177223984,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 5.2260147626713485,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 17.14907559978037,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.20668918116210655,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.11043616877189688,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.959971160429158,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.9525989183044263,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 3.0905641628160785,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 0.810576750172328,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.874840612803176,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 7.434340727282066,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.4974911504989574,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 8.53309723325788,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 7.797848883320291,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": -0.014925533780577815,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3652377721022226,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 3.415554270854141,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 2.077489204855814,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 37.90296257731855,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -19.126385314781388,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 1.7847381051925701,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.2343086073000138,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -1.8369458904109575,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6477651942176363,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 6.03547803514111,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.075041229861398,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 2.664943493150677,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 65.17369349315071,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 37.84714813342444,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.9201139520365857,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5165490475525587,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6559588432589614,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.587691915547683,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0250411627005196,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 26.495417254965577,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 36.41949382543499,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 0.025597082887039768,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 11.356141095890408,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "wb10|log_g100": [
+   {
+    "regret": 0.6831707286438018,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.212571350552496,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5172082519608026,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.7789945551696924,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -3.173513525540855,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.106133926604923,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 20.76264190001456,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 5.670885273972605,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 5.942010724229649,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 13.998541772713736,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.35068667709304835,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 13.824310254907562,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 67.87012599498206,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 4.880475432760097,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 0.5885804794520553,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 2.8592964995970918,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6486366748579551,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 13.15292033389165,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 1.575008513174649,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 11.520321408800879,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5341450572559365,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.24006279321974255,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 12.241632200116328,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 5.182555118417073,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 14.100438734197372,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.5034748020229074,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.06152104354051957,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 9.64217359198227,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0228877013762574,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 3.5004679297251213,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": -0.14038104290504538,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6402759623607608,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 11.0179988669736,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5412539051122813,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 8.968163512837407,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 8.062494366715871,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.343762987668956,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.157513634358363,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 3.3420658715978036,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 5.226594724891935,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 38.11630992041218,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -18.242883598270467,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6741344599315582,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.4179142958049895,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -1.9074972602739724,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 6.68283531715037,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -0.43208726671257747,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.798235248998088,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 2.321659246575347,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 69.76213869863021,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 74.51957011174474,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 12.573886842239396,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.18378893228932736,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 8.421333916749045,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3169938338514866,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0342598752087024,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 24.66177670947484,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 22.769245229920045,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 7.484658244391248,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 10.883708904109596,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ],
+  "wb10|sq_wal_normal": [
+   {
+    "regret": 0.6831707286438018,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 2.212571350552496,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5172082519608026,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.7789945551696924,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": -3.173513525540855,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 6.106133926604923,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 20.76264190001456,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 5.670885273972605,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 5.942010724229649,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 4.322963413692918,
+    "crashes": 20,
+    "restarts": 0
+   },
+   {
+    "regret": -0.35068667709304835,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 13.824310254907562,
+    "crashes": 17,
+    "restarts": 0
+   },
+   {
+    "regret": 67.87012599498206,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 4.880475432760097,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0674143835616414,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 2.8592964995970918,
+    "crashes": 8,
+    "restarts": 0
+   },
+   {
+    "regret": 0.6486366748579551,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 13.15292033389165,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 1.575008513174649,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 11.520321408800879,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 1.5792143184070806,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 0.22626608096573442,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 12.241632200116328,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 12.241115501481215,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 14.100438734197372,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 0.5034748020229074,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.053995563789428935,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.0807411753410374,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0228877013762574,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 3.5004679297251213,
+    "crashes": 7,
+    "restarts": 0
+   },
+   {
+    "regret": -0.14038104290504538,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6402759623607608,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 13.172101425635823,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.5420796174634761,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 8.968163512837407,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 8.062494366715871,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.343762987668956,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 1.157513634358363,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 3.337937309841829,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 5.176320340682381,
+    "crashes": 9,
+    "restarts": 0
+   },
+   {
+    "regret": 38.11630992041218,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": -18.277277825677203,
+    "crashes": 14,
+    "restarts": 0
+   },
+   {
+    "regret": 1.6741344599315582,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": -0.4179142958049895,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": -1.9195171232876707,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 6.68283531715037,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": -0.43208726671257747,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 4.798235248998088,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 2.321659246575347,
+    "crashes": 11,
+    "restarts": 0
+   },
+   {
+    "regret": 69.76213869863021,
+    "crashes": 15,
+    "restarts": 0
+   },
+   {
+    "regret": 74.51957011174474,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 12.573886842239396,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 0.18378893228932736,
+    "crashes": 6,
+    "restarts": 0
+   },
+   {
+    "regret": 8.366418820150916,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 1.3169938338514866,
+    "crashes": 12,
+    "restarts": 0
+   },
+   {
+    "regret": 2.0342598752087024,
+    "crashes": 13,
+    "restarts": 0
+   },
+   {
+    "regret": 24.64948509342022,
+    "crashes": 16,
+    "restarts": 0
+   },
+   {
+    "regret": 22.769245229920045,
+    "crashes": 18,
+    "restarts": 0
+   },
+   {
+    "regret": 7.484658244391248,
+    "crashes": 10,
+    "restarts": 0
+   },
+   {
+    "regret": 10.883708904109596,
+    "crashes": 8,
+    "restarts": 0
+   }
+  ]
+ },
+ "replay": {
+  "posix|log_fsync1": {
+   "mean": 0.4612427017622703,
+   "lo": -1.2888949032864878,
+   "hi": 1.6031524459737854
+  },
+  "posix|ow_none": {
+   "mean": 308.63470537743956,
+   "lo": 270.4146897309841,
+   "hi": 352.61500079335065
+  },
+  "posix|rn_none": {
+   "mean": 308.63470537743956,
+   "lo": 270.4146897309841,
+   "hi": 352.61500079335065
+  },
+  "posix|log_g10": {
+   "mean": 6.450705081452123,
+   "lo": 2.027848143700988,
+   "hi": 11.464781385683958
+  },
+  "posix|log_g100": {
+   "mean": 32.849825496556115,
+   "lo": 19.58451791199718,
+   "hi": 52.15074354806864
+  },
+  "posix|sq_wal_normal": {
+   "mean": 308.63470537743956,
+   "lo": 270.4146897309841,
+   "hi": 352.61500079335065
+  },
+  "wb10|log_fsync1": {
+   "mean": 0.48435872683031067,
+   "lo": -1.3398134601421332,
+   "hi": 1.6792748061106466
+  },
+  "wb10|ow_none": {
+   "mean": 8.808086022241167,
+   "lo": 3.680685254111969,
+   "hi": 22.680387362075642
+  },
+  "wb10|rn_none": {
+   "mean": 289.13077636811863,
+   "lo": 250.08641447151493,
+   "hi": 332.85211630844
+  },
+  "wb10|log_g10": {
+   "mean": 7.53681436763445,
+   "lo": 2.3466188359464173,
+   "hi": 12.786914297077477
+  },
+  "wb10|log_g100": {
+   "mean": 8.857942662864964,
+   "lo": 3.0626949729797275,
+   "hi": 18.726112158215805
+  },
+  "wb10|sq_wal_normal": {
+   "mean": 8.302968674180882,
+   "lo": 3.0943963318963283,
+   "hi": 16.405152934588543
+  }
+ },
+ "clean": [
+  275.06046384800686,
+  2.592060294795443,
+  10.853013387201585,
+  26.002473021337487,
+  7.1757979672275125,
+  3.685756219305609,
+  6.654578850811802,
+  11.079491438356165,
+  6.787006794352869,
+  3.7408394425666462,
+  1.8241748633361023,
+  2.365142485949275,
+  30.292309392311797,
+  6.056509804080614,
+  6.023645547945207,
+  1.5434954481399221,
+  1.845309416836093,
+  43.07387696607307,
+  7.319498365532039,
+  3.8065317746244047,
+  5.6876831654924205,
+  1.2741260752877954,
+  27.751535157743533,
+  4.052608436299349,
+  21.985042890896008,
+  9.984834258374672,
+  6.14567662776888,
+  4.264998893291984,
+  7.091919557732627,
+  6.703133492780714,
+  4.51231529102913,
+  22.51260788545126,
+  2.998730728413634,
+  6.726660799145285,
+  3.212530616743925,
+  3.5386449842367673,
+  1.8446192300794868,
+  8.086203330859748,
+  9.004799011708123,
+  1.7460675293517443,
+  66.07155816708037,
+  111.94875879356297,
+  9.426823628337425,
+  3.6255107417952526,
+  14.49227945205479,
+  4.3417799985621075,
+  4.937596511932088,
+  4.976624202323288,
+  15.937076198630155,
+  9.231440068493152,
+  12.014601323516485,
+  2.2258691009328806,
+  2.4659316269369977,
+  10.762573316784756,
+  2.957923989076158,
+  13.550978455520006,
+  16.15994596121598,
+  11.684284956665751,
+  7.958209147664617,
+  8.390637671232877
+ ]
+}

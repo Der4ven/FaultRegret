@@ -1,0 +1,2255 @@
+{
+ "outcomes": {
+  "LazyFS posix": {
+   "ow_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 1.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "ow_fsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.44375,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.4625,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.3,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 160,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "rn_file": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.825,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.66875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 1.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "log_fsync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.4875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.4625,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 4.5125,
+    "lost_max": 10.0,
+    "lost_acked_mean": 4.4625,
+    "any_acked_lost": 0.94375
+   },
+   "log_g100": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 47.0125,
+    "lost_max": 100.0,
+    "lost_acked_mean": 47.00625,
+    "any_acked_lost": 0.99375
+   },
+   "sq_del_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 1.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "sq_del_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_del_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_wal_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 1.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "sq_wal_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 1.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "sq_wal_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "LazyFS wb2": {
+   "ow_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.45625,
+    "lost_max": 2.0,
+    "lost_acked_mean": 0.7875,
+    "any_acked_lost": 0.65
+   },
+   "ow_fsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.5375,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.4625,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.30625,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 160,
+    "empty": 0.58125,
+    "back": 0.0,
+    "lost_mean": 0.9850746268656716,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_file": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.7875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.63125,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.4875,
+    "lost_max": 2.0,
+    "lost_acked_mean": 1.4875,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.525,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.41875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.4,
+    "lost_max": 6.0,
+    "lost_acked_mean": 1.30625,
+    "any_acked_lost": 0.95
+   },
+   "log_g100": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.4875,
+    "lost_max": 5.0,
+    "lost_acked_mean": 1.4875,
+    "any_acked_lost": 0.99375
+   },
+   "sq_del_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.54375,
+    "lost_max": 2.0,
+    "lost_acked_mean": 1.54375,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_del_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_wal_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.48125,
+    "lost_max": 2.0,
+    "lost_acked_mean": 1.48125,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.53125,
+    "lost_max": 2.0,
+    "lost_acked_mean": 1.53125,
+    "any_acked_lost": 0.99375
+   },
+   "sq_wal_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "LazyFS wb10": {
+   "ow_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.76875,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.1,
+    "any_acked_lost": 0.95
+   },
+   "ow_fsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.51875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.4375,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.30625,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 160,
+    "empty": 0.93125,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_file": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.7875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.69375,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.69375,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.69375,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.525,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.53125,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.1875,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.1375,
+    "any_acked_lost": 0.94375
+   },
+   "log_g100": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.8875,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.88125,
+    "any_acked_lost": 0.99375
+   },
+   "sq_del_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.7,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.7,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_del_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_wal_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.4625,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.4625,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.48125,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.48125,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "LazyFS wb50": {
+   "ow_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 25.725,
+    "lost_max": 50.0,
+    "lost_acked_mean": 25.05625,
+    "any_acked_lost": 1.0
+   },
+   "ow_fsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.58125,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.51875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.34375,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 160,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "rn_file": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.8,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.6875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 24.1125,
+    "lost_max": 50.0,
+    "lost_acked_mean": 24.1125,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.55625,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.51875,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.125,
+    "lost_max": 10.0,
+    "lost_acked_mean": 5.09375,
+    "any_acked_lost": 0.975
+   },
+   "log_g100": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 24.95,
+    "lost_max": 50.0,
+    "lost_acked_mean": 24.95,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 23.40625,
+    "lost_max": 50.0,
+    "lost_acked_mean": 23.40625,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_del_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_wal_off": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 24.41875,
+    "lost_max": 50.0,
+    "lost_acked_mean": 24.41875,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 24.1,
+    "lost_max": 50.0,
+    "lost_acked_mean": 24.1,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 160,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "ext4": {
+   "ow_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.16666666666666666,
+    "back": 0.0,
+    "lost_mean": 3.0,
+    "lost_max": 5.0,
+    "lost_acked_mean": 3.0,
+    "any_acked_lost": 0.9
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 10.666666666666666,
+    "lost_max": 18.0,
+    "lost_acked_mean": 10.666666666666666,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.8333333333333335,
+    "lost_max": 8.0,
+    "lost_acked_mean": 3.8333333333333335,
+    "any_acked_lost": 0.8333333333333334
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 21.833333333333332,
+    "lost_max": 30.0,
+    "lost_acked_mean": 21.833333333333332,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 11.583333333333334,
+    "lost_max": 30.0,
+    "lost_acked_mean": 11.583333333333334,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0833333333333333,
+    "lost_max": 2.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 19.0,
+    "lost_max": 33.0,
+    "lost_acked_mean": 19.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 21.0,
+    "lost_max": 33.0,
+    "lost_acked_mean": 21.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "ext4-noautoalloc": {
+   "ow_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 19.0,
+    "lost_max": 28.0,
+    "lost_acked_mean": 19.0,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.6666666666666665,
+    "lost_max": 7.0,
+    "lost_acked_mean": 3.6666666666666665,
+    "any_acked_lost": 0.8333333333333334
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 15.833333333333334,
+    "lost_max": 31.0,
+    "lost_acked_mean": 15.833333333333334,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 12.416666666666666,
+    "lost_max": 28.0,
+    "lost_acked_mean": 12.416666666666666,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 20.0,
+    "lost_max": 33.0,
+    "lost_acked_mean": 20.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 16.166666666666668,
+    "lost_max": 33.0,
+    "lost_acked_mean": 16.166666666666668,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "ext4-writeback": {
+   "ow_none": {
+    "n": 12,
+    "empty": 0.9166666666666666,
+    "back": 0.0,
+    "lost_mean": 4.0,
+    "lost_max": 4.0,
+    "lost_acked_mean": 4.0,
+    "any_acked_lost": 1.0
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.16666666666666666,
+    "back": 0.0,
+    "lost_mean": 3.6,
+    "lost_max": 5.0,
+    "lost_acked_mean": 3.6,
+    "any_acked_lost": 1.0
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 15.916666666666666,
+    "lost_max": 28.0,
+    "lost_acked_mean": 15.916666666666666,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 4.666666666666667,
+    "lost_max": 8.0,
+    "lost_acked_mean": 4.666666666666667,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 15.0,
+    "lost_max": 27.0,
+    "lost_acked_mean": 15.0,
+    "any_acked_lost": 0.8333333333333334
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 18.583333333333332,
+    "lost_max": 31.0,
+    "lost_acked_mean": 18.583333333333332,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 18.416666666666668,
+    "lost_max": 32.0,
+    "lost_acked_mean": 18.416666666666668,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 20.75,
+    "lost_max": 33.0,
+    "lost_acked_mean": 20.75,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "xfs": {
+   "ow_none": {
+    "n": 12,
+    "empty": 0.6666666666666666,
+    "back": 0.0,
+    "lost_mean": 1.5,
+    "lost_max": 4.0,
+    "lost_acked_mean": 1.5,
+    "any_acked_lost": 0.75
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.08333333333333333,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.08333333333333333,
+    "lost_mean": 23.09090909090909,
+    "lost_max": 37.0,
+    "lost_acked_mean": 23.0,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.08333333333333333,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.8333333333333335,
+    "lost_max": 9.0,
+    "lost_acked_mean": 3.8333333333333335,
+    "any_acked_lost": 0.75
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.16666666666666666,
+    "lost_mean": 29.3,
+    "lost_max": 52.0,
+    "lost_acked_mean": 29.3,
+    "any_acked_lost": 0.9
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 9.666666666666666,
+    "lost_max": 20.0,
+    "lost_acked_mean": 9.666666666666666,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.08333333333333333,
+    "lost_mean": 36.0,
+    "lost_max": 55.0,
+    "lost_acked_mean": 36.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.16666666666666666,
+    "lost_mean": 24.2,
+    "lost_max": 51.0,
+    "lost_acked_mean": 24.2,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "btrfs": {
+   "ow_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 13.25,
+    "lost_max": 21.0,
+    "lost_acked_mean": 13.25,
+    "any_acked_lost": 1.0
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 16.25,
+    "lost_max": 28.0,
+    "lost_acked_mean": 16.25,
+    "any_acked_lost": 1.0
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.9166666666666666,
+    "lost_max": 1.0,
+    "lost_acked_mean": 0.8333333333333334,
+    "any_acked_lost": 0.8333333333333334
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.3333333333333333,
+    "lost_mean": 39.5,
+    "lost_max": 61.0,
+    "lost_acked_mean": 39.5,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.9166666666666665,
+    "lost_max": 8.0,
+    "lost_acked_mean": 3.9166666666666665,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 30.5,
+    "lost_max": 55.0,
+    "lost_acked_mean": 30.5,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.08333333333333333,
+    "lost_mean": 25.181818181818183,
+    "lost_max": 47.0,
+    "lost_acked_mean": 25.181818181818183,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 39.5,
+    "lost_max": 59.0,
+    "lost_acked_mean": 39.5,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.08333333333333333,
+    "lost_mean": 27.0,
+    "lost_max": 43.0,
+    "lost_acked_mean": 27.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  }
+ },
+ "rates": {
+  "0.1": {
+   "ow_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 6.666666666666667,
+    "lost_max": 10.0,
+    "lost_acked_mean": 0.6666666666666666,
+    "any_acked_lost": 0.6666666666666666
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 6.666666666666667,
+    "lost_max": 10.0,
+    "lost_acked_mean": 0.6666666666666666,
+    "any_acked_lost": 0.6666666666666666
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 6.666666666666667,
+    "lost_max": 10.0,
+    "lost_acked_mean": 0.6666666666666666,
+    "any_acked_lost": 0.6666666666666666
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 16.666666666666668,
+    "lost_max": 30.0,
+    "lost_acked_mean": 1.6666666666666667,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 10.833333333333334,
+    "lost_max": 30.0,
+    "lost_acked_mean": 1.0833333333333333,
+    "any_acked_lost": 0.75
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 16.666666666666668,
+    "lost_max": 30.0,
+    "lost_acked_mean": 1.6666666666666667,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 16.666666666666668,
+    "lost_max": 30.0,
+    "lost_acked_mean": 1.6666666666666667,
+    "any_acked_lost": 0.8333333333333334
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.0,
+    "lost_max": 10.0,
+    "lost_acked_mean": 0.5,
+    "any_acked_lost": 0.5
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.0,
+    "lost_max": 10.0,
+    "lost_acked_mean": 0.5,
+    "any_acked_lost": 0.5
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 15.0,
+    "lost_max": 40.0,
+    "lost_acked_mean": 1.5,
+    "any_acked_lost": 0.75
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 14.166666666666666,
+    "lost_max": 40.0,
+    "lost_acked_mean": 1.4166666666666667,
+    "any_acked_lost": 0.6666666666666666
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "1.0": {
+   "ow_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.16666666666666666,
+    "back": 0.0,
+    "lost_mean": 3.0,
+    "lost_max": 5.0,
+    "lost_acked_mean": 3.0,
+    "any_acked_lost": 0.9
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 10.666666666666666,
+    "lost_max": 18.0,
+    "lost_acked_mean": 10.666666666666666,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.8333333333333335,
+    "lost_max": 8.0,
+    "lost_acked_mean": 3.8333333333333335,
+    "any_acked_lost": 0.8333333333333334
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 21.833333333333332,
+    "lost_max": 30.0,
+    "lost_acked_mean": 21.833333333333332,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 11.583333333333334,
+    "lost_max": 30.0,
+    "lost_acked_mean": 11.583333333333334,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0,
+    "lost_max": 1.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 1.0833333333333333,
+    "lost_max": 2.0,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 19.0,
+    "lost_max": 33.0,
+    "lost_acked_mean": 19.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 21.0,
+    "lost_max": 33.0,
+    "lost_acked_mean": 21.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "10.0": {
+   "ow_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.016666666666666666,
+    "lost_max": 0.1,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.2583333333333333,
+    "lost_max": 5.0,
+    "lost_acked_mean": 32.5,
+    "any_acked_lost": 1.0
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.10000000000000002,
+    "lost_max": 0.1,
+    "lost_acked_mean": 0.9166666666666666,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 18.325,
+    "lost_max": 32.3,
+    "lost_acked_mean": 183.25,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.44999999999999996,
+    "lost_max": 0.8,
+    "lost_acked_mean": 4.5,
+    "any_acked_lost": 1.0
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 3.741666666666667,
+    "lost_max": 9.2,
+    "lost_acked_mean": 37.416666666666664,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 18.25833333333333,
+    "lost_max": 30.6,
+    "lost_acked_mean": 182.58333333333334,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.10000000000000002,
+    "lost_max": 0.1,
+    "lost_acked_mean": 0.9166666666666666,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.10000000000000002,
+    "lost_max": 0.1,
+    "lost_acked_mean": 1.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 22.36666666666667,
+    "lost_max": 34.6,
+    "lost_acked_mean": 223.66666666666666,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 19.750000000000004,
+    "lost_max": 34.7,
+    "lost_acked_mean": 197.5,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.008333333333333333,
+    "lost_max": 0.1,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  },
+  "100.0": {
+   "ow_none": {
+    "n": 12,
+    "empty": 1.0,
+    "back": 0.0,
+    "lost_mean": null,
+    "lost_max": null,
+    "lost_acked_mean": null,
+    "any_acked_lost": null
+   },
+   "ow_fsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0008333333333333334,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_fdatasync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0016666666666666668,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "ow_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0008333333333333334,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "rn_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 2.4591666666666665,
+    "lost_max": 4.98,
+    "lost_acked_mean": 245.75,
+    "any_acked_lost": 1.0
+   },
+   "rn_file": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.011666666666666667,
+    "lost_max": 0.02,
+    "lost_acked_mean": 0.5,
+    "any_acked_lost": 0.5
+   },
+   "rn_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.005,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_none": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 20.635,
+    "lost_max": 32.51,
+    "lost_acked_mean": 2063.1666666666665,
+    "any_acked_lost": 1.0
+   },
+   "log_fsync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0016666666666666668,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_fdatasync1": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0016666666666666668,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_dsync": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0,
+    "lost_max": 0.0,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "log_g10": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.049999999999999996,
+    "lost_max": 0.1,
+    "lost_acked_mean": 4.75,
+    "any_acked_lost": 0.9166666666666666
+   },
+   "log_g100": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.5933333333333334,
+    "lost_max": 0.97,
+    "lost_acked_mean": 59.333333333333336,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 15.090833333333336,
+    "lost_max": 28.22,
+    "lost_acked_mean": 1508.8333333333333,
+    "any_acked_lost": 1.0
+   },
+   "sq_del_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.009999999999999998,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_del_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.009999999999999998,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   },
+   "sq_wal_off": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 19.761666666666667,
+    "lost_max": 29.59,
+    "lost_acked_mean": 1975.9166666666667,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_normal": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 5.19,
+    "lost_max": 8.72,
+    "lost_acked_mean": 519.0,
+    "any_acked_lost": 1.0
+   },
+   "sq_wal_full": {
+    "n": 12,
+    "empty": 0.0,
+    "back": 0.0,
+    "lost_mean": 0.0016666666666666663,
+    "lost_max": 0.01,
+    "lost_acked_mean": 0.0,
+    "any_acked_lost": 0.0
+   }
+  }
+ }
+}

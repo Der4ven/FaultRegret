@@ -1,0 +1,108 @@
+    0s twin: mean cost 14.06 over 3073 scenarios
+    1s posix | Overwrite, no sync: regret 18.83
+    1s posix | Overwrite + fsync: regret 8.061e-07
+    1s posix | Overwrite + fdatasync: regret 8.061e-07
+    2s posix | Overwrite, O_DSYNC: regret 1.343e-06
+    2s posix | Rename, no sync: regret 18.83
+    3s posix | Rename + fsync file: regret 1.343e-06
+    3s posix | Rename + fsync file and dir: regret 8.061e-07
+    4s posix | Log, never synced: regret 18.83
+    4s posix | Log + fsync each: regret 8.061e-07
+    4s posix | Log + fdatasync each: regret 1.343e-06
+    5s posix | Log, O_DSYNC: regret 0
+    5s posix | Log, periodic fsync every 10: regret 0.008034
+    6s posix | Log, periodic fsync every 100: regret 0.1628
+    6s posix | SQLite rollback, sync OFF: regret 18.83
+    7s posix | SQLite rollback, sync NORMAL: regret 0
+    7s posix | SQLite rollback, sync FULL: regret 0
+    7s posix | SQLite WAL, sync OFF: regret 18.83
+    8s posix | SQLite WAL, sync NORMAL: regret 18.83
+    8s posix | SQLite WAL, sync FULL: regret 0
+    9s wb2 | Overwrite, no sync: regret -2.111e-05
+    9s wb2 | Overwrite + fsync: regret 8.061e-07
+   10s wb2 | Overwrite + fdatasync: regret -5.374e-07
+   10s wb2 | Overwrite, O_DSYNC: regret -5.374e-07
+   10s wb2 | Rename, no sync: regret 11.01
+   11s wb2 | Rename + fsync file: regret 8.061e-07
+   11s wb2 | Rename + fsync file and dir: regret 1.343e-06
+   12s wb2 | Log, never synced: regret -1.253e-05
+   12s wb2 | Log + fsync each: regret 0
+   13s wb2 | Log + fdatasync each: regret 0
+   13s wb2 | Log, O_DSYNC: regret 0
+   14s wb2 | Log, periodic fsync every 10: regret -1.426e-05
+   14s wb2 | Log, periodic fsync every 100: regret -2.009e-05
+   15s wb2 | SQLite rollback, sync OFF: regret -2.06e-05
+   15s wb2 | SQLite rollback, sync NORMAL: regret 0
+   15s wb2 | SQLite rollback, sync FULL: regret 0
+   16s wb2 | SQLite WAL, sync OFF: regret -6.34e-06
+   16s wb2 | SQLite WAL, sync NORMAL: regret -3.045e-05
+   17s wb2 | SQLite WAL, sync FULL: regret 0
+   17s wb10 | Overwrite, no sync: regret 0.007924
+   17s wb10 | Overwrite + fsync: regret 1.343e-06
+   18s wb10 | Overwrite + fdatasync: regret -5.374e-07
+   18s wb10 | Overwrite, O_DSYNC: regret 1.343e-06
+   18s wb10 | Rename, no sync: regret 17.81
+   19s wb10 | Rename + fsync file: regret 1.343e-06
+   19s wb10 | Rename + fsync file and dir: regret 1.343e-06
+   20s wb10 | Log, never synced: regret 0.007586
+   20s wb10 | Log + fsync each: regret 1.343e-06
+   21s wb10 | Log + fdatasync each: regret 8.061e-07
+   21s wb10 | Log, O_DSYNC: regret 0
+   21s wb10 | Log, periodic fsync every 10: regret 0.003188
+   22s wb10 | Log, periodic fsync every 100: regret 0.009647
+   22s wb10 | SQLite rollback, sync OFF: regret 0.004188
+   23s wb10 | SQLite rollback, sync NORMAL: regret 0
+   23s wb10 | SQLite rollback, sync FULL: regret 0
+   23s wb10 | SQLite WAL, sync OFF: regret 0.004809
+   24s wb10 | SQLite WAL, sync NORMAL: regret 0.01025
+   24s wb10 | SQLite WAL, sync FULL: regret 0
+   25s wb50 | Overwrite, no sync: regret 0.07576
+   25s wb50 | Overwrite + fsync: regret 8.061e-07
+   26s wb50 | Overwrite + fdatasync: regret -5.374e-07
+   26s wb50 | Overwrite, O_DSYNC: regret 1.343e-06
+   26s wb50 | Rename, no sync: regret 18.83
+   27s wb50 | Rename + fsync file: regret 1.343e-06
+   27s wb50 | Rename + fsync file and dir: regret 8.061e-07
+   28s wb50 | Log, never synced: regret 0.08551
+   28s wb50 | Log + fsync each: regret 8.061e-07
+   28s wb50 | Log + fdatasync each: regret 1.343e-06
+   29s wb50 | Log, O_DSYNC: regret 0
+   29s wb50 | Log, periodic fsync every 10: regret 0.008162
+   30s wb50 | Log, periodic fsync every 100: regret 0.07322
+   30s wb50 | SQLite rollback, sync OFF: regret 0.07509
+   30s wb50 | SQLite rollback, sync NORMAL: regret 0
+   31s wb50 | SQLite rollback, sync FULL: regret 0
+   31s wb50 | SQLite WAL, sync OFF: regret 0.08211
+   32s wb50 | SQLite WAL, sync NORMAL: regret 0.08053
+   32s wb50 | SQLite WAL, sync FULL: regret 0
+FaultRegret study: Study 1 (lazyfs)
+fault-free twin: mean cost 14.06 over 3073 scenarios; materiality threshold 0.703
+regret = mean cost increase over the twin, with 95% BCa intervals (2000 replicates)
+
+mechanism                         overhead                  posix                    wb2                   wb10                   wb50
+Overwrite, no sync                  0.3502     *18.8 [17.7, 20.1]  -2.11e-05 [-7.24e-05, -4.7e-06]  0.00792 [0.00493, 0.0133]  0.0758 [0.0609, 0.0982]
+Overwrite + fsync                    1.074  8.06e-07 [-1.07e-06, 6.18e-06]  8.06e-07 [-1.07e-06, 6.18e-06]  1.34e-06 [0, 6.72e-06]  8.06e-07 [-1.07e-06, 6.18e-06]
+Overwrite + fdatasync               0.9526  8.06e-07 [-1.07e-06, 6.18e-06]  -5.37e-07 [-2.75e-06, 0]  -5.37e-07 [-2.75e-06, 0]  -5.37e-07 [-2.75e-06, 0]
+Overwrite, O_DSYNC                       1  1.34e-06 [0, 6.72e-06]  -5.37e-07 [-2.75e-06, 0]  1.34e-06 [0, 6.72e-06]  1.34e-06 [0, 6.72e-06]
+Rename, no sync                     0.3599     *18.8 [17.7, 20.1]       *11 [10.3, 11.8]     *17.8 [16.7, 19.1]     *18.8 [17.7, 20.1]
+Rename + fsync file                  1.371  1.34e-06 [0, 6.72e-06]  8.06e-07 [-1.07e-06, 6.18e-06]  1.34e-06 [0, 6.72e-06]  1.34e-06 [0, 6.72e-06]
+Rename + fsync file and dir          1.954  8.06e-07 [-1.07e-06, 6.18e-06]  1.34e-06 [0, 6.72e-06]  1.34e-06 [0, 6.72e-06]  8.06e-07 [-1.07e-06, 6.18e-06]
+Log, never synced                    0.014     *18.8 [17.7, 20.1]  -1.25e-05 [-3.01e-05, -4.3e-06]  0.00759 [0.00462, 0.0136]  0.0855 [0.0668, 0.117]
+Log + fsync each                    0.4686  8.06e-07 [-1.07e-06, 6.18e-06]               0 [0, 0]  1.34e-06 [0, 6.72e-06]  8.06e-07 [-1.07e-06, 6.18e-06]
+Log + fdatasync each                0.4786  1.34e-06 [0, 6.72e-06]               0 [0, 0]  8.06e-07 [-1.07e-06, 6.18e-06]  1.34e-06 [0, 6.72e-06]
+Log, O_DSYNC                        0.3637               0 [0, 0]               0 [0, 0]               0 [0, 0]               0 [0, 0]
+Log, periodic fsync every 10       0.01035  0.00803 [0.00287, 0.0266]  -1.43e-05 [-3.22e-05, -5.33e-06]  0.00319 [0.00176, 0.0051]  0.00816 [0.0028, 0.0277]
+Log, periodic fsync every 100      0.01251   0.163 [0.136, 0.203]  -2.01e-05 [-7.46e-05, -5.02e-06]  0.00965 [0.0041, 0.0283]  0.0732 [0.0605, 0.0923]
+SQLite rollback, sync OFF           0.1165     *18.8 [17.7, 20.1]  -2.06e-05 [-7.8e-05, -5.78e-06]  0.00419 [0.0025, 0.00644]  0.0751 [0.0607, 0.0958]
+SQLite rollback, sync NORMAL         2.783               0 [0, 0]               0 [0, 0]               0 [0, 0]               0 [0, 0]
+SQLite rollback, sync FULL           2.758               0 [0, 0]               0 [0, 0]               0 [0, 0]               0 [0, 0]
+SQLite WAL, sync OFF               0.04234     *18.8 [17.7, 20.1]  -6.34e-06 [-1.93e-05, -4.86e-07]  0.00481 [0.00278, 0.00803]  0.0821 [0.0652, 0.104]
+SQLite WAL, sync NORMAL            0.02716     *18.8 [17.7, 20.1]  -3.05e-05 [-7.95e-05, -1.24e-05]  0.0102 [0.00482, 0.0292]  0.0805 [0.0634, 0.103]
+SQLite WAL, sync FULL               0.5409               0 [0, 0]               0 [0, 0]               0 [0, 0]               0 [0, 0]
+(* material)
+
+robust frontier: Log, periodic fsync every 10 -> Log, O_DSYNC
+  Log, periodic fsync every 10 -> Log, O_DSYNC worth it above 0.0231 per unit of overhead [0.009434, 0.07473]
+
+verdict: Log, periodic fsync every 10 is the cheapest mechanism whose regret is immaterial in the worst case over 4 fault model(s) (0.008162, threshold 0.703). The safest mechanism, Log, O_DSYNC, reduces regret by less than the threshold and costs 0.3533 more s of persist time per item-season; it is worth it only if one unit costs less than 0.0231. To choose among the 13 safe mechanisms, state the price of one unit of overhead and where it comes from; without one, the cheapest safe mechanism is the default.
+done 35s

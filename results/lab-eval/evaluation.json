@@ -1,0 +1,3248 @@
+{
+ "cells": {
+  "ext4|rn_none|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.09837856853056567,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|rn_none|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.09837856853056567,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|rn_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.09837856853056567,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|rn_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 4.082445786264113,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|rn_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 4.082445786264113,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|rn_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 4.082445786264113,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_none|all": {
+   "regret": -6.890160185402117e-06,
+   "lo": -2.067048055620635e-05,
+   "hi": 0.0,
+   "overhead_s": 0.006132822328243335,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_none|stable": {
+   "regret": -2.067048055620635e-05,
+   "lo": -6.201144166861905e-05,
+   "hi": 0.0,
+   "overhead_s": 0.006132822328243335,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.006132822328243335,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_fdatasync1|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.5891035499846944,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_fdatasync1|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.5891035499846944,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_fdatasync1|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.5891035499846944,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_g100|all": {
+   "regret": -6.890160185402117e-06,
+   "lo": -2.067048055620635e-05,
+   "hi": 0.0,
+   "overhead_s": 0.006564560155430155,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_g100|stable": {
+   "regret": -2.067048055620635e-05,
+   "lo": -6.201144166861905e-05,
+   "hi": 0.0,
+   "overhead_s": 0.006564560155430155,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|log_g100|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.006564560155430155,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|sq_del_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.317860876798492,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|sq_del_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.317860876798492,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4|sq_del_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.317860876798492,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|rn_none|all": {
+   "regret": 107.75118230587678,
+   "lo": 100.26715515567487,
+   "hi": 116.11717818327713,
+   "overhead_s": 0.0296799639820439,
+   "crashes": 5,
+   "unusable": 5
+  },
+  "ext4-noautoalloc|rn_none|stable": {
+   "regret": 150.2544196521157,
+   "lo": 134.11723805223747,
+   "hi": 169.87900972789296,
+   "overhead_s": 0.0296799639820439,
+   "crashes": 5,
+   "unusable": 5
+  },
+  "ext4-noautoalloc|rn_none|volatile": {
+   "regret": 65.29127977557079,
+   "lo": 56.10684365835349,
+   "hi": 75.59511486829257,
+   "overhead_s": 0.0296799639820439,
+   "crashes": 5,
+   "unusable": 5
+  },
+  "ext4-noautoalloc|rn_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 3.7512639951477698,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|rn_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 3.7512639951477698,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|rn_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 3.7512639951477698,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_none|all": {
+   "regret": -6.04675272096918e-06,
+   "lo": -1.814025816290754e-05,
+   "hi": 0.0,
+   "overhead_s": 0.006103324682187637,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_none|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.006103324682187637,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.006103324682187637,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_fdatasync1|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.501349486090812,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_fdatasync1|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.501349486090812,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_fdatasync1|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.501349486090812,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_g100|all": {
+   "regret": -6.890160185402117e-06,
+   "lo": -2.067048055620635e-05,
+   "hi": 0.0,
+   "overhead_s": 0.007319430883539461,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_g100|stable": {
+   "regret": -2.067048055620635e-05,
+   "lo": -6.201144166861905e-05,
+   "hi": 0.0,
+   "overhead_s": 0.007319430883539461,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|log_g100|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.007319430883539461,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|sq_del_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 7.177433434156582,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|sq_del_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 7.177433434156582,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-noautoalloc|sq_del_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 7.177433434156582,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|rn_none|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.11792207926978561,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|rn_none|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.11792207926978561,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|rn_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.11792207926978561,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|rn_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.009401634795051,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|rn_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.009401634795051,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|rn_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.009401634795051,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_none|all": {
+   "regret": -2.6674515359315087e-06,
+   "lo": -8.002354607794526e-06,
+   "hi": 0.0,
+   "overhead_s": 0.006689254595956586,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_none|stable": {
+   "regret": -8.002354607794526e-06,
+   "lo": -2.400706382338358e-05,
+   "hi": 0.0,
+   "overhead_s": 0.006689254595956586,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.006689254595956586,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_fdatasync1|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.820854244151769,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_fdatasync1|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.820854244151769,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_fdatasync1|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.820854244151769,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_g100|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.009444600013906262,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_g100|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.009444600013906262,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|log_g100|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.009444600013906262,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|sq_del_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.86389525108598,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|sq_del_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.86389525108598,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "ext4-writeback|sq_del_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.86389525108598,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|rn_none|all": {
+   "regret": 107.75118230587678,
+   "lo": 100.27090839973452,
+   "hi": 115.75982990079262,
+   "overhead_s": 0.02868777137520084,
+   "crashes": 5,
+   "unusable": 5
+  },
+  "xfs|rn_none|stable": {
+   "regret": 150.2544196521157,
+   "lo": 134.6897292746255,
+   "hi": 168.4558371579592,
+   "overhead_s": 0.02868777137520084,
+   "crashes": 5,
+   "unusable": 5
+  },
+  "xfs|rn_none|volatile": {
+   "regret": 65.29127977557079,
+   "lo": 55.996922195463824,
+   "hi": 75.53032348818589,
+   "overhead_s": 0.02868777137520084,
+   "crashes": 5,
+   "unusable": 5
+  },
+  "xfs|rn_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.7747937182137092,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|rn_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.7747937182137092,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|rn_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 2.7747937182137092,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_none|all": {
+   "regret": -1.5108753675968645e-05,
+   "lo": -3.6301195106103186e-05,
+   "hi": 0.0,
+   "overhead_s": 0.00630846718942657,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_none|stable": {
+   "regret": -2.067048055620635e-05,
+   "lo": -6.201144166861905e-05,
+   "hi": 0.0,
+   "overhead_s": 0.00630846718942657,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.00630846718942657,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_fdatasync1|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 1.091144936918202,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_fdatasync1|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 1.091144936918202,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_fdatasync1|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 1.091144936918202,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_g100|all": {
+   "regret": -4.8101076425864815e-05,
+   "lo": -8.415085591995008e-05,
+   "hi": -1.7962191825492934e-05,
+   "overhead_s": 0.00678579225314688,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_g100|stable": {
+   "regret": -8.554671245088099e-05,
+   "lo": -0.00017807904189551162,
+   "hi": -1.9638431331857158e-05,
+   "overhead_s": 0.00678579225314688,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|log_g100|volatile": {
+   "regret": -4.0616258663805915e-05,
+   "lo": -9.344991552913129e-05,
+   "hi": 0.0,
+   "overhead_s": 0.00678579225314688,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|sq_del_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.381973943068715,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|sq_del_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.381973943068715,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "xfs|sq_del_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.381973943068715,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|rn_none|all": {
+   "regret": -6.04675272096918e-06,
+   "lo": -1.8291426980931763e-05,
+   "hi": 0.0,
+   "overhead_s": 0.0768801703761467,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|rn_none|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.0768801703761467,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|rn_none|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 0.0768801703761467,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|rn_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.911503060883445,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|rn_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.911503060883445,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|rn_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 5.911503060883445,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_none|all": {
+   "regret": 0.002777422973929957,
+   "lo": 0.00024912508267703785,
+   "hi": 0.006906566296879079,
+   "overhead_s": 0.011682396353833302,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_none|stable": {
+   "regret": 0.007450769407711624,
+   "lo": 0.0005346251936372363,
+   "hi": 0.01756924925298981,
+   "overhead_s": 0.011682396353833302,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_none|volatile": {
+   "regret": 0.0008880150363870382,
+   "lo": -3.36833797088959e-05,
+   "hi": 0.0026977284888700104,
+   "overhead_s": 0.011682396353833302,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_fdatasync1|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 3.456458126427622,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_fdatasync1|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 3.456458126427622,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_fdatasync1|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 3.456458126427622,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_g100|all": {
+   "regret": 0.002003767555213202,
+   "lo": -7.17755402533895e-05,
+   "hi": 0.0056370949235310915,
+   "overhead_s": 0.01149334347518001,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_g100|stable": {
+   "regret": 0.006084786871014369,
+   "lo": -0.00014952063774512469,
+   "hi": 0.016992758289749537,
+   "overhead_s": 0.01149334347518001,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|log_g100|volatile": {
+   "regret": -2.7252916419433573e-05,
+   "lo": -6.808380740722588e-05,
+   "hi": 0.0,
+   "overhead_s": 0.01149334347518001,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|sq_del_full|all": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 12.342162805665753,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|sq_del_full|stable": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 12.342162805665753,
+   "crashes": 5,
+   "unusable": 0
+  },
+  "btrfs|sq_del_full|volatile": {
+   "regret": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "overhead_s": 12.342162805665753,
+   "crashes": 5,
+   "unusable": 0
+  }
+ },
+ "table": {
+  "0.01|ext4|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0009837856853056567,
+    "regret": 0.0,
+    "overhead": 0.0009837856853056567,
+    "lo": 0.0009837856853056567,
+    "hi": 0.0009837856853056567,
+    "improvement": 94.02761777829238
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.040824457862641134,
+    "regret": 0.0,
+    "overhead": 0.040824457862641134,
+    "lo": 0.040824457862641134,
+    "hi": 0.040824457862641134,
+    "improvement": 99.85607784047839
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.05317860876798492,
+    "regret": 0.0,
+    "overhead": 0.05317860876798492,
+    "lo": 0.05317860876798492,
+    "hi": 0.05317860876798492,
+    "improvement": 99.8895130152328
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.025891035499846945,
+    "regret": 0.0,
+    "overhead": 0.025891035499846945,
+    "lo": 0.025891035499846945,
+    "hi": 0.025891035499846945,
+    "improvement": 99.7730664678543
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 5.443806309703123e-05,
+    "regret": -6.890160185402117e-06,
+    "overhead": 6.132822328243335e-05,
+    "lo": 4.0657742726227e-05,
+    "hi": 6.132822328243335e-05,
+    "improvement": -7.930808016025198
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 5.875544136889944e-05,
+    "regret": -6.890160185402117e-06,
+    "overhead": 6.564560155430156e-05,
+    "lo": 4.4975120998095206e-05,
+    "hi": 6.564560155430156e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0009837856853056567,
+    "regret": 0.0,
+    "overhead": 0.0009837856853056567,
+    "lo": 0.0009837856853056567,
+    "hi": 0.0009837856853056567,
+    "improvement": 95.42836192172061
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.040824457862641134,
+    "regret": 0.0,
+    "overhead": 0.040824457862641134,
+    "lo": 0.040824457862641134,
+    "hi": 0.040824457862641134,
+    "improvement": 99.88983290078359
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.05317860876798492,
+    "regret": 0.0,
+    "overhead": 0.05317860876798492,
+    "lo": 0.05317860876798492,
+    "hi": 0.05317860876798492,
+    "improvement": 99.91542629256377
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.025891035499846945,
+    "regret": 0.0,
+    "overhead": 0.025891035499846945,
+    "lo": 0.025891035499846945,
+    "hi": 0.025891035499846945,
+    "improvement": 99.82629075998771
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 4.0657742726227e-05,
+    "regret": -2.067048055620635e-05,
+    "overhead": 6.132822328243335e-05,
+    "lo": -6.832183861857019e-07,
+    "hi": 6.132822328243335e-05,
+    "improvement": -10.618834156484557
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 4.4975120998095206e-05,
+    "regret": -2.067048055620635e-05,
+    "overhead": 6.564560155430156e-05,
+    "lo": 3.634159885682506e-06,
+    "hi": 6.564560155430156e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0009837856853056567,
+    "regret": 0.0,
+    "overhead": 0.0009837856853056567,
+    "lo": 0.0009837856853056567,
+    "hi": 0.0009837856853056567,
+    "improvement": 93.32724570657827
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.040824457862641134,
+    "regret": 0.0,
+    "overhead": 0.040824457862641134,
+    "lo": 0.040824457862641134,
+    "hi": 0.040824457862641134,
+    "improvement": 99.8392003103258
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.05317860876798492,
+    "regret": 0.0,
+    "overhead": 0.05317860876798492,
+    "lo": 0.05317860876798492,
+    "hi": 0.05317860876798492,
+    "improvement": 99.8765563765673
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.025891035499846945,
+    "regret": 0.0,
+    "overhead": 0.025891035499846945,
+    "lo": 0.025891035499846945,
+    "hi": 0.025891035499846945,
+    "improvement": 99.7464543217876
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 6.132822328243335e-05,
+    "regret": 0.0,
+    "overhead": 6.132822328243335e-05,
+    "lo": 6.132822328243335e-05,
+    "hi": 6.132822328243335e-05,
+    "improvement": -7.039790231628744
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 6.564560155430156e-05,
+    "regret": 0.0,
+    "overhead": 6.564560155430156e-05,
+    "lo": 6.564560155430156e-05,
+    "hi": 6.564560155430156e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4-noautoalloc|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 107.75147910551661,
+    "regret": 107.75118230587678,
+    "overhead": 0.000296799639820439,
+    "lo": 100.2674519553147,
+    "hi": 116.11747498291696,
+    "improvement": 99.99993846567195
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.037512639951477696,
+    "regret": 0.0,
+    "overhead": 0.037512639951477696,
+    "lo": 0.037512639951477696,
+    "hi": 0.037512639951477696,
+    "improvement": 99.82324851373896
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.07177433434156583,
+    "regret": 0.0,
+    "overhead": 0.07177433434156583,
+    "lo": 0.07177433434156583,
+    "hi": 0.07177433434156583,
+    "improvement": 99.90762136736167
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.02501349486090812,
+    "regret": 0.0,
+    "overhead": 0.02501349486090812,
+    "lo": 0.02501349486090812,
+    "hi": 0.02501349486090812,
+    "improvement": 99.73492649060562
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 5.4986494100907194e-05,
+    "regret": -6.04675272096918e-06,
+    "overhead": 6.1033246821876377e-05,
+    "lo": 4.2892988658968836e-05,
+    "hi": 6.1033246821876377e-05,
+    "improvement": -20.5826080279204
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 6.63041486499925e-05,
+    "regret": -6.890160185402117e-06,
+    "overhead": 7.319430883539461e-05,
+    "lo": 5.252382827918826e-05,
+    "hi": 7.319430883539461e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4-noautoalloc|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 150.2547164517555,
+    "regret": 150.2544196521157,
+    "overhead": 0.000296799639820439,
+    "lo": 134.11753485187728,
+    "hi": 169.87930652753278,
+    "improvement": 99.99996504347449
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.037512639951477696,
+    "regret": 0.0,
+    "overhead": 0.037512639951477696,
+    "lo": 0.037512639951477696,
+    "hi": 0.037512639951477696,
+    "improvement": 99.8599836525845
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.07177433434156583,
+    "regret": 0.0,
+    "overhead": 0.07177433434156583,
+    "lo": 0.07177433434156583,
+    "hi": 0.07177433434156583,
+    "improvement": 99.92682087718259
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.02501349486090812,
+    "regret": 0.0,
+    "overhead": 0.02501349486090812,
+    "lo": 0.02501349486090812,
+    "hi": 0.02501349486090812,
+    "improvement": 99.79001803398023
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 6.1033246821876377e-05,
+    "regret": 0.0,
+    "overhead": 6.1033246821876377e-05,
+    "lo": 6.1033246821876377e-05,
+    "hi": 6.1033246821876377e-05,
+    "improvement": 13.942267511218247
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 5.252382827918826e-05,
+    "regret": -2.067048055620635e-05,
+    "overhead": 7.319430883539461e-05,
+    "lo": 1.1182867166775564e-05,
+    "hi": 7.319430883539461e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4-noautoalloc|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 65.29157657521061,
+    "regret": 65.29127977557079,
+    "overhead": 0.000296799639820439,
+    "lo": 56.10714045799331,
+    "hi": 75.5954116679324,
+    "improvement": 99.99988789624531
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.037512639951477696,
+    "regret": 0.0,
+    "overhead": 0.037512639951477696,
+    "lo": 0.037512639951477696,
+    "hi": 0.037512639951477696,
+    "improvement": 99.80488094431618
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.07177433434156583,
+    "regret": 0.0,
+    "overhead": 0.07177433434156583,
+    "lo": 0.07177433434156583,
+    "hi": 0.07177433434156583,
+    "improvement": 99.89802161245122
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.02501349486090812,
+    "regret": 0.0,
+    "overhead": 0.02501349486090812,
+    "lo": 0.02501349486090812,
+    "hi": 0.02501349486090812,
+    "improvement": 99.70738071891832
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 6.1033246821876377e-05,
+    "regret": 0.0,
+    "overhead": 6.1033246821876377e-05,
+    "lo": 6.1033246821876377e-05,
+    "hi": 6.1033246821876377e-05,
+    "improvement": -19.925307347665637
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 7.319430883539461e-05,
+    "regret": 0.0,
+    "overhead": 7.319430883539461e-05,
+    "lo": 7.319430883539461e-05,
+    "hi": 7.319430883539461e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4-writeback|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.001179220792697856,
+    "regret": 0.0,
+    "overhead": 0.001179220792697856,
+    "lo": 0.001179220792697856,
+    "hi": 0.001179220792697856,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.05009401634795051,
+    "regret": 0.0,
+    "overhead": 0.05009401634795051,
+    "lo": 0.05009401634795051,
+    "hi": 0.05009401634795051,
+    "improvement": 99.81146251184364
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.0586389525108598,
+    "regret": 0.0,
+    "overhead": 0.0586389525108598,
+    "lo": 0.0586389525108598,
+    "hi": 0.0586389525108598,
+    "improvement": 99.8389364132629
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.028208542441517694,
+    "regret": 0.0,
+    "overhead": 0.028208542441517694,
+    "lo": 0.028208542441517694,
+    "hi": 0.028208542441517694,
+    "improvement": 99.66518652874436
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 6.422509442363435e-05,
+    "regret": -2.6674515359315087e-06,
+    "overhead": 6.689254595956586e-05,
+    "lo": 5.889019135177133e-05,
+    "hi": 6.689254595956586e-05,
+    "improvement": -47.05466918598599
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 9.444600013906263e-05,
+    "regret": 0.0,
+    "overhead": 9.444600013906263e-05,
+    "lo": 9.444600013906263e-05,
+    "hi": 9.444600013906263e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4-writeback|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.001179220792697856,
+    "regret": 0.0,
+    "overhead": 0.001179220792697856,
+    "lo": 0.001179220792697856,
+    "hi": 0.001179220792697856,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.05009401634795051,
+    "regret": 0.0,
+    "overhead": 0.05009401634795051,
+    "lo": 0.05009401634795051,
+    "hi": 0.05009401634795051,
+    "improvement": 99.81146251184364
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.0586389525108598,
+    "regret": 0.0,
+    "overhead": 0.0586389525108598,
+    "lo": 0.0586389525108598,
+    "hi": 0.0586389525108598,
+    "improvement": 99.8389364132629
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.028208542441517694,
+    "regret": 0.0,
+    "overhead": 0.028208542441517694,
+    "lo": 0.028208542441517694,
+    "hi": 0.028208542441517694,
+    "improvement": 99.66518652874436
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 5.889019135177133e-05,
+    "regret": -8.002354607794526e-06,
+    "overhead": 6.689254595956586e-05,
+    "lo": 4.2885482136182276e-05,
+    "hi": 6.689254595956586e-05,
+    "improvement": -60.37645314294234
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 9.444600013906263e-05,
+    "regret": 0.0,
+    "overhead": 9.444600013906263e-05,
+    "lo": 9.444600013906263e-05,
+    "hi": 9.444600013906263e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|ext4-writeback|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.001179220792697856,
+    "regret": 0.0,
+    "overhead": 0.001179220792697856,
+    "lo": 0.001179220792697856,
+    "hi": 0.001179220792697856,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.05009401634795051,
+    "regret": 0.0,
+    "overhead": 0.05009401634795051,
+    "lo": 0.05009401634795051,
+    "hi": 0.05009401634795051,
+    "improvement": 99.81146251184364
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.0586389525108598,
+    "regret": 0.0,
+    "overhead": 0.0586389525108598,
+    "lo": 0.0586389525108598,
+    "hi": 0.0586389525108598,
+    "improvement": 99.8389364132629
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.028208542441517694,
+    "regret": 0.0,
+    "overhead": 0.028208542441517694,
+    "lo": 0.028208542441517694,
+    "hi": 0.028208542441517694,
+    "improvement": 99.66518652874436
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 6.689254595956586e-05,
+    "regret": 0.0,
+    "overhead": 6.689254595956586e-05,
+    "lo": 6.689254595956586e-05,
+    "hi": 6.689254595956586e-05,
+    "improvement": -41.19061964864044
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 9.444600013906263e-05,
+    "regret": 0.0,
+    "overhead": 9.444600013906263e-05,
+    "lo": 9.444600013906263e-05,
+    "hi": 9.444600013906263e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|xfs|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 107.75146918359053,
+    "regret": 107.75118230587678,
+    "overhead": 0.0002868777137520084,
+    "lo": 100.27119527744827,
+    "hi": 115.76011677850637,
+    "improvement": 99.99998166442995
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.027747937182137094,
+    "regret": 0.0,
+    "overhead": 0.027747937182137094,
+    "lo": 0.027747937182137094,
+    "hi": 0.027747937182137094,
+    "improvement": 99.9287988653862
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.05381973943068715,
+    "regret": 0.0,
+    "overhead": 0.05381973943068715,
+    "lo": 0.05381973943068715,
+    "hi": 0.05381973943068715,
+    "improvement": 99.96329070650548
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.01091144936918202,
+    "regret": 0.0,
+    "overhead": 0.01091144936918202,
+    "lo": 0.01091144936918202,
+    "hi": 0.01091144936918202,
+    "improvement": 99.81893472226152
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 4.797591821829705e-05,
+    "regret": -1.5108753675968645e-05,
+    "overhead": 6.30846718942657e-05,
+    "lo": 2.678347678816251e-05,
+    "hi": 6.30846718942657e-05,
+    "improvement": 58.819243405185894
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 1.9756846105603988e-05,
+    "regret": -4.8101076425864815e-05,
+    "overhead": 6.78579225314688e-05,
+    "lo": -1.6292933388481278e-05,
+    "hi": 4.9895730705975866e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|xfs|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 150.25470652982946,
+    "regret": 150.2544196521157,
+    "overhead": 0.0002868777137520084,
+    "lo": 134.69001615233927,
+    "hi": 168.45612403567296,
+    "improvement": 100.00001177253633
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.027747937182137094,
+    "regret": 0.0,
+    "overhead": 0.027747937182137094,
+    "lo": 0.027747937182137094,
+    "hi": 0.027747937182137094,
+    "improvement": 100.06374812586355
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.05381973943068715,
+    "regret": 0.0,
+    "overhead": 0.05381973943068715,
+    "lo": 0.05381973943068715,
+    "hi": 0.05381973943068715,
+    "improvement": 100.03286673273881
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.01091144936918202,
+    "regret": 0.0,
+    "overhead": 0.01091144936918202,
+    "lo": 0.01091144936918202,
+    "hi": 0.01091144936918202,
+    "improvement": 100.16211219354022
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 4.241419133805935e-05,
+    "regret": -2.067048055620635e-05,
+    "overhead": 6.30846718942657e-05,
+    "lo": 1.073230225646647e-06,
+    "hi": 6.30846718942657e-05,
+    "improvement": 141.70488546728362
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": -1.7688789919412186e-05,
+    "regret": -8.554671245088099e-05,
+    "overhead": 6.78579225314688e-05,
+    "lo": -0.00011022111936404282,
+    "hi": 4.8219491199611646e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|xfs|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 65.29156665328453,
+    "regret": 65.29127977557079,
+    "overhead": 0.0002868777137520084,
+    "lo": 55.99720907317758,
+    "hi": 75.53061036589963,
+    "improvement": 99.99995827690272
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.027747937182137094,
+    "regret": 0.0,
+    "overhead": 0.027747937182137094,
+    "lo": 0.027747937182137094,
+    "hi": 0.027747937182137094,
+    "improvement": 99.90182454396934
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.05381973943068715,
+    "regret": 0.0,
+    "overhead": 0.05381973943068715,
+    "lo": 0.05381973943068715,
+    "hi": 0.05381973943068715,
+    "improvement": 99.94938350843793
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.01091144936918202,
+    "regret": 0.0,
+    "overhead": 0.01091144936918202,
+    "lo": 0.01091144936918202,
+    "hi": 0.01091144936918202,
+    "improvement": 99.75033872269431
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 6.30846718942657e-05,
+    "regret": 0.0,
+    "overhead": 6.30846718942657e-05,
+    "lo": 6.30846718942657e-05,
+    "hi": 6.30846718942657e-05,
+    "improvement": 56.81730117686621
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 2.7241663867662888e-05,
+    "regret": -4.0616258663805915e-05,
+    "overhead": 6.78579225314688e-05,
+    "lo": -2.5591992997662483e-05,
+    "hi": 6.78579225314688e-05,
+    "improvement": 0.0
+   }
+  },
+  "0.01|btrfs|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0007627549510404978,
+    "regret": -6.04675272096918e-06,
+    "overhead": 0.000768801703761467,
+    "lo": 0.0007505102767805353,
+    "hi": 0.000768801703761467,
+    "improvement": -177.76954932574554
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.05911503060883445,
+    "regret": 0.0,
+    "overhead": 0.05911503060883445,
+    "lo": 0.05911503060883445,
+    "hi": 0.05911503060883445,
+    "improvement": 96.41596905534145
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.12342162805665753,
+    "regret": 0.0,
+    "overhead": 0.12342162805665753,
+    "lo": 0.12342162805665753,
+    "hi": 0.12342162805665753,
+    "improvement": 98.28336327811817
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.03456458126427622,
+    "regret": 0.0,
+    "overhead": 0.03456458126427622,
+    "lo": 0.03456458126427622,
+    "hi": 0.03456458126427622,
+    "improvement": 93.87031200012032
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.00289424693746829,
+    "regret": 0.002777422973929957,
+    "overhead": 0.00011682396353833303,
+    "lo": 0.0003659490462153709,
+    "hi": 0.007023390260417412,
+    "improvement": 26.796122247318966
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0021187009899650017,
+    "regret": 0.002003767555213202,
+    "overhead": 0.0001149334347518001,
+    "lo": 4.31578944984106e-05,
+    "hi": 0.005752028358282891,
+    "improvement": 0.0
+   }
+  },
+  "0.01|btrfs|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.000768801703761467,
+    "regret": 0.0,
+    "overhead": 0.000768801703761467,
+    "lo": 0.000768801703761467,
+    "hi": 0.000768801703761467,
+    "improvement": -706.4134451618919
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.05911503060883445,
+    "regret": 0.0,
+    "overhead": 0.05911503060883445,
+    "lo": 0.05911503060883445,
+    "hi": 0.05911503060883445,
+    "improvement": 89.51244676368374
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.12342162805665753,
+    "regret": 0.0,
+    "overhead": 0.12342162805665753,
+    "lo": 0.12342162805665753,
+    "hi": 0.12342162805665753,
+    "improvement": 94.97679587979495
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.03456458126427622,
+    "regret": 0.0,
+    "overhead": 0.03456458126427622,
+    "lo": 0.03456458126427622,
+    "hi": 0.03456458126427622,
+    "improvement": 82.06337216017772
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.007567593371249957,
+    "regret": 0.007450769407711624,
+    "overhead": 0.00011682396353833303,
+    "lo": 0.0006514491571755693,
+    "hi": 0.017686073216528146,
+    "improvement": 18.0754038751669
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006199720305766169,
+    "regret": 0.006084786871014369,
+    "overhead": 0.0001149334347518001,
+    "lo": -3.458720299332458e-05,
+    "hi": 0.01710769172450134,
+    "improvement": 0.0
+   }
+  },
+  "0.01|btrfs|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.000768801703761467,
+    "regret": 0.0,
+    "overhead": 0.000768801703761467,
+    "lo": 0.000768801703761467,
+    "hi": 0.000768801703761467,
+    "improvement": 88.59517117308954
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.05911503060883445,
+    "regret": 0.0,
+    "overhead": 0.05911503060883445,
+    "lo": 0.05911503060883445,
+    "hi": 0.05911503060883445,
+    "improvement": 99.8516781308758
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.12342162805665753,
+    "regret": 0.0,
+    "overhead": 0.12342162805665753,
+    "lo": 0.12342162805665753,
+    "hi": 0.12342162805665753,
+    "improvement": 99.92895854663972
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.03456458126427622,
+    "regret": 0.0,
+    "overhead": 0.03456458126427622,
+    "lo": 0.03456458126427622,
+    "hi": 0.03456458126427622,
+    "improvement": 99.74632842312778
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.001004838999925371,
+    "regret": 0.0008880150363870382,
+    "overhead": 0.00011682396353833303,
+    "lo": 8.314058382943713e-05,
+    "hi": 0.0028145524524083435,
+    "improvement": 91.27417244564765
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 8.768051833236653e-05,
+    "regret": -2.7252916419433573e-05,
+    "overhead": 0.0001149334347518001,
+    "lo": 4.684962734457422e-05,
+    "hi": 0.0001149334347518001,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.011313535381015052,
+    "regret": 0.0,
+    "overhead": 0.011313535381015052,
+    "lo": 0.011313535381015052,
+    "hi": 0.011313535381015052,
+    "improvement": 93.38814762585775
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.46948126542037305,
+    "regret": 0.0,
+    "overhead": 0.46948126542037305,
+    "lo": 0.46948126542037305,
+    "hi": 0.46948126542037305,
+    "improvement": 99.84066792164343
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6115540008318266,
+    "regret": 0.0,
+    "overhead": 0.6115540008318266,
+    "lo": 0.6115540008318266,
+    "hi": 0.6115540008318266,
+    "improvement": 99.87768304079907
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.29774690824823985,
+    "regret": 0.0,
+    "overhead": 0.29774690824823985,
+    "lo": 0.29774690824823985,
+    "hi": 0.29774690824823985,
+    "improvement": 99.74876842144558
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0006983844075625815,
+    "regret": -6.890160185402117e-06,
+    "overhead": 0.0007052745677479836,
+    "lo": 0.0006846040871917772,
+    "hi": 0.0007052745677479836,
+    "improvement": -7.109243790216672
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0007480342576890658,
+    "regret": -6.890160185402117e-06,
+    "overhead": 0.0007549244178744679,
+    "lo": 0.0007342539373182616,
+    "hi": 0.0007549244178744679,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.011313535381015052,
+    "regret": 0.0,
+    "overhead": 0.011313535381015052,
+    "lo": 0.011313535381015052,
+    "hi": 0.011313535381015052,
+    "improvement": 93.50995146441674
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.46948126542037305,
+    "regret": 0.0,
+    "overhead": 0.46948126542037305,
+    "lo": 0.46948126542037305,
+    "hi": 0.46948126542037305,
+    "improvement": 99.84360314427866
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6115540008318266,
+    "regret": 0.0,
+    "overhead": 0.6115540008318266,
+    "lo": 0.6115540008318266,
+    "hi": 0.6115540008318266,
+    "improvement": 99.87993636926264
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.29774690824823985,
+    "regret": 0.0,
+    "overhead": 0.29774690824823985,
+    "lo": 0.29774690824823985,
+    "hi": 0.29774690824823985,
+    "improvement": 99.75339662076152
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0006846040871917772,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.0007052745677479836,
+    "lo": 0.0006432631260793645,
+    "hi": 0.0007052745677479836,
+    "improvement": -7.252344976517204
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0007342539373182616,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.0007549244178744679,
+    "lo": 0.0006929129762058489,
+    "hi": 0.0007549244178744679,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.011313535381015052,
+    "regret": 0.0,
+    "overhead": 0.011313535381015052,
+    "lo": 0.011313535381015052,
+    "hi": 0.011313535381015052,
+    "improvement": 93.32724570657827
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.46948126542037305,
+    "regret": 0.0,
+    "overhead": 0.46948126542037305,
+    "lo": 0.46948126542037305,
+    "hi": 0.46948126542037305,
+    "improvement": 99.83920031032581
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6115540008318266,
+    "regret": 0.0,
+    "overhead": 0.6115540008318266,
+    "lo": 0.6115540008318266,
+    "hi": 0.6115540008318266,
+    "improvement": 99.8765563765673
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.29774690824823985,
+    "regret": 0.0,
+    "overhead": 0.29774690824823985,
+    "lo": 0.29774690824823985,
+    "hi": 0.29774690824823985,
+    "improvement": 99.7464543217876
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007052745677479836,
+    "regret": 0.0,
+    "overhead": 0.0007052745677479836,
+    "lo": 0.0007052745677479836,
+    "hi": 0.0007052745677479836,
+    "improvement": -7.039790231628732
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0007549244178744679,
+    "regret": 0.0,
+    "overhead": 0.0007549244178744679,
+    "lo": 0.0007549244178744679,
+    "hi": 0.0007549244178744679,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4-noautoalloc|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 107.75459550173471,
+    "regret": 107.75118230587678,
+    "overhead": 0.003413195857935049,
+    "lo": 100.2705683515328,
+    "hi": 116.12059137913506,
+    "improvement": 99.99922523546441
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.43139535944199353,
+    "regret": 0.0,
+    "overhead": 0.43139535944199353,
+    "lo": 0.43139535944199353,
+    "hi": 0.43139535944199353,
+    "improvement": 99.806478124266
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.825404844928007,
+    "regret": 0.0,
+    "overhead": 0.825404844928007,
+    "lo": 0.825404844928007,
+    "hi": 0.825404844928007,
+    "improvement": 99.89885637374778
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.2876551909004434,
+    "regret": 0.0,
+    "overhead": 0.2876551909004434,
+    "lo": 0.2876551909004434,
+    "hi": 0.2876551909004434,
+    "improvement": 99.70977600341287
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0006958355857306091,
+    "regret": -6.04675272096918e-06,
+    "overhead": 0.0007018823384515783,
+    "lo": 0.0006837420802886708,
+    "hi": 0.0007018823384515783,
+    "improvement": -19.977248726805378
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0008348443914216359,
+    "regret": -6.890160185402117e-06,
+    "overhead": 0.0008417345516070381,
+    "lo": 0.0008210640710508317,
+    "hi": 0.0008417345516070381,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4-noautoalloc|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 150.25783284797365,
+    "regret": 150.2544196521157,
+    "overhead": 0.003413195857935049,
+    "lo": 134.1206512480954,
+    "hi": 169.8824229237509,
+    "improvement": 99.99945356321497
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.43139535944199353,
+    "regret": 0.0,
+    "overhead": 0.43139535944199353,
+    "lo": 0.43139535944199353,
+    "hi": 0.43139535944199353,
+    "improvement": 99.8096724841656
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.825404844928007,
+    "regret": 0.0,
+    "overhead": 0.825404844928007,
+    "lo": 0.825404844928007,
+    "hi": 0.825404844928007,
+    "improvement": 99.90052589634091
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.2876551909004434,
+    "regret": 0.0,
+    "overhead": 0.2876551909004434,
+    "lo": 0.2876551909004434,
+    "hi": 0.2876551909004434,
+    "improvement": 99.71456657240195
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007018823384515783,
+    "regret": 0.0,
+    "overhead": 0.0007018823384515783,
+    "lo": 0.0007018823384515783,
+    "hi": 0.0007018823384515783,
+    "improvement": -16.980300838197476
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0008210640710508317,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.0008417345516070381,
+    "lo": 0.000779723109938419,
+    "hi": 0.0008417345516070381,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4-noautoalloc|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 65.29469297142872,
+    "regret": 65.29127977557079,
+    "overhead": 0.003413195857935049,
+    "lo": 56.11025685421143,
+    "hi": 75.5985280641505,
+    "improvement": 99.9987108683519
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.43139535944199353,
+    "regret": 0.0,
+    "overhead": 0.43139535944199353,
+    "lo": 0.43139535944199353,
+    "hi": 0.43139535944199353,
+    "improvement": 99.80488094431618
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.825404844928007,
+    "regret": 0.0,
+    "overhead": 0.825404844928007,
+    "lo": 0.825404844928007,
+    "hi": 0.825404844928007,
+    "improvement": 99.89802161245122
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.2876551909004434,
+    "regret": 0.0,
+    "overhead": 0.2876551909004434,
+    "lo": 0.2876551909004434,
+    "hi": 0.2876551909004434,
+    "improvement": 99.70738071891832
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007018823384515783,
+    "regret": 0.0,
+    "overhead": 0.0007018823384515783,
+    "lo": 0.0007018823384515783,
+    "hi": 0.0007018823384515783,
+    "improvement": -19.925307347665637
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0008417345516070381,
+    "regret": 0.0,
+    "overhead": 0.0008417345516070381,
+    "lo": 0.0008417345516070381,
+    "hi": 0.0008417345516070381,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4-writeback|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.013561039116025346,
+    "regret": 0.0,
+    "overhead": 0.013561039116025346,
+    "lo": 0.013561039116025346,
+    "hi": 0.013561039116025346,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.5760811880014308,
+    "regret": 0.0,
+    "overhead": 0.5760811880014308,
+    "lo": 0.5760811880014308,
+    "hi": 0.5760811880014308,
+    "improvement": 99.81146251184364
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6743479538748877,
+    "regret": 0.0,
+    "overhead": 0.6743479538748877,
+    "lo": 0.6743479538748877,
+    "hi": 0.6743479538748877,
+    "improvement": 99.8389364132629
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.3243982380774535,
+    "regret": 0.0,
+    "overhead": 0.3243982380774535,
+    "lo": 0.3243982380774535,
+    "hi": 0.3243982380774535,
+    "improvement": 99.66518652874437
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007665968269990759,
+    "regret": -2.6674515359315087e-06,
+    "overhead": 0.0007692642785350074,
+    "lo": 0.0007612619239272129,
+    "hi": 0.0007692642785350074,
+    "improvement": -41.68190675286079
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0010861290015992202,
+    "regret": 0.0,
+    "overhead": 0.0010861290015992202,
+    "lo": 0.0010861290015992202,
+    "hi": 0.0010861290015992202,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4-writeback|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.013561039116025346,
+    "regret": 0.0,
+    "overhead": 0.013561039116025346,
+    "lo": 0.013561039116025346,
+    "hi": 0.013561039116025346,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.5760811880014308,
+    "regret": 0.0,
+    "overhead": 0.5760811880014308,
+    "lo": 0.5760811880014308,
+    "hi": 0.5760811880014308,
+    "improvement": 99.81146251184364
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6743479538748877,
+    "regret": 0.0,
+    "overhead": 0.6743479538748877,
+    "lo": 0.6743479538748877,
+    "hi": 0.6743479538748877,
+    "improvement": 99.8389364132629
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.3243982380774535,
+    "regret": 0.0,
+    "overhead": 0.3243982380774535,
+    "lo": 0.3243982380774535,
+    "hi": 0.3243982380774535,
+    "improvement": 99.66518652874437
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007612619239272129,
+    "regret": -8.002354607794526e-06,
+    "overhead": 0.0007692642785350074,
+    "lo": 0.0007452572147116238,
+    "hi": 0.0007692642785350074,
+    "improvement": -42.674809741708444
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0010861290015992202,
+    "regret": 0.0,
+    "overhead": 0.0010861290015992202,
+    "lo": 0.0010861290015992202,
+    "hi": 0.0010861290015992202,
+    "improvement": 0.0
+   }
+  },
+  "0.115|ext4-writeback|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.013561039116025346,
+    "regret": 0.0,
+    "overhead": 0.013561039116025346,
+    "lo": 0.013561039116025346,
+    "hi": 0.013561039116025346,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.5760811880014308,
+    "regret": 0.0,
+    "overhead": 0.5760811880014308,
+    "lo": 0.5760811880014308,
+    "hi": 0.5760811880014308,
+    "improvement": 99.81146251184364
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6743479538748877,
+    "regret": 0.0,
+    "overhead": 0.6743479538748877,
+    "lo": 0.6743479538748877,
+    "hi": 0.6743479538748877,
+    "improvement": 99.8389364132629
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.3243982380774535,
+    "regret": 0.0,
+    "overhead": 0.3243982380774535,
+    "lo": 0.3243982380774535,
+    "hi": 0.3243982380774535,
+    "improvement": 99.66518652874437
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007692642785350074,
+    "regret": 0.0,
+    "overhead": 0.0007692642785350074,
+    "lo": 0.0007692642785350074,
+    "hi": 0.0007692642785350074,
+    "improvement": -41.190619648640435
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0010861290015992202,
+    "regret": 0.0,
+    "overhead": 0.0010861290015992202,
+    "lo": 0.0010861290015992202,
+    "hi": 0.0010861290015992202,
+    "improvement": 0.0
+   }
+  },
+  "0.115|xfs|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 107.75448139958493,
+    "regret": 107.75118230587678,
+    "overhead": 0.003299093708148097,
+    "lo": 100.27420749344267,
+    "hi": 115.76312899450078,
+    "improvement": 99.99932043194569
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.31910127759457657,
+    "regret": 0.0,
+    "overhead": 0.31910127759457657,
+    "lo": 0.31910127759457657,
+    "hi": 0.31910127759457657,
+    "improvement": 99.77052268853139
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6189270034529023,
+    "regret": 0.0,
+    "overhead": 0.6189270034529023,
+    "lo": 0.6189270034529023,
+    "hi": 0.6189270034529023,
+    "improvement": 99.88168798119959
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.12548166774559324,
+    "regret": 0.0,
+    "overhead": 0.12548166774559324,
+    "lo": 0.12548166774559324,
+    "hi": 0.12548166774559324,
+    "improvement": 99.4164366430237
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.000710364973108087,
+    "regret": -1.5108753675968645e-05,
+    "overhead": 0.0007254737267840556,
+    "lo": 0.0006891725316779524,
+    "hi": 0.0007254737267840556,
+    "improvement": -3.082930663391137
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0007322650326860264,
+    "regret": -4.8101076425864815e-05,
+    "overhead": 0.0007803661091118912,
+    "lo": 0.0006962152531919411,
+    "hi": 0.0007624039172863982,
+    "improvement": 0.0
+   }
+  },
+  "0.115|xfs|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 150.25771874582384,
+    "regret": 150.2544196521157,
+    "overhead": 0.003299093708148097,
+    "lo": 134.69302836833364,
+    "hi": 168.45913625166733,
+    "improvement": 99.99953758156155
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.31910127759457657,
+    "regret": 0.0,
+    "overhead": 0.31910127759457657,
+    "lo": 0.31910127759457657,
+    "hi": 0.31910127759457657,
+    "improvement": 99.78225740683378
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6189270034529023,
+    "regret": 0.0,
+    "overhead": 0.6189270034529023,
+    "lo": 0.6189270034529023,
+    "hi": 0.6189270034529023,
+    "improvement": 99.88773807043727
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.12548166774559324,
+    "regret": 0.0,
+    "overhead": 0.12548166774559324,
+    "lo": 0.12548166774559324,
+    "hi": 0.12548166774559324,
+    "improvement": 99.44627816226534
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007048032462278492,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.0007254737267840556,
+    "lo": 0.0006634622851154365,
+    "hi": 0.0007254737267840556,
+    "improvement": 1.416544208653016
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0006948193966610102,
+    "regret": -8.554671245088099e-05,
+    "overhead": 0.0007803661091118912,
+    "lo": 0.0006022870672163796,
+    "hi": 0.000760727677780034,
+    "improvement": 0.0
+   }
+  },
+  "0.115|xfs|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 65.29457886927894,
+    "regret": 65.29127977557079,
+    "overhead": 0.003299093708148097,
+    "lo": 56.000221289171975,
+    "hi": 75.53362258189404,
+    "improvement": 99.99886705778142
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.31910127759457657,
+    "regret": 0.0,
+    "overhead": 0.31910127759457657,
+    "lo": 0.31910127759457657,
+    "hi": 0.31910127759457657,
+    "improvement": 99.76817709536469
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 0.6189270034529023,
+    "regret": 0.0,
+    "overhead": 0.6189270034529023,
+    "lo": 0.6189270034529023,
+    "hi": 0.6189270034529023,
+    "improvement": 99.8804786596285
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.12548166774559324,
+    "regret": 0.0,
+    "overhead": 0.12548166774559324,
+    "lo": 0.12548166774559324,
+    "hi": 0.12548166774559324,
+    "improvement": 99.41047177349611
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0007254737267840556,
+    "regret": 0.0,
+    "overhead": 0.0007254737267840556,
+    "lo": 0.0007254737267840556,
+    "hi": 0.0007254737267840556,
+    "improvement": -1.9678346902118895
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0007397498504480853,
+    "regret": -4.0616258663805915e-05,
+    "overhead": 0.0007803661091118912,
+    "lo": 0.0006869161935827599,
+    "hi": 0.0007803661091118912,
+    "improvement": 0.0
+   }
+  },
+  "0.115|btrfs|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0088351728405359,
+    "regret": -6.04675272096918e-06,
+    "overhead": 0.00884121959325687,
+    "lo": 0.008822928166275938,
+    "hi": 0.00884121959325687,
+    "improvement": 62.36064517491438
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.6798228520015962,
+    "regret": 0.0,
+    "overhead": 0.6798228520015962,
+    "lo": 0.6798228520015962,
+    "hi": 0.6798228520015962,
+    "improvement": 99.5108281451458
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 1.4193487226515615,
+    "regret": 0.0,
+    "overhead": 1.4193487226515615,
+    "lo": 1.4193487226515615,
+    "hi": 1.4193487226515615,
+    "improvement": 99.76570225471818
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.3974926845391766,
+    "regret": 0.0,
+    "overhead": 0.3974926845391766,
+    "lo": 0.3974926845391766,
+    "hi": 0.3974926845391766,
+    "improvement": 99.16338031259262
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.004120898554620786,
+    "regret": 0.002777422973929957,
+    "overhead": 0.0013434755806908298,
+    "lo": 0.0015926006633678676,
+    "hi": 0.008250041877569909,
+    "improvement": 19.301530703055057
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.003325502054858903,
+    "regret": 0.002003767555213202,
+    "overhead": 0.001321734499645701,
+    "lo": 0.0012499589593923115,
+    "hi": 0.006958829423176793,
+    "improvement": 0.0
+   }
+  },
+  "0.115|btrfs|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.00884121959325687,
+    "regret": 0.0,
+    "overhead": 0.00884121959325687,
+    "lo": 0.00884121959325687,
+    "hi": 0.00884121959325687,
+    "improvement": 16.227379124154236
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.6798228520015962,
+    "regret": 0.0,
+    "overhead": 0.6798228520015962,
+    "lo": 0.6798228520015962,
+    "hi": 0.6798228520015962,
+    "improvement": 98.9105218589147
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 1.4193487226515615,
+    "regret": 0.0,
+    "overhead": 1.4193487226515615,
+    "lo": 1.4193487226515615,
+    "hi": 1.4193487226515615,
+    "improvement": 99.478174654864
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.3974926845391766,
+    "regret": 0.0,
+    "overhead": 0.3974926845391766,
+    "lo": 0.3974926845391766,
+    "hi": 0.3974926845391766,
+    "improvement": 98.13668989172804
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.008794244988402453,
+    "regret": 0.007450769407711624,
+    "overhead": 0.0013434755806908298,
+    "lo": 0.0018781007743280662,
+    "hi": 0.01891272483368064,
+    "improvement": 15.779906286127632
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0074065213706600705,
+    "regret": 0.006084786871014369,
+    "overhead": 0.001321734499645701,
+    "lo": 0.0011722138619005764,
+    "hi": 0.01831449278939524,
+    "improvement": 0.0
+   }
+  },
+  "0.115|btrfs|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.00884121959325687,
+    "regret": 0.0,
+    "overhead": 0.00884121959325687,
+    "lo": 0.00884121959325687,
+    "hi": 0.00884121959325687,
+    "improvement": 85.35856315328307
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 0.6798228520015962,
+    "regret": 0.0,
+    "overhead": 0.6798228520015962,
+    "lo": 0.6798228520015962,
+    "hi": 0.6798228520015962,
+    "improvement": 99.80958545606184
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 1.4193487226515615,
+    "regret": 0.0,
+    "overhead": 1.4193487226515615,
+    "lo": 1.4193487226515615,
+    "hi": 1.4193487226515615,
+    "improvement": 99.90879749545918
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 0.3974926845391766,
+    "regret": 0.0,
+    "overhead": 0.3974926845391766,
+    "lo": 0.3974926845391766,
+    "hi": 0.3974926845391766,
+    "improvement": 99.67433826241935
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.002231490617077868,
+    "regret": 0.0008880150363870382,
+    "overhead": 0.0013434755806908298,
+    "lo": 0.001309792200981934,
+    "hi": 0.00404120406956084,
+    "improvement": 41.99027442376664
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.0012944815832262675,
+    "regret": -2.7252916419433573e-05,
+    "overhead": 0.001321734499645701,
+    "lo": 0.0012536506922384751,
+    "hi": 0.001321734499645701,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.09837856853056567,
+    "regret": 0.0,
+    "overhead": 0.09837856853056567,
+    "lo": 0.09837856853056567,
+    "hi": 0.09837856853056567,
+    "improvement": 93.33424942729542
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 4.082445786264113,
+    "regret": 0.0,
+    "overhead": 4.082445786264113,
+    "lo": 4.082445786264113,
+    "hi": 4.082445786264113,
+    "improvement": 99.83936908562731
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.317860876798492,
+    "regret": 0.0,
+    "overhead": 5.317860876798492,
+    "lo": 5.317860876798492,
+    "hi": 5.317860876798492,
+    "improvement": 99.87668594295396
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.5891035499846944,
+    "regret": 0.0,
+    "overhead": 2.5891035499846944,
+    "lo": 2.5891035499846944,
+    "hi": 2.5891035499846944,
+    "improvement": 99.74672044324828
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006125932168057933,
+    "regret": -6.890160185402117e-06,
+    "overhead": 0.006132822328243335,
+    "lo": 0.0061121518476871285,
+    "hi": 0.006132822328243335,
+    "improvement": -7.047708256353282
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006557669995244753,
+    "regret": -6.890160185402117e-06,
+    "overhead": 0.006564560155430155,
+    "lo": 0.006543889674873949,
+    "hi": 0.006564560155430155,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.09837856853056567,
+    "regret": 0.0,
+    "overhead": 0.09837856853056567,
+    "lo": 0.09837856853056567,
+    "hi": 0.09837856853056567,
+    "improvement": 93.34825686872969
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 4.082445786264113,
+    "regret": 0.0,
+    "overhead": 4.082445786264113,
+    "lo": 4.082445786264113,
+    "hi": 4.082445786264113,
+    "improvement": 99.83970663623037
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.317860876798492,
+    "regret": 0.0,
+    "overhead": 5.317860876798492,
+    "lo": 5.317860876798492,
+    "hi": 5.317860876798492,
+    "improvement": 99.87694507572728
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.5891035499846944,
+    "regret": 0.0,
+    "overhead": 2.5891035499846944,
+    "lo": 2.5891035499846944,
+    "hi": 2.5891035499846944,
+    "improvement": 99.7472526861696
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0061121518476871285,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.006132822328243335,
+    "lo": 0.006070810886574716,
+    "hi": 0.006132822328243335,
+    "improvement": -7.063597861204847
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006543889674873949,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.006564560155430155,
+    "lo": 0.006502548713761536,
+    "hi": 0.006564560155430155,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.09837856853056567,
+    "regret": 0.0,
+    "overhead": 0.09837856853056567,
+    "lo": 0.09837856853056567,
+    "hi": 0.09837856853056567,
+    "improvement": 93.32724570657827
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 4.082445786264113,
+    "regret": 0.0,
+    "overhead": 4.082445786264113,
+    "lo": 4.082445786264113,
+    "hi": 4.082445786264113,
+    "improvement": 99.83920031032578
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.317860876798492,
+    "regret": 0.0,
+    "overhead": 5.317860876798492,
+    "lo": 5.317860876798492,
+    "hi": 5.317860876798492,
+    "improvement": 99.8765563765673
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.5891035499846944,
+    "regret": 0.0,
+    "overhead": 2.5891035499846944,
+    "lo": 2.5891035499846944,
+    "hi": 2.5891035499846944,
+    "improvement": 99.7464543217876
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006132822328243335,
+    "regret": 0.0,
+    "overhead": 0.006132822328243335,
+    "lo": 0.006132822328243335,
+    "hi": 0.006132822328243335,
+    "improvement": -7.039790231628739
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006564560155430155,
+    "regret": 0.0,
+    "overhead": 0.006564560155430155,
+    "lo": 0.006564560155430155,
+    "hi": 0.006564560155430155,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4-noautoalloc|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 107.78086226985883,
+    "regret": 107.75118230587678,
+    "overhead": 0.0296799639820439,
+    "lo": 100.29683511965692,
+    "hi": 116.14685814725918,
+    "improvement": 99.99321536257055
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 3.7512639951477698,
+    "regret": 0.0,
+    "overhead": 3.7512639951477698,
+    "lo": 3.7512639951477698,
+    "hi": 3.7512639951477698,
+    "improvement": 99.80506462001043
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 7.177433434156582,
+    "regret": 0.0,
+    "overhead": 7.177433434156582,
+    "lo": 7.177433434156582,
+    "hi": 7.177433434156582,
+    "improvement": 99.89811761000033
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.501349486090812,
+    "regret": 0.0,
+    "overhead": 2.501349486090812,
+    "lo": 2.501349486090812,
+    "hi": 2.501349486090812,
+    "improvement": 99.7076561766352
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0060972779294666685,
+    "regret": -6.04675272096918e-06,
+    "overhead": 0.006103324682187637,
+    "lo": 0.00608518442402473,
+    "hi": 0.006103324682187637,
+    "improvement": -19.931235019061862
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.007312540723354059,
+    "regret": -6.890160185402117e-06,
+    "overhead": 0.007319430883539461,
+    "lo": 0.007298760402983255,
+    "hi": 0.007319430883539461,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4-noautoalloc|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 150.28409961609773,
+    "regret": 150.2544196521157,
+    "overhead": 0.0296799639820439,
+    "lo": 134.1469180162195,
+    "hi": 169.908689691875,
+    "improvement": 99.99514335819849
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 3.7512639951477698,
+    "regret": 0.0,
+    "overhead": 3.7512639951477698,
+    "lo": 3.7512639951477698,
+    "hi": 3.7512639951477698,
+    "improvement": 99.80543197139887
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 7.177433434156582,
+    "regret": 0.0,
+    "overhead": 7.177433434156582,
+    "lo": 7.177433434156582,
+    "hi": 7.177433434156582,
+    "improvement": 99.89830960509855
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.501349486090812,
+    "regret": 0.0,
+    "overhead": 2.501349486090812,
+    "lo": 2.501349486090812,
+    "hi": 2.501349486090812,
+    "improvement": 99.70820709206893
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006103324682187637,
+    "regret": 0.0,
+    "overhead": 0.006103324682187637,
+    "lo": 0.006103324682187637,
+    "hi": 0.006103324682187637,
+    "improvement": -19.586631599076803
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.007298760402983255,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.007319430883539461,
+    "lo": 0.007257419441870842,
+    "hi": 0.007319430883539461,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4-noautoalloc|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 65.32095973955283,
+    "regret": 65.29127977557079,
+    "overhead": 0.0296799639820439,
+    "lo": 56.13652362233553,
+    "hi": 75.62479483227462,
+    "improvement": 99.98879466726649
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 3.7512639951477698,
+    "regret": 0.0,
+    "overhead": 3.7512639951477698,
+    "lo": 3.7512639951477698,
+    "hi": 3.7512639951477698,
+    "improvement": 99.8048809443162
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 7.177433434156582,
+    "regret": 0.0,
+    "overhead": 7.177433434156582,
+    "lo": 7.177433434156582,
+    "hi": 7.177433434156582,
+    "improvement": 99.89802161245122
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.501349486090812,
+    "regret": 0.0,
+    "overhead": 2.501349486090812,
+    "lo": 2.501349486090812,
+    "hi": 2.501349486090812,
+    "improvement": 99.70738071891832
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006103324682187637,
+    "regret": 0.0,
+    "overhead": 0.006103324682187637,
+    "lo": 0.006103324682187637,
+    "hi": 0.006103324682187637,
+    "improvement": -19.92530734766564
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.007319430883539461,
+    "regret": 0.0,
+    "overhead": 0.007319430883539461,
+    "lo": 0.007319430883539461,
+    "hi": 0.007319430883539461,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4-writeback|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.11792207926978561,
+    "regret": 0.0,
+    "overhead": 0.11792207926978561,
+    "lo": 0.11792207926978561,
+    "hi": 0.11792207926978561,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 5.009401634795051,
+    "regret": 0.0,
+    "overhead": 5.009401634795051,
+    "lo": 5.009401634795051,
+    "hi": 5.009401634795051,
+    "improvement": 99.81146251184363
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.86389525108598,
+    "regret": 0.0,
+    "overhead": 5.86389525108598,
+    "lo": 5.86389525108598,
+    "hi": 5.86389525108598,
+    "improvement": 99.83893641326289
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.820854244151769,
+    "regret": 0.0,
+    "overhead": 2.820854244151769,
+    "lo": 2.820854244151769,
+    "hi": 2.820854244151769,
+    "improvement": 99.66518652874436
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006686587144420654,
+    "regret": -2.6674515359315087e-06,
+    "overhead": 0.006689254595956586,
+    "lo": 0.006681252241348791,
+    "hi": 0.006689254595956586,
+    "improvement": -41.24694421707968
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.009444600013906262,
+    "regret": 0.0,
+    "overhead": 0.009444600013906262,
+    "lo": 0.009444600013906262,
+    "hi": 0.009444600013906262,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4-writeback|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.11792207926978561,
+    "regret": 0.0,
+    "overhead": 0.11792207926978561,
+    "lo": 0.11792207926978561,
+    "hi": 0.11792207926978561,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 5.009401634795051,
+    "regret": 0.0,
+    "overhead": 5.009401634795051,
+    "lo": 5.009401634795051,
+    "hi": 5.009401634795051,
+    "improvement": 99.81146251184363
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.86389525108598,
+    "regret": 0.0,
+    "overhead": 5.86389525108598,
+    "lo": 5.86389525108598,
+    "hi": 5.86389525108598,
+    "improvement": 99.83893641326289
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.820854244151769,
+    "regret": 0.0,
+    "overhead": 2.820854244151769,
+    "lo": 2.820854244151769,
+    "hi": 2.820854244151769,
+    "improvement": 99.66518652874436
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006681252241348791,
+    "regret": -8.002354607794526e-06,
+    "overhead": 0.006689254595956586,
+    "lo": 0.006665247532133202,
+    "hi": 0.006689254595956586,
+    "improvement": -41.35972827751845
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.009444600013906262,
+    "regret": 0.0,
+    "overhead": 0.009444600013906262,
+    "lo": 0.009444600013906262,
+    "hi": 0.009444600013906262,
+    "improvement": 0.0
+   }
+  },
+  "1|ext4-writeback|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.11792207926978561,
+    "regret": 0.0,
+    "overhead": 0.11792207926978561,
+    "lo": 0.11792207926978561,
+    "hi": 0.11792207926978561,
+    "improvement": 91.99081285507303
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 5.009401634795051,
+    "regret": 0.0,
+    "overhead": 5.009401634795051,
+    "lo": 5.009401634795051,
+    "hi": 5.009401634795051,
+    "improvement": 99.81146251184363
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.86389525108598,
+    "regret": 0.0,
+    "overhead": 5.86389525108598,
+    "lo": 5.86389525108598,
+    "hi": 5.86389525108598,
+    "improvement": 99.83893641326289
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 2.820854244151769,
+    "regret": 0.0,
+    "overhead": 2.820854244151769,
+    "lo": 2.820854244151769,
+    "hi": 2.820854244151769,
+    "improvement": 99.66518652874436
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006689254595956586,
+    "regret": 0.0,
+    "overhead": 0.006689254595956586,
+    "lo": 0.006689254595956586,
+    "hi": 0.006689254595956586,
+    "improvement": -41.190619648640435
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.009444600013906262,
+    "regret": 0.0,
+    "overhead": 0.009444600013906262,
+    "lo": 0.009444600013906262,
+    "hi": 0.009444600013906262,
+    "improvement": 0.0
+   }
+  },
+  "1|xfs|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 107.77987007725199,
+    "regret": 107.75118230587678,
+    "overhead": 0.02868777137520084,
+    "lo": 100.29959617110973,
+    "hi": 115.78851767216783,
+    "improvement": 99.99374865531765
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 2.7747937182137092,
+    "regret": 0.0,
+    "overhead": 2.7747937182137092,
+    "lo": 2.7747937182137092,
+    "hi": 2.7747937182137092,
+    "improvement": 99.75718226791076
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.381973943068715,
+    "regret": 0.0,
+    "overhead": 5.381973943068715,
+    "lo": 5.381973943068715,
+    "hi": 5.381973943068715,
+    "improvement": 99.87481003720951
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 1.091144936918202,
+    "regret": 0.0,
+    "overhead": 1.091144936918202,
+    "lo": 1.091144936918202,
+    "hi": 1.091144936918202,
+    "improvement": 99.38251180491652
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.006293358435750601,
+    "regret": -1.5108753675968645e-05,
+    "overhead": 0.00630846718942657,
+    "lo": 0.006272165994320467,
+    "hi": 0.00630846718942657,
+    "improvement": -7.060343781569767
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006737691176721015,
+    "regret": -4.8101076425864815e-05,
+    "overhead": 0.00678579225314688,
+    "lo": 0.00670164139722693,
+    "hi": 0.006767830061321387,
+    "improvement": 0.0
+   }
+  },
+  "1|xfs|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 150.2831074234909,
+    "regret": 150.2544196521157,
+    "overhead": 0.02868777137520084,
+    "lo": 134.7184170460007,
+    "hi": 168.48452492933438,
+    "improvement": 99.99554158437661
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 2.7747937182137092,
+    "regret": 0.0,
+    "overhead": 2.7747937182137092,
+    "lo": 2.7747937182137092,
+    "hi": 2.7747937182137092,
+    "improvement": 99.75853176051552
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.381973943068715,
+    "regret": 0.0,
+    "overhead": 5.381973943068715,
+    "lo": 5.381973943068715,
+    "hi": 5.381973943068715,
+    "improvement": 99.87550579747187
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 1.091144936918202,
+    "regret": 0.0,
+    "overhead": 1.091144936918202,
+    "lo": 1.091144936918202,
+    "hi": 1.091144936918202,
+    "improvement": 99.38594357962931
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.0062877967088703635,
+    "regret": -2.067048055620635e-05,
+    "overhead": 0.00630846718942657,
+    "lo": 0.006246455747757951,
+    "hi": 0.00630846718942657,
+    "improvement": -6.559512829729098
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006700245540695999,
+    "regret": -8.554671245088099e-05,
+    "overhead": 0.00678579225314688,
+    "lo": 0.006607713211251368,
+    "hi": 0.006766153821815023,
+    "improvement": 0.0
+   }
+  },
+  "1|xfs|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 65.31996754694599,
+    "regret": 65.29127977557079,
+    "overhead": 0.02868777137520084,
+    "lo": 56.02560996683903,
+    "hi": 75.55901125956109,
+    "improvement": 99.98967363847872
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 2.7747937182137092,
+    "regret": 0.0,
+    "overhead": 2.7747937182137092,
+    "lo": 2.7747937182137092,
+    "hi": 2.7747937182137092,
+    "improvement": 99.75691252469659
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 5.381973943068715,
+    "regret": 0.0,
+    "overhead": 5.381973943068715,
+    "lo": 5.381973943068715,
+    "hi": 5.381973943068715,
+    "improvement": 99.87467096522884
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 1.091144936918202,
+    "regret": 0.0,
+    "overhead": 1.091144936918202,
+    "lo": 1.091144936918202,
+    "hi": 1.091144936918202,
+    "improvement": 99.38182584492085
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.00630846718942657,
+    "regret": 0.0,
+    "overhead": 0.00630846718942657,
+    "lo": 0.00630846718942657,
+    "hi": 0.00630846718942657,
+    "improvement": -6.922581856151341
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.006745175994483074,
+    "regret": -4.0616258663805915e-05,
+    "overhead": 0.00678579225314688,
+    "lo": 0.006692342337617748,
+    "hi": 0.00678579225314688,
+    "improvement": 0.0
+   }
+  },
+  "1|btrfs|all": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.07687412362342573,
+    "regret": -6.04675272096918e-06,
+    "overhead": 0.0768801703761467,
+    "lo": 0.07686187894916577,
+    "hi": 0.0768801703761467,
+    "improvement": 82.44258224456655
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 5.911503060883445,
+    "regret": 0.0,
+    "overhead": 5.911503060883445,
+    "lo": 5.911503060883445,
+    "hi": 5.911503060883445,
+    "improvement": 99.77168055414361
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 12.342162805665753,
+    "regret": 0.0,
+    "overhead": 12.342162805665753,
+    "lo": 12.342162805665753,
+    "hi": 12.342162805665753,
+    "improvement": 99.89064225417448
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 3.456458126427622,
+    "regret": 0.0,
+    "overhead": 3.456458126427622,
+    "lo": 3.456458126427622,
+    "hi": 3.456458126427622,
+    "improvement": 99.60951035607242
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.01445981932776326,
+    "regret": 0.002777422973929957,
+    "overhead": 0.011682396353833302,
+    "lo": 0.01193152143651034,
+    "hi": 0.01858896265071238,
+    "improvement": 6.657816916990251
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.013497111030393211,
+    "regret": 0.002003767555213202,
+    "overhead": 0.01149334347518001,
+    "lo": 0.01142156793492662,
+    "hi": 0.0171304383987111,
+    "improvement": 0.0
+   }
+  },
+  "1|btrfs|stable": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0768801703761467,
+    "regret": 0.0,
+    "overhead": 0.0768801703761467,
+    "lo": 0.0768801703761467,
+    "hi": 0.0768801703761467,
+    "improvement": 77.135677171121
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 5.911503060883445,
+    "regret": 0.0,
+    "overhead": 5.911503060883445,
+    "lo": 5.911503060883445,
+    "hi": 5.911503060883445,
+    "improvement": 99.70264533122703
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 12.342162805665753,
+    "regret": 0.0,
+    "overhead": 12.342162805665753,
+    "lo": 12.342162805665753,
+    "hi": 12.342162805665753,
+    "improvement": 99.85757658019124
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 3.456458126427622,
+    "regret": 0.0,
+    "overhead": 3.456458126427622,
+    "lo": 3.456458126427622,
+    "hi": 3.456458126427622,
+    "improvement": 99.49144095767299
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.019133165761544925,
+    "regret": 0.007450769407711624,
+    "overhead": 0.011682396353833302,
+    "lo": 0.01221702154747054,
+    "hi": 0.029251645606823112,
+    "improvement": 8.127433978939106
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.01757813034619438,
+    "regret": 0.006084786871014369,
+    "overhead": 0.01149334347518001,
+    "lo": 0.011343822837434885,
+    "hi": 0.028486101764929547,
+    "improvement": 0.0
+   }
+  },
+  "1|btrfs|volatile": {
+   "default": {
+    "design": "rn_none",
+    "J": 0.0768801703761467,
+    "regret": 0.0,
+    "overhead": 0.0768801703761467,
+    "lo": 0.0768801703761467,
+    "hi": 0.0768801703761467,
+    "improvement": 85.08576333447081
+   },
+   "textbook": {
+    "design": "rn_full",
+    "J": 5.911503060883445,
+    "regret": 0.0,
+    "overhead": 5.911503060883445,
+    "lo": 5.911503060883445,
+    "hi": 5.911503060883445,
+    "improvement": 99.80603764489894
+   },
+   "sqlite": {
+    "design": "sq_del_full",
+    "J": 12.342162805665753,
+    "regret": 0.0,
+    "overhead": 12.342162805665753,
+    "lo": 12.342162805665753,
+    "hi": 12.342162805665753,
+    "improvement": 99.90709820685969
+   },
+   "dataloss": {
+    "design": "log_fdatasync1",
+    "J": 3.456458126427622,
+    "regret": 0.0,
+    "overhead": 3.456458126427622,
+    "lo": 3.456458126427622,
+    "hi": 3.456458126427622,
+    "improvement": 99.66827052030249
+   },
+   "consistency": {
+    "design": "log_none",
+    "J": 0.01257041139022034,
+    "regret": 0.0008880150363870382,
+    "overhead": 0.011682396353833302,
+    "lo": 0.011648712974124406,
+    "hi": 0.014380124842703313,
+    "improvement": 8.78508106997131
+   },
+   "faultregret": {
+    "design": "log_g100",
+    "J": 0.011466090558760576,
+    "regret": -2.7252916419433573e-05,
+    "overhead": 0.01149334347518001,
+    "lo": 0.011425259667772783,
+    "hi": 0.01149334347518001,
+    "improvement": 0.0
+   }
+  }
+ },
+ "n_crashes": 150,
+ "seasons_held": 1536
+}

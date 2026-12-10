@@ -1,0 +1,67 @@
+{
+ "episode": 957,
+ "item": "FOODS_3_120",
+ "store": "CA_3",
+ "start": "2015-01-08",
+ "clean_cost": 84.81348324264528,
+ "regret": 1524.5706022226925,
+ "crashes": [
+  {
+   "day": 6,
+   "phase": "weekday",
+   "time_of_day": 0.017778836360453742,
+   "outcome": "unusable",
+   "shapley": 352.4123653086493,
+   "alone": 338.8283135168966
+  },
+  {
+   "day": 10,
+   "phase": "weekend",
+   "time_of_day": 0.4443842057733757,
+   "outcome": "unusable",
+   "shapley": 92.27369040820439,
+   "alone": 78.68963861645119
+  },
+  {
+   "day": 25,
+   "phase": "weekday",
+   "time_of_day": 0.187952061080233,
+   "outcome": "lost 1 updates",
+   "shapley": 0.0,
+   "alone": 0.0
+  },
+  {
+   "day": 45,
+   "phase": "weekend",
+   "time_of_day": 0.8840178636337958,
+   "outcome": "unusable",
+   "shapley": 658.2862211239869,
+   "alone": 701.2904553023928
+  },
+  {
+   "day": 57,
+   "phase": "weekend",
+   "time_of_day": 0.912087733987072,
+   "outcome": "lost 1 updates",
+   "shapley": 0.0,
+   "alone": 0.0
+  },
+  {
+   "day": 62,
+   "phase": "weekday",
+   "time_of_day": 0.6997914845437968,
+   "outcome": "unusable",
+   "shapley": 215.24693373535834,
+   "alone": 80.32143795146817
+  },
+  {
+   "day": 64,
+   "phase": "weekend",
+   "time_of_day": 0.5812199740165013,
+   "outcome": "unusable",
+   "shapley": 206.35139164649365,
+   "alone": 72.47082266112614
+  }
+ ],
+ "interaction": 252.9699341743576
+}

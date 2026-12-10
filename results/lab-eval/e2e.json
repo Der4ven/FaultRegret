@@ -1,0 +1,776 @@
+{
+ "episodes": [
+  1327,
+  617,
+  1617,
+  2667,
+  197,
+  297
+ ],
+ "clean": {
+  "617": 13.868069017740467,
+  "1327": 57.32620525732728,
+  "2667": 4.0661068493150685,
+  "1617": 6.4083459822801485,
+  "297": 1.2885235829435797,
+  "197": 6.453529935497533
+ },
+ "runs": {
+  "xfs|rn_none|617": {
+   "cost": 109.76638290932858,
+   "crashes": 3,
+   "restarts": 3,
+   "lost_updates": 0,
+   "seconds": 0.23323941230773926
+  },
+  "xfs|rn_none|1327": {
+   "cost": 158.43429320583934,
+   "crashes": 4,
+   "restarts": 4,
+   "lost_updates": 0,
+   "seconds": 0.25907135009765625
+  },
+  "xfs|rn_none|1617": {
+   "cost": 20.02968976321669,
+   "crashes": 3,
+   "restarts": 3,
+   "lost_updates": 0,
+   "seconds": 0.11491203308105469
+  },
+  "xfs|rn_none|2667": {
+   "cost": 110.70852876712333,
+   "crashes": 6,
+   "restarts": 6,
+   "lost_updates": 0,
+   "seconds": 0.1702430248260498
+  },
+  "xfs|rn_none|197": {
+   "cost": 162.00633948986737,
+   "crashes": 7,
+   "restarts": 7,
+   "lost_updates": 0,
+   "seconds": 0.15830755233764648
+  },
+  "xfs|rn_none|297": {
+   "cost": 70.7093631534568,
+   "crashes": 3,
+   "restarts": 3,
+   "lost_updates": 0,
+   "seconds": 0.5376617908477783
+  },
+  "xfs|rn_full|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 4.528650283813477
+  },
+  "xfs|rn_full|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 4.7839484214782715
+  },
+  "xfs|rn_full|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.7204458713531494
+  },
+  "xfs|rn_full|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 3.4231317043304443
+  },
+  "xfs|rn_full|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.5455000400543213
+  },
+  "xfs|log_none|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.18604588508605957
+  },
+  "xfs|log_none|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.5037894248962402
+  },
+  "xfs|log_none|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.09556126594543457
+  },
+  "xfs|log_none|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1315898895263672
+  },
+  "xfs|log_none|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.17492938041687012
+  },
+  "xfs|log_none|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.11917495727539062
+  },
+  "xfs|rn_full|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.8731689453125
+  },
+  "xfs|log_fdatasync1|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.055945634841919
+  },
+  "xfs|log_fdatasync1|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.029714345932007
+  },
+  "xfs|log_fdatasync1|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.8946664333343506
+  },
+  "xfs|log_fdatasync1|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.598404884338379
+  },
+  "xfs|log_fdatasync1|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.1961805820465088
+  },
+  "xfs|log_g100|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.3895072937011719
+  },
+  "xfs|log_g100|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.3513309955596924
+  },
+  "xfs|log_fdatasync1|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.8339381217956543
+  },
+  "xfs|log_g100|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.21249985694885254
+  },
+  "xfs|log_g100|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.14603781700134277
+  },
+  "xfs|log_g100|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.21894097328186035
+  },
+  "xfs|log_g100|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1532580852508545
+  },
+  "xfs|sq_del_full|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 6.697490692138672
+  },
+  "xfs|sq_del_full|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 7.390328884124756
+  },
+  "xfs|sq_del_full|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.9149117469787598
+  },
+  "xfs|sq_del_full|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 5.215427875518799
+  },
+  "xfs|sq_del_full|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 4.177568435668945
+  },
+  "btrfs|rn_none|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.33465576171875
+  },
+  "btrfs|rn_none|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.30878281593322754
+  },
+  "btrfs|rn_none|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.15388989448547363
+  },
+  "btrfs|rn_none|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.2562437057495117
+  },
+  "xfs|sq_del_full|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.661839246749878
+  },
+  "btrfs|rn_none|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.3230876922607422
+  },
+  "btrfs|rn_none|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1823122501373291
+  },
+  "btrfs|rn_full|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 6.1271021366119385
+  },
+  "btrfs|rn_full|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 6.652267932891846
+  },
+  "btrfs|rn_full|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.8091471195220947
+  },
+  "btrfs|rn_full|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 4.840707778930664
+  },
+  "btrfs|rn_full|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 5.04051399230957
+  },
+  "btrfs|rn_full|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.591171979904175
+  },
+  "btrfs|log_none|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.20597290992736816
+  },
+  "btrfs|log_none|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.24539852142333984
+  },
+  "btrfs|log_none|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.11574506759643555
+  },
+  "btrfs|log_none|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.17836904525756836
+  },
+  "btrfs|log_none|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.19802570343017578
+  },
+  "btrfs|log_none|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.13678979873657227
+  },
+  "btrfs|log_fdatasync1|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 3.7432327270507812
+  },
+  "btrfs|log_fdatasync1|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 4.0776379108428955
+  },
+  "btrfs|log_fdatasync1|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.8635010719299316
+  },
+  "btrfs|log_fdatasync1|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 3.5672104358673096
+  },
+  "btrfs|log_fdatasync1|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.681094169616699
+  },
+  "btrfs|log_g100|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.21634292602539062
+  },
+  "btrfs|log_g100|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1826000213623047
+  },
+  "btrfs|log_g100|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.11308884620666504
+  },
+  "btrfs|log_g100|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.19483232498168945
+  },
+  "btrfs|log_fdatasync1|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.7723445892333984
+  },
+  "btrfs|log_g100|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.2041923999786377
+  },
+  "btrfs|log_g100|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1530134677886963
+  },
+  "btrfs|sq_del_full|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 13.29491662979126
+  },
+  "btrfs|sq_del_full|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 14.647911548614502
+  },
+  "btrfs|sq_del_full|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 5.735402345657349
+  },
+  "btrfs|sq_del_full|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 9.90747618675232
+  },
+  "btrfs|sq_del_full|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 8.142083883285522
+  },
+  "ext4|rn_none|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.3596076965332031
+  },
+  "ext4|rn_none|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.33980870246887207
+  },
+  "ext4|rn_none|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.16817593574523926
+  },
+  "ext4|rn_none|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.26787590980529785
+  },
+  "ext4|rn_none|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.25956225395202637
+  },
+  "ext4|rn_none|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.2139439582824707
+  },
+  "btrfs|sq_del_full|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 7.10663104057312
+  },
+  "ext4|rn_full|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 5.2707343101501465
+  },
+  "ext4|rn_full|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.361471652984619
+  },
+  "ext4|rn_full|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 5.132505178451538
+  },
+  "ext4|rn_full|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.855851173400879
+  },
+  "ext4|rn_full|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 3.8287267684936523
+  },
+  "ext4|log_none|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1693422794342041
+  },
+  "ext4|log_none|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1459641456604004
+  },
+  "ext4|log_none|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.08483767509460449
+  },
+  "ext4|log_none|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1339113712310791
+  },
+  "ext4|log_none|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.1385655403137207
+  },
+  "ext4|log_none|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.08138561248779297
+  },
+  "ext4|rn_full|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.2270348072052
+  },
+  "ext4|log_fdatasync1|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.569068431854248
+  },
+  "ext4|log_fdatasync1|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.5367214679718018
+  },
+  "ext4|log_fdatasync1|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.1378123760223389
+  },
+  "ext4|log_fdatasync1|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.801952600479126
+  },
+  "ext4|log_fdatasync1|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.4256885051727295
+  },
+  "ext4|log_g100|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.20295977592468262
+  },
+  "ext4|log_g100|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.3165876865386963
+  },
+  "ext4|log_g100|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.10460114479064941
+  },
+  "ext4|log_g100|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.19327068328857422
+  },
+  "ext4|log_fdatasync1|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 1.2596776485443115
+  },
+  "ext4|log_g100|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.36859917640686035
+  },
+  "ext4|log_g100|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 0.3288435935974121
+  },
+  "ext4|sq_del_full|617": {
+   "cost": 13.868069017740467,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 8.205578565597534
+  },
+  "ext4|sq_del_full|1327": {
+   "cost": 57.32620525732728,
+   "crashes": 4,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 9.305373430252075
+  },
+  "ext4|sq_del_full|1617": {
+   "cost": 6.4083459822801485,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 3.55770206451416
+  },
+  "ext4|sq_del_full|2667": {
+   "cost": 4.0661068493150685,
+   "crashes": 5,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 5.734790802001953
+  },
+  "ext4|sq_del_full|197": {
+   "cost": 6.453529935497533,
+   "crashes": 9,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 4.333603143692017
+  },
+  "ext4|sq_del_full|297": {
+   "cost": 1.2885235829435797,
+   "crashes": 3,
+   "restarts": 0,
+   "lost_updates": 0,
+   "seconds": 2.848478317260742
+  }
+ }
+}

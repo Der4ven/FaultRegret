@@ -1,0 +1,276 @@
+[
+ {
+  "design": "ow_none",
+  "median_us": 130.57799992566288,
+  "p99_us": 502.8250002396817,
+  "mean_us": 154.5728146672142,
+  "storage_bytes_per_update": 4100.096,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 0.0036363636363636364,
+  "syscalls": {
+   "openat": 663,
+   "write": 552,
+   "fsync": 2,
+   "rename": 1
+  }
+ },
+ {
+  "design": "ow_fsync",
+  "median_us": 400.6510000635899,
+  "p99_us": 1548.6199999941164,
+  "mean_us": 461.901667667765,
+  "storage_bytes_per_update": 4100.096,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 1.0036363636363637,
+  "syscalls": {
+   "fsync": 552,
+   "openat": 661,
+   "write": 551
+  }
+ },
+ {
+  "design": "ow_fdatasync",
+  "median_us": 355.25400016922504,
+  "p99_us": 1735.6809999000689,
+  "mean_us": 434.4042150020565,
+  "storage_bytes_per_update": 4100.096,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 1.0036363636363637,
+  "syscalls": {
+   "fdatasync": 550,
+   "openat": 661,
+   "write": 551,
+   "fsync": 2
+  }
+ },
+ {
+  "design": "ow_dsync",
+  "median_us": 372.95550009730505,
+  "p99_us": 1526.1759999702917,
+  "mean_us": 452.52174300594555,
+  "storage_bytes_per_update": 4100.096,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 1.0018181818181817,
+  "sync_note": "O_DSYNC writes",
+  "syscalls": {
+   "write": 551,
+   "openat": 661,
+   "fsync": 2
+  }
+ },
+ {
+  "design": "rn_none",
+  "median_us": 134.2234997991909,
+  "p99_us": 520.3650002840732,
+  "mean_us": 159.2317889964458,
+  "storage_bytes_per_update": 4106.922666666666,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 0.0036363636363636364,
+  "syscalls": {
+   "rename": 550,
+   "openat": 661,
+   "write": 551,
+   "fsync": 2
+  }
+ },
+ {
+  "design": "rn_file",
+  "median_us": 511.4154998864251,
+  "p99_us": 2266.577999762376,
+  "mean_us": 613.8508450039808,
+  "storage_bytes_per_update": 4108.288,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 1.0036363636363637,
+  "syscalls": {
+   "fsync": 552,
+   "rename": 550,
+   "openat": 661,
+   "write": 551
+  }
+ },
+ {
+  "design": "rn_full",
+  "median_us": 728.7519999863434,
+  "p99_us": 2601.021999907971,
+  "mean_us": 847.779850999056,
+  "storage_bytes_per_update": 4108.288,
+  "write_bytes_per_update": 85.295,
+  "syncs_per_update": 2.0036363636363634,
+  "syscalls": {
+   "fsync": 1102,
+   "openat": 1211,
+   "rename": 550,
+   "write": 551
+  }
+ },
+ {
+  "design": "log_none",
+  "median_us": 5.220000275585335,
+  "p99_us": 17.60400027706055,
+  "mean_us": 5.835836663815523,
+  "storage_bytes_per_update": 88.74666666666667,
+  "write_bytes_per_update": 86.295,
+  "syncs_per_update": 0.0036363636363636364,
+  "syscalls": {
+   "write": 551,
+   "openat": 112,
+   "fsync": 2
+  }
+ },
+ {
+  "design": "log_fsync1",
+  "median_us": 174.73200000495126,
+  "p99_us": 779.4319999447907,
+  "mean_us": 217.42559067100348,
+  "storage_bytes_per_update": 4184.746666666667,
+  "write_bytes_per_update": 86.295,
+  "syncs_per_update": 1.0036363636363637,
+  "syscalls": {
+   "fsync": 552,
+   "write": 551,
+   "openat": 112
+  }
+ },
+ {
+  "design": "log_fdatasync1",
+  "median_us": 178.49250002655026,
+  "p99_us": 736.9999998445564,
+  "mean_us": 209.3438663341658,
+  "storage_bytes_per_update": 4187.477333333333,
+  "write_bytes_per_update": 86.295,
+  "syncs_per_update": 1.0036363636363637,
+  "syscalls": {
+   "fdatasync": 550,
+   "write": 551,
+   "openat": 112,
+   "fsync": 2
+  }
+ },
+ {
+  "design": "log_dsync",
+  "median_us": 135.62499998442945,
+  "p99_us": 689.1919997542573,
+  "mean_us": 178.2208540016654,
+  "storage_bytes_per_update": 4190.208,
+  "write_bytes_per_update": 86.295,
+  "syncs_per_update": 1.0018181818181817,
+  "sync_note": "O_DSYNC writes",
+  "syscalls": {
+   "write": 551,
+   "openat": 112,
+   "fsync": 2
+  }
+ },
+ {
+  "design": "log_g10",
+  "median_us": 3.859999878841336,
+  "p99_us": 318.03000001673354,
+  "mean_us": 24.50949666793652,
+  "storage_bytes_per_update": 502.44266666666664,
+  "write_bytes_per_update": 86.295,
+  "syncs_per_update": 0.10363636363636364,
+  "syscalls": {
+   "write": 551,
+   "fsync": 57,
+   "openat": 112
+  }
+ },
+ {
+  "design": "log_g100",
+  "median_us": 4.663500021706568,
+  "p99_us": 371.5079997164139,
+  "mean_us": 11.560997994062442,
+  "storage_bytes_per_update": 137.89866666666666,
+  "write_bytes_per_update": 86.295,
+  "syncs_per_update": 0.012727272727272728,
+  "syscalls": {
+   "write": 551,
+   "openat": 112,
+   "fsync": 7
+  }
+ },
+ {
+  "design": "sq_del_off",
+  "median_us": 43.44199987826869,
+  "p99_us": 226.6490000693011,
+  "mean_us": 50.71281966866081,
+  "storage_bytes_per_update": 12297.557333333334,
+  "write_bytes_per_update": 16912.0,
+  "syncs_per_update": 0.01818181818181818,
+  "syscalls": {
+   "pwrite64": 4964,
+   "openat": 669,
+   "fsync": 10
+  }
+ },
+ {
+  "design": "sq_del_normal",
+  "median_us": 1037.8109998328,
+  "p99_us": 3341.7650001865695,
+  "mean_us": 1185.6131676693924,
+  "storage_bytes_per_update": 20490.922666666665,
+  "write_bytes_per_update": 16924.0,
+  "syncs_per_update": 3.018181818181818,
+  "syscalls": {
+   "fsync": 1660,
+   "pwrite64": 5514,
+   "openat": 1219
+  }
+ },
+ {
+  "design": "sq_del_full",
+  "median_us": 1028.6660001384007,
+  "p99_us": 3705.432000060682,
+  "mean_us": 1219.2876606721559,
+  "storage_bytes_per_update": 24585.557333333334,
+  "write_bytes_per_update": 16924.0,
+  "syncs_per_update": 4.0181818181818185,
+  "syscalls": {
+   "fsync": 2210,
+   "pwrite64": 5514,
+   "openat": 1219
+  }
+ },
+ {
+  "design": "sq_wal_off",
+  "median_us": 15.789999906701269,
+  "p99_us": 79.1679999565531,
+  "mean_us": 18.831620670425764,
+  "storage_bytes_per_update": 1389.9093333333333,
+  "write_bytes_per_update": 4124.128,
+  "syncs_per_update": 0.02181818181818182,
+  "syscalls": {
+   "pwrite64": 1130,
+   "openat": 122,
+   "fsync": 12
+  }
+ },
+ {
+  "design": "sq_wal_normal",
+  "median_us": 10.127499990630895,
+  "p99_us": 53.01400005919277,
+  "mean_us": 30.142239997379267,
+  "storage_bytes_per_update": 4150.613333333334,
+  "write_bytes_per_update": 4124.128,
+  "syncs_per_update": 0.02909090909090909,
+  "syscalls": {
+   "pwrite64": 1130,
+   "openat": 123,
+   "fsync": 16
+  }
+ },
+ {
+  "design": "sq_wal_full",
+  "median_us": 201.71050027784077,
+  "p99_us": 980.792000063957,
+  "mean_us": 277.52183866747754,
+  "storage_bytes_per_update": 8232.96,
+  "write_bytes_per_update": 4124.128,
+  "syncs_per_update": 1.029090909090909,
+  "syscalls": {
+   "fsync": 566,
+   "pwrite64": 1130,
+   "openat": 123
+  }
+ }
+]

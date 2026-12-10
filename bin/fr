@@ -1,0 +1,12 @@
+#!/bin/sh
+# FaultRegret evaluation command (see faultregret/plug.py). Installed as /usr/local/bin/fr by scripts/live_setup.sh.
+# Everything except the banner needs root (loop devices, mkfs, mount, results in /var/lib/faultregret): fr raises
+# its own privileges (passwordless on the demo VM, see live_setup.sh).
+HERE=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
+case "$1" in
+  setup|decide|eval|e2e|report|live)
+    if [ "$(id -u)" != 0 ]; then
+      if [ -x /usr/local/bin/fr ]; then exec sudo /usr/local/bin/fr "$@"; else exec sudo "$HERE/bin/fr" "$@"; fi
+    fi ;;
+esac
+cd "$HERE" && exec python3 -m faultregret.plug "$@"

@@ -1,0 +1,60 @@
+# FaultRegret adapter: retail reorder advisor, storage layer (the case study of the paper).
+# Only this file changes between studies; the core (engine, measures, selection) is fixed.
+name: Retail reorder advisor - storage layer (F1)
+
+applicability:                     # the three entry conditions
+  output_informs_decision: true
+  cost_can_be_stated: true
+  data_path_can_fail: true
+
+contract:                          # the five slots
+  decision: evening order quantity (newsvendor order-up-to level)
+  cost: {stockout_per_unit: 10, holding_per_unit: 1}
+  phases: [quiet, rush, post-rush]
+  data_path:
+    layer: F1
+    where: advisor state record, persisted after every sale
+    fault: power loss at a random system-call boundary
+    models: [posix, writeback]
+  classical: [updates_lost, consistency]
+
+branches:
+  domain: retail
+  architecture: single node, state on ext4
+  decision_model: 7-day moving average + newsvendor
+  study_type: real fault injection (LazyFS), priced by simulation
+  role: [designer, reviewer]
+
+domain:                            # plug-in implementing the decision system and its cost
+  plugin: retail
+  episodes: 3000
+  seed: 2026
+  fault_rate: 0.03                 # power losses per day
+  stockout: 10
+  holding: 1
+
+injector:                          # replay = recorded LazyFS crashes; works on any machine
+  plugin: replay
+  data: ../data/crash_results.json
+
+overhead:
+  data: ../data/bench.json         # measured on ext4
+  unit: seconds of synchronous I/O per season
+
+designs:
+  - {id: overwrite_nofsync, name: "D1 Overwrite, no fsync",     mitigation: M0}
+  - {id: overwrite_fsync,   name: "D2 Overwrite + fsync",       mitigation: M1}
+  - {id: rename_nofsync,    name: "D3 Atomic rename, no fsync", mitigation: M2-partial}
+  - {id: rename_fsync,      name: "D4 Atomic rename + fsync",   mitigation: M2}
+  - {id: log_fsync1,        name: "D5 Append log, fsync each",  mitigation: M1}
+  - {id: log_fsync10,       name: "D6 Append log, group commit",mitigation: M1-batched}
+  - {id: sqlite_off,        name: "D7 SQLite journal, OFF",     mitigation: M0}
+  - {id: sqlite_wal_normal, name: "D8 SQLite WAL, NORMAL",      mitigation: M2-partial}
+  - {id: sqlite_wal_full,   name: "D9 SQLite WAL, FULL",        mitigation: M2}
+
+sweeps:
+  fault_rate: [0.01, 0.03, 0.1]
+  stockout: [2, 20]
+
+selection:
+  kappa: 1000                      # price of one second of synchronous I/O, in units of decision cost

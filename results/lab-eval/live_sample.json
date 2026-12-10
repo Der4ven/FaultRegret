@@ -1,0 +1,58 @@
+[
+ {
+  "design": "rn_none",
+  "model": "xfs@1",
+  "platform": "xfs",
+  "rate": 1.0,
+  "crash_at": 54.951,
+  "acked": 55,
+  "stop_event": 55,
+  "recovered": 0,
+  "status": "empty",
+  "lost": null,
+  "lost_seconds": null,
+  "rolled_back_to_start": false
+ },
+ {
+  "design": "log_g100",
+  "model": "xfs@1",
+  "platform": "xfs",
+  "rate": 1.0,
+  "crash_at": 57.107,
+  "acked": 58,
+  "stop_event": 58,
+  "recovered": 31,
+  "status": "ok",
+  "lost": 27,
+  "lost_seconds": 27.0,
+  "rolled_back_to_start": false
+ },
+ {
+  "design": "rn_none",
+  "model": "btrfs@1",
+  "platform": "btrfs",
+  "rate": 1.0,
+  "crash_at": 99.399,
+  "acked": 100,
+  "stop_event": 100,
+  "recovered": 93,
+  "status": "ok",
+  "lost": 7,
+  "lost_seconds": 7.0,
+  "rolled_back_to_start": false
+ },
+ {
+  "design": "log_g100",
+  "model": "btrfs@1",
+  "platform": "btrfs",
+  "rate": 1.0,
+  "crash_at": 88.19,
+  "acked": 89,
+  "stop_event": 89,
+  "recovered": 31,
+  "status": "ok",
+  "lost": 58,
+  "lost_seconds": 58.0,
+  "rolled_back_to_start": false
+ }
+]
