@@ -245,6 +245,13 @@ for testing persistence code.
 pip install "git+https://github.com/Der4ven/FaultRegret@framework-core"
 ```
 
+### A complete worked evaluation
+
+The [`lab`](https://github.com/Der4ven/FaultRegret/tree/lab) branch applies FaultRegret end to end to one decision,
+how an application should persist a small record. It holds 19 persistence designs crashed on five Linux file systems,
+the pricing of each outcome on real retail demand, and an evaluation of FaultRegret's choice against five common
+rules on fresh power losses, with every script and result needed to reproduce it.
+
 ## The knowledge base
 
 [`vault/FaultRegret`](vault/FaultRegret) is an Obsidian vault covering the whole framework:
